@@ -1,0 +1,68 @@
+/* Résolution de problèmes — couleurs et écrans propres à cette appli. Chargé après socle.css et maths.css. */
+:root {
+  --ink: #141414;
+  --ink-2: #474747;
+  --mute: #767676;
+  --paper: #fdfcf9;
+  --card: #ffffff;
+  --line: #e9e6dd;
+  --soft: #f6f4ee;
+  --pink: #ef9a9a;
+  --pink-soft: #fdecea;
+  --pink-ink: #c62828;
+  --teal: #a5d6a7;
+  --teal-soft: #e8f5e9;
+  --teal-ink: #2e7d32;
+  --yellow: #ffcc80;
+  --yellow-soft: #fff3e0;
+  --yellow-ink: #9a5b00;
+  --bad: #c4323f;
+  --bad-soft: #fdebed;
+  --radius: 18px;
+  --f-title: 'Playwrite FR Moderne', 'Playwrite FR Trad', 'Segoe Script', 'Bradley Hand', 'Snell Roundhand', 'Comic Sans MS', cursive;
+  --f-body: 'Andika', 'Atkinson Hyperlegible', 'Trebuchet MS', 'Segoe UI', system-ui, sans-serif;
+  --shadow: 5px 5px 0 var(--ink);
+  --accent: #e8a317;
+  --accent-soft: #fdf1d6;
+  --accent-ink: #7a4f00;
+  --carry: #c62828;
+  --blue: #1f4fbf;
+}
+.nav a[aria-current="page"] { background: var(--accent); color: var(--ink); }
+.mode .ico { width: 54px; height: 54px; border-radius: 50%; background: var(--accent); color: var(--ink); display: grid; place-items: center; }
+.lstep.done { border-color: var(--teal-ink); color: var(--teal-ink); }
+.choice.good { background: var(--teal-soft); border-color: var(--teal-ink); color: var(--teal-ink); }
+.choice.good .lt { background: var(--teal-ink); color: #fff; }
+.choice.bad { background: var(--bad-soft); border-color: var(--bad); color: var(--bad); text-decoration: line-through; }
+.dots i.ok { background: var(--teal-ink); border-color: var(--teal-ink); }
+.dots i.ko { background: var(--bad); border-color: var(--bad); }
+.ftimer.low i { background: var(--pink-ink); }
+/* ───── Espace enseignant : couleurs de la matière (noir) et logo ───── */
+:root { --subject: #e8a317; --subject-soft: #fdf1d6; --subject-ink: #7a4f00; --accent-2: #c62828; }
+.fbk.ko { background: var(--bad-soft); border: 2px solid var(--bad); }
+.fbk.step { background: var(--yellow-soft); border: 2px solid var(--yellow-ink); }
+.qtni .qc b { font-family: var(--f-title); font-weight: 400; background: var(--accent); color: var(--ink); border-radius: 50%; width: 1.7em; height: 1.7em; display: grid; place-items: center; flex: none; font-size: .8em; }
+.istep .inum { position: absolute; top: -12px; left: -10px; width: 30px; height: 30px; border-radius: 50%; background: var(--accent); color: var(--ink); font-weight: 700; display: grid; place-items: center; }
+.pmulti .pclab b { display: inline-grid; place-items: center; width: 1.6em; height: 1.6em; border-radius: 50%; background: var(--accent); color: var(--ink); margin-right: .3em; }
+.pmulti .fctrl .colbtn.on { background: var(--accent); color: var(--ink); border-color: var(--accent); }
+.ctab.on b { background: var(--accent); }
+.cnum { flex: none; width: 2em; height: 2em; border-radius: 50%; background: var(--accent); color: var(--ink); display: inline-grid; place-items: center; font-weight: 700; font-family: var(--f-body); }
+.gdots span.on { background: var(--accent); border-color: var(--accent); color: var(--ink); }
+.ipath li.on { border-color: var(--accent); background: var(--accent); color: var(--ink); }
+.sopt[aria-pressed="true"], .choice[aria-pressed="true"], .infos .opt[aria-pressed="true"] { border-color: var(--ink); background: var(--accent-soft); box-shadow: 0 0 0 3px var(--accent); }
+.slot.good, .cline.good { border-color: var(--teal-ink); background: var(--teal-soft); }
+.slot.bad, .cline.bad { border-color: var(--bad); background: var(--bad-soft); }
+.infos .opt.good, .choice.good { border-color: var(--teal-ink) !important; background: var(--teal-soft) !important; }
+.infos .opt.bad, .choice.bad { border-color: var(--bad) !important; background: var(--bad-soft) !important; }
+.ptni .tin :not(svg):not(svg *) { font-size: inherit; }
+.ptni .tin h3, .ptni .tin .ititre { font-size: 1.05em; margin: 0 0 .3em; }
+/* Récapitulatif imprimable */
+.ptni-end { padding: 2vh 3vw; height: auto; min-height: 100dvh; }
+.trecap { display: grid; gap: 12px; padding: 0; list-style: none; max-width: 1100px; margin: 0 auto; }
+.trecap li { background: #fff; border: 2px solid var(--line); border-radius: 16px; padding: 10px 16px; break-inside: avoid; }
+.trecap small { color: var(--mute); font-weight: 700; }
+.trecap .rq { margin: .3em 0; font-size: 1.1rem; line-height: 1.5; }
+.trecap .ra { margin: 0; font-weight: 700; color: var(--teal-ink); font-size: 1.1rem; }
+@media print { .ptni-end { min-height: 0; } .trecap li { border-width: 1px; } }
+.pmulti.zoom .pcol.on { border-color: transparent; box-shadow: none; }
+.ptni .pclab b { flex: none; margin: 0; }

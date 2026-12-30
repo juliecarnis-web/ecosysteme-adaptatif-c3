@@ -1,0 +1,20 @@
+/* FAMILLE « NOMBRES » — fractions, droites graduées, tableaux de numération, bouliers. */
+.viz-line .ax { stroke: var(--ink); stroke-width: 3; stroke-linecap: round; }
+.viz-line .tk { stroke: var(--ink); stroke-width: 1.5; }
+.viz-line .tk.maj { stroke-width: 2.5; }
+.viz-line .arc { fill: none; stroke-width: 3.5; stroke-linecap: round; }
+.viz-line .mk { fill: #fff; stroke: var(--ink); stroke-width: 3.5; }
+.viz-line .mk.start { fill: var(--ink); }
+.viz-line .mk.end { fill: #0f9d86; stroke: #0b6e5d; }
+.viz-line .ml.end { fill: var(--teal-ink); }
+.ptable-wrap { overflow-x: auto; }
+/* Plusieurs bouliers (chapitres 4, 5, 6) : empilés au TNI avec leur lettre ; une cellule par boulier sur les fiches et les BEX */
+.psup .abqs { display: flex; flex-direction: column; gap: .35em; }
+.psup .abx { display: flex; align-items: center; gap: .5em; margin: 0; }
+.psup .abx figcaption { font-weight: 800; font-size: 1.15em; }
+.pplay .abqs .abq { width: min(17em, 100%); max-width: none; margin: 0; }
+.xcells { display: grid; grid-template-columns: repeat(var(--nc), minmax(0, 1fr)); gap: 6mm; align-items: start; margin-bottom: 2mm; }
+.xcell .xsup { margin: 0; }
+.xcell .xsup .abq, .bbody .xcells .xsup .abq { width: 100%; margin: 0 0 2mm; }
+.xcell .xql { margin: 0; }
+.xcell .xql li { white-space: nowrap; }

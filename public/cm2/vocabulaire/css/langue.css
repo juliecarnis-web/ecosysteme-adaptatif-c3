@@ -1,0 +1,23 @@
+/* Famille « langue » : corrigés de français (surlignages, listes, colonnes). */
+/* Étude de la langue — ce qui est propre à cette matière. Chargé après socle.css, exercices.css et textes.css. */
+/* ───── Espace enseignant : marques propres à l'étude de la langue (corrections au TNI, fiches et versos des BEX) ───── */
+.cons-v { color: #2e7d32; }
+.sv { text-decoration: underline; text-decoration-color: #2e7d32; text-decoration-thickness: .12em; text-underline-offset: .18em; }
+.cc { border: .09em solid #2e7d32; border-radius: 1em; padding: 0 .25em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.et { font-size: .82em; white-space: nowrap; }
+.pcorr i.alt, .xc i.alt { display: block; margin-left: 0; font-size: max(16px, .85em); color: #46523f; }
+.xc i.alt { font-size: 9.5pt; }
+.btext .sv { text-decoration-thickness: calc(.4mm * var(--zt)); text-underline-offset: calc(1mm * var(--zn)); }
+.btext .cc { border-width: calc(.3mm * var(--zt)); }
+@media print { .sv, .cc, .cons-v { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
+/* Bilan sur téléphone : la barre de réussite se réduit pour que le tableau tienne dans la largeur. */
+@media (max-width: 480px) { .minibar { width: 56px; } }
+/* Flèches (chapitres 15 et 18), listes « mot → classe » en colonnes (chapitre 20), liste d'adjectifs (chapitre 13) */
+.cl2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1.2em; }
+.pcorr .cl2 { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: .1em; }
+.btext .cl2 { display: inline-grid; width: 100%; vertical-align: baseline; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: calc(5mm * var(--zn)); }
+.pliste { display: block; font-weight: 700; margin-top: .15em; }
+.pplay .ptitre, .bbody .ptitre { font-family: var(--f-title); color: var(--subject-ink); margin: 0 0 .4em; }
+/* Verso des BEX : chaque ligne reste posée sur une grande ligne du Seyès (pas de marge, étiquettes sans effet sur l'interligne). */
+.btext .pnew, .btext .pliste { margin-top: 0; }
+.btext .et, .btext s { line-height: 0; }

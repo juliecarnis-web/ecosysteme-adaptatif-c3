@@ -1,0 +1,26 @@
+
+
+:root {
+  --matiere: var(--subject);
+  --logo-entete: 46px; --logo-accueil: 220px; --carte-mode: 230px;
+  --logo-l: 44px; --logo-h: 54px; --logo-fiche-l: 34px; --logo-fiche-h: 42px;
+  --shadow: 5px 5px 0 var(--subject);
+  /* teintes des fiches (bleu) */
+  --fiche: #2855a6; --fiche-titre: #1d3f7d; --fiche-doux: #4a5368; --fiche-bord: #bfcbe3; --fiche-ligne: #dde5f3; --fiche-trait: #d3ddf0; --fiche-pointille: #9db2da; --fiche-note: #f1f5fc; --fiche-ombre: 15, 30, 70;
+  --pink: #f7a8c9;
+  --pink-soft: #fdeaf3;
+  --pink-ink: #b72b68;
+  --teal: #7fe0cd;
+  --teal-soft: #e3f8f3;
+  --teal-ink: #0b6e5d;
+  --yellow: #ffd96a;
+  --yellow-soft: #fff6d6;
+  --yellow-ink: #8a6a00;
+  --subject: #2855a6;       /* couleur de la matière (boutons, cartes, bordures, puces) */
+  --subject-soft: #e9eef9;  /* fond clair de la même couleur (sélections, encadrés) */
+  --subject-ink: #1d3f7d;   /* version foncée (textes colorés sur fond clair) */
+  --accent-2: #c62828;      /* 2e couleur de la matière : terminaisons en rouge (code des slides) */
+}
+
+/* Logo de la matière (en-tête, accueil, TNI) */
+.logo { background-image: url('../assets/logo.png'); }

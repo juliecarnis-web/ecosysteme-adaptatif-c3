@@ -1,0 +1,64 @@
+/* Géographie — ce qui est propre à cette matière. Chargé après socle.css et documents.css. */
+.res:hover, .res:focus-visible { border-color: var(--subject-ink); background: #e7f0fb; }
+.res-n { display: inline-block; min-width: 1.4em; padding: 0 .3em; border-radius: 1em; background: #a9cbee; color: #17305a; font-size: .75em; }
+.pdocs figcaption { font-size: clamp(16px, 1.6vh, 20px); color: #4a5568; margin-top: .5em; text-align: center; max-width: 60ch; }
+.pconsigne { font-weight: 700; color: #17305a; margin: .5em 0 .6em; }
+.pweye[aria-pressed="true"] { background: #e7f0fb; }
+.bq .xaide { font-size: 1em; margin-top: .5em; padding: .25em .5em; border: 1px dashed #5f7aa3; border-radius: 6px; }
+/* ───── Géographie : carte de repérage, vocabulaire illustré, « Ici / ailleurs » ───── */
+.hreperes { background: #fff; border: 2px solid var(--line); border-radius: 16px; padding: 12px 14px; display: grid; gap: 10px; }
+.hreperes figure.doc { margin: 0; }
+.hreperes figure.doc img { width: 100%; max-height: 62vh; object-fit: contain; }
+.hreperes ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px; }
+.hreperes li { display: grid; gap: 2px; background: var(--subject-soft); border-radius: 12px; padding: 8px 10px; line-height: 1.35; }
+.hreperes li b { color: var(--subject-ink); }
+.hreperes .rtype { font-size: .9rem; color: var(--subject-ink); font-style: italic; }
+.hreperes .remb { margin: 0; }
+.hvocab li img { width: 64px; height: 56px; object-fit: contain; aspect-ratio: auto; max-width: 64px; background: #fff; border-radius: 8px; }
+.hici li img { aspect-ratio: 4 / 3; max-width: 100%; }
+.hici li i { color: var(--subject-ink); }
+.viz-row.two:has(.hreperes) { grid-template-columns: 1fr; }
+.lesson .more a { font-weight: 700; }
+/* Géographie : texte d'au moins 17 px sur téléphone (légendes, questions, propositions, leçon). */
+@media (max-width: 700px) {
+  .ftexte figure.doc figcaption, figure.doc figcaption, .fcard .qrow .qdoc figure.doc.mini figcaption { font-size: max(17px, .8em); }
+  .flash .fmain .fcard .fchoices span, .flash .fchoices span, .flash .fchoices .lt { font-size: max(17px, calc(var(--z, 1) * 1rem)); }
+  .flash .fq.qtext, .flash .ftexte .texte { font-size: max(17px, 1em); }
+  .choice, .q, .instr, .box li, .hpersos li, .hreperes li, .hdocs li, .vnote, .hchange td { font-size: max(17px, 1em); }
+}
+.pplay .pmain.widerq { grid-template-columns: minmax(0, 34fr) minmax(0, 66fr); }
+.pplay .pdocs figure.pdoc figcaption { font-size: 16px; line-height: 1.3; }
+/* PDF des BEX : encadré d'impression */
+.xbexbox { margin: 12px 0; padding: 12px 16px; border-radius: 12px; background: var(--subject-soft); border: 1px solid var(--accent-2); }
+.xbexbox p { margin: 0 0 6px; }
+.xbexbox ul { margin: 0 0 8px; padding-left: 1.3em; }
+.xbexbox .actions { margin: 8px 0; }
+
+:root {
+  --matiere: var(--subject); --subject-texte: var(--subject-ink);
+  --shadow: 5px 5px 0 var(--subject);
+  --logo-entete: 46px; --logo-accueil: 220px; --carte-mode: 230px;
+  --pink: #f7a8c9;
+  --pink-soft: #fdeaf3;
+  --pink-ink: #b72b68;
+  --teal: #7fe0cd;
+  --teal-soft: #e3f8f3;
+  --teal-ink: #0b6e5d;
+  --yellow: #ffd96a;
+  --yellow-soft: #fff6d6;
+  --yellow-ink: #8a6a00;
+  --subject: #8cc152;       /* couleur de la matière (boutons, cartes, bordures, puces) */
+  --subject-soft: #eef7e5;  /* fond vert très clair (sélections, encadrés) */
+  --subject-ink: #2e5e16;   /* version foncée (textes colorés sur fond clair) */
+  --accent-2: #c5e3a5;
+  --on-subject: #17330c;   /* texte posé sur la couleur de la matière (le vert clair ne supporte pas le blanc) */
+}
+
+/* Logo de la matière (en-tête, accueil, TNI) */
+.logo { background-image: url('../assets/logo.png'); }
+.hero .logo { aspect-ratio: 560 / 412; }
+.brand .logo { width: 62px; height: 46px; }
+.ftop .logo { width: 72px; height: 54px; }
+.hero { grid-template-columns: 260px 1fr; }
+.hero .logo { max-width: 260px; }
+@media (max-width: 860px) { .hero { grid-template-columns: 1fr; } }

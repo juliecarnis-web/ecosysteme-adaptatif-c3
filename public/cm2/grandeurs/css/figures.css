@@ -1,0 +1,171 @@
+/* Famille « figures » : ce que la Géométrie et les Grandeurs et mesures ajoutent à « ateliers » (réponses sous une figure, tracés sur le cahier, QCM illustrés). */
+/* ═════════════ Géométrie ═════════════ */
+/* Figures : largeur proportionnelle à leur taille réelle (--u unités), jamais plus hautes que l'écran (--r = hauteur / largeur). */
+.fsvg { max-width: min(100%, calc(var(--u, 10) * 64px), calc(56vh / var(--ech) / var(--r, 1))) !important; overflow: visible; }
+ .fsvg text { font-family: var(--f-body); }
+ .fsvg .nom { font-weight: 700; }
+.figs { gap: 18px 26px; align-items: end; }
+ .zfig { width: 100%; }
+ .zfig .fsvg { margin: 0 auto; touch-action: manipulation; }
+.chs { width: 100%; }
+ .chs.grille { display: flex; flex-wrap: wrap; justify-content: center; align-items: start; gap: 8px 26px; }
+ .chs.grille > .champ:not(.court) { flex: 1 0 100%; }
+ .chs.grille > .champ.court { width: auto !important; flex: 0 1 230px; }
+.champ input[type=text].ct { width: 6em; text-align: center; }
+ .mes { font-size: 1.2rem; }
+.chx { display: flex !important; flex-wrap: wrap; gap: 8px; justify-content: center; font-weight: 400 !important; }
+.tracer { text-align: center; font-family: var(--f-title); font-size: 1.35rem; margin: 18px 0 6px; }
+ .juste-fig { text-align: center !important; }
+ .juste-fig h3 { margin-bottom: .6em; }
+ .juste-fig .fsvg { margin: 0 auto 12px; }
+ .ex ul.check { list-style: none; padding: 0; margin: 0 auto; width: fit-content; max-width: 100%; text-align: left; }
+ .ex ul.check li { padding: 3px 0; font-size: 1.1rem; }
+ .exo-t { font-size: 1.2rem; margin: 6px 0; }
+ .ex-actions.auto { margin-top: 8px; }
+.mode.soon { background: #fff; box-shadow: none; border-style: dashed; }
+ .mode.soon:hover { transform: none; }
+ .mode.soon .ico { background: #767676; }
+ .mode.soon .go { color: #5f5f5f; }
+ .lcartes.pas .fsvg { margin: auto; }
+ .cstep .fsvg { margin-left: auto; margin-right: auto; }
+ .box > .figs { margin: 14px 0; }
+ .vocab dt { white-space: nowrap; }
+.exo-sup .figs { align-items: center; width: 100%; }
+ .exo-sup .figs > .fsvg.geo { flex: 1 1 100%; max-width: min(100%, 560px) !important; }
+ .ex-instr, .champ > span { text-wrap: balance; }
+.champ .ins { flex-wrap: wrap; }
+ .picker { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+ @media (max-width: 700px) { .picker { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+ .ncard .ntitle { overflow-wrap: anywhere; }
+ @media (max-width: 400px) { .ncard { padding: 10px 6px; } .ncard .ntitle { font-size: .86rem; } }
+main .ex > .exo-sup > .fsvg, main .ex .zfig .fsvg { max-width: min(100%, calc(var(--u, 10) * 64px), calc(38vh / var(--ech) / var(--r, 1))) !important; }
+main .ex-actions[hidden], main .tracer[hidden] { display: none; }
+ .mes { display: inline-flex !important; align-items: center; gap: 10px; }
+@media (min-width: 900px) { main:has(.ex.pb) .lhead { margin-bottom: 4px; } main:has(.ex.pb) .lhead h1 { font-size: 1.75rem; margin-bottom: .2em; } main:has(.ex.pb) .lhead .lead { display: none; } main:has(.ex.pb) .lsteps { margin: 6px 0 8px; } main:has(.ex.pb) { padding-top: 14px !important; } main:has(.ex.pb) .ex-actions { margin-top: 12px; } }
+.tcah { border-collapse: collapse; margin: 8px auto; }
+ .tcah th { color: #c62828; font-family: var(--f-title); font-weight: 400; }
+ .tcah th, .tcah td { border: 2px solid #3a63c8; padding: .3em .9em; text-align: center; }
+/* Types de réponses des générateurs */
+.ordet { width: 100%; display: grid; gap: 12px; }
+ .od-ma { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+ .od-ma li { display: flex; align-items: center; gap: 10px; min-height: 44px; border: 2px dashed var(--line); border-radius: 12px; padding: 4px 8px; font-weight: 400; text-align: left; }
+ .od-ma li > b { flex: none; width: 1.9em; height: 1.9em; border-radius: 50%; background: var(--accent); color: #fff; display: grid; place-items: center; }
+ .od-ma li.vide > b { background: #fff; color: var(--mute); border: 2px solid var(--line); }
+ .od-ma li button { border: 0; background: none; text-align: left; flex: 1; min-height: 36px; padding: 2px 4px; }
+ .od-ma li:not(.vide) { border: 2px solid var(--accent); background: var(--accent-soft); }
+.od-reste { display: grid; gap: 8px; }
+ .od-reste button { border: 2px solid var(--ink); border-radius: 12px; background: #fff; padding: .45em .9em; min-height: 46px; text-align: left; }
+ .od-reste button:hover { background: var(--soft); }
+ .od-txt { margin: 4px 0; padding-left: 1.6em; text-align: left; }
+ .cmp .od-txt { display: inline-block; vertical-align: top; }
+.trous { margin: 0 auto; padding-left: 1.7em; text-align: left; font-weight: 400; display: grid; gap: 10px; max-width: 46em; }
+ .trous li { font-size: 1.1rem; line-height: 2; }
+ .trous select { font: inherit; font-weight: 700; padding: .2em .4em; border: 2px solid var(--ink); border-radius: 10px; background: var(--accent-soft); min-height: 42px; }
+.chx.long { display: grid !important; grid-template-columns: minmax(0, 1fr); width: min(100%, 44em); margin: 0 auto; }
+ .chx.long .chip { border-radius: 14px; text-align: left; min-height: 46px; }
+.bilan .bsup { max-width: 24em; }
+ .bilan .brep { font-weight: 700; }
+.exo-prog { width: fit-content; max-width: 100%; margin: 0 auto; text-align: left; }
+ .exo-prog .exo-t { text-align: left; margin: 3px 0; }
+.bilan .bsup { max-width: min(24em, 100%); overflow-x: auto; }
+ .bilan li { min-width: 0; }
+ @media (max-width: 640px) { .tcah { font-size: .88em; } .tcah th, .tcah td { padding: .25em .4em; } }
+.score { text-align: center; }
+ .bilan .od-txt { display: block; padding-left: 1.6em; list-style: decimal; }
+ .bilan .od-txt li { border: 0; padding: 0; border-radius: 0; }
+ .bfigs { display: flex; flex-wrap: wrap; gap: 8px; }
+ .bfigs > span { display: flex; gap: 6px; border: 1.5px solid var(--line); border-radius: 10px; padding: 6px; }
+ .bfigs .fsvg { width: 150px; max-height: 130px; }
+/* ═════ Étape 3 : En classe (géométrie) et instruments au TNI ═════ */
+.flash.ctni { position: relative; }
+ .ctni .pcol { position: relative; }
+.ctni .cvs, .ctni .cv { display: grid; justify-items: center; gap: 8px; width: 100%; grid-template-columns: minmax(0, 1fr); }
+ .ctni .cv .zfig { width: 100%; display: grid; justify-items: center; }
+ .ctni .cv .zfig .fsvg { width: 420px; max-width: 100%; margin: 0; }
+.ctni .cvr, .ctni .cvl { margin: 0; font-size: 20px; text-align: center; }
+ .ctni .cv .chip { cursor: default; }
+.ctni .od-txt { margin: 0; text-align: left; }
+ .ctni .od-txt.let { list-style: none; padding: 0; display: grid; gap: 4px; }
+ .ctni .od-txt.let b { display: inline-grid; place-items: center; width: 1.6em; height: 1.6em; border-radius: 50%; background: var(--ink); color: #fff; margin-right: .4em; }
+.ctni .trou { display: inline-block; min-width: 2.2em; border-bottom: 2px solid var(--ink); text-align: center; }
+ .ctni .trch { color: var(--mute); white-space: nowrap; }
+.ctni .crep .fsvg { width: 420px; max-width: 100%; }
+ .ctni .crep .tcah { font-size: 18px; }
+ .ctni .crep .prog-c { text-align: left; margin: 0; }
+.ctni .tracer { margin: 0; font-size: 20px; font-family: var(--f-title); }
+.ctni .tin2.cote { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+ .ctni .tcorr.cote { display: grid; align-items: center; column-gap: 18px; }
+ .ctni .tcorr.cote .crep { border-top: 0; border-left: 2px solid var(--line); padding: 0 0 0 14px; margin: 0; }
+/* Côte à côte : la consigne sur toute la largeur, la figure à gauche, les réponses (ou la correction) à droite. */
+.ctni .tin2.cote { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; column-gap: 18px; row-gap: 8px; }
+ .ctni .tin2.cote > .ten { display: contents; }
+.ctni .tin2.cote .ex-instr.cons, .ctni .tin2.cote .thint, .ctni .tin2.cote .tracer { grid-column: 1 / -1; justify-self: center; }
+ .ctni .tin2.cote .exo-sup { grid-column: 1; }
+ .ctni .tin2.cote > .tform, .ctni .tin2.cote .cvs, .ctni .tin2.cote > .crep { grid-column: 2; margin: 0; }
+.ctni .tin2.cote > .crep { border-top: 0; border-left: 2px solid var(--line); padding: 0 0 0 14px; align-self: stretch; align-content: center; }
+.ctni.n1 .tbox.trop::after { content: '⛶ Plein écran (F) pour tout voir'; }
+.ctni .tbox.trop { overflow-y: auto; }
+.ctni .chx { gap: 5px 6px; }
+ .ctni .chx .chip { min-height: 34px; padding: .05em .65em; font-size: 17px; }
+ .ctni .chs.grille { gap: 4px 16px; }
+ .ctni .chs.grille > .champ.court { flex: 0 1 auto; }
+ .ctni .champ input.ct { width: 4.2em; }
+.ctni .tform { gap: 6px; margin-top: 8px; }
+ .ctni .tform .chs { display: grid; gap: 6px; justify-items: center; grid-template-columns: minmax(0, 1fr); }
+ .ctni .tform .chs.grille { display: flex; }
+/* TNI : listes d'étapes, textes à trous et pavé de flèches resserrés (le texte reste à 16 px au moins). */
+.ctni .exo-t { font-size: 17px; margin: 2px 0; line-height: 1.3; }
+ .ctni .exo-prog .exo-t { margin: 1px 0; }
+.ctni .trous { gap: 2px; padding-left: 1.4em; }
+ .ctni .trous li { font-size: 17px; line-height: 1.55; }
+ .ctni .trous select { min-height: 32px; padding: 0 .2em; }
+.ctni .ordet { gap: 6px; }
+ .ctni .od-ma { gap: 3px; }
+ .ctni .od-ma li { min-height: 32px; padding: 1px 6px; font-size: 16px; }
+ .ctni .od-ma li.vide { min-height: 26px; }
+ .ctni .od-ma li > b { width: 1.5em; height: 1.5em; }
+ .ctni .od-reste { gap: 4px; }
+ .ctni .od-reste button { min-height: 32px; padding: .1em .6em; font-size: 16px; line-height: 1.25; }
+.ctni .od-txt { font-size: 17px; line-height: 1.3; }
+ .ctni .od-txt li { margin: 1px 0; }
+ .ctni .cvr, .ctni .cvl { font-size: 18px; }
+/* Versions resserrées : figures plus petites (jamais sous la taille minimale vérifiée par tenir.js). */
+.ctni .fp .exo-sup .fsvg, .ctni .fp .cv .zfig .fsvg, .ctni .fp .crep .fsvg, .ctni .fp .champ .zfig .fsvg { width: 300px; }
+ .ctni .fpp .exo-sup .fsvg, .ctni .fpp .cv .zfig .fsvg, .ctni .fpp .crep .fsvg, .ctni .fpp .champ .zfig .fsvg { width: 225px; }
+@media (max-width: 1180px) { .ctni .fctrl .lb { display: none; } .ctni .fctrl { gap: 4px; } .ctni .fctrl .btn { padding-left: 9px; padding-right: 9px; } }
+/* ───── Étape 4 : Réviser et QCM au TNI (géométrie) ───── */
+.qprog { max-width: 560px; margin: 0 auto 14px; text-align: left; }
+.q2 .qsup { display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr); align-content: center; }
+ .q2 .qsup .qprog { margin: 0; max-width: none; }
+.q2 .qprog .exo-t { font-size: 18px; }
+.qch .qrep .fsvg, .choices.qcm.avec-rep .qrep .fsvg { max-height: 46vh; }
+.qcmx .qfig .figs.n2 { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; }
+/* figures au TNI : leur hauteur suit l'agrandissement (tenir.js réduit tout ensemble, figures comprises) */
+.q2 .qfig { max-width: none; }
+ .q2 .qfig .fsvg { width: 100%; max-width: none; height: auto; max-height: 50vh; }
+.q2 .qfig .figs { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; align-items: center; }
+ .q2 .qfig .figs > * { flex: 1 1 0; min-width: 0; }
+ .q2 .qfig .figs .fsvg { max-height: 40vh; }
+.q2 .avec-rep .qrep .fsvg { width: 100%; max-width: none; height: auto; max-height: 25vh; }
+.q2 .q4 .qch.avec-rep { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+ .q2 .q4 .avec-rep .qrep .fsvg { max-height: 46vh; }
+.q2 .q4 .avec-rep .qc { flex-direction: column; padding-right: 10px; padding-top: 34px; }
+ .q2 .q4 .avec-rep .qc > b { position: absolute; left: 8px; top: 6px; }
+.q2 .qret .qfig .fsvg { max-height: 30vh; }
+.q2 .serre .qfig .fsvg { max-height: 34vh; }
+ .q2 .serre .qfig .figs .fsvg { max-height: 28vh; }
+ .q2 .serre .avec-rep .qrep .fsvg { max-height: 17vh; }
+ .q2 .q4.serre .avec-rep .qrep .fsvg { max-height: 30vh; }
+ .q2 .serre .qret .qfig .fsvg { max-height: 20vh; }
+.q2 .qfig .figs { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 6px; }
+ .q2 .qfig .figs > * { width: 100%; }
+.q2 .bas .qfig .fsvg { max-height: 22vh; }
+ .q2 .bas .avec-rep .qrep .fsvg { max-height: 26vh; }
+.q2 .sup2 .qsup { grid-template-columns: auto minmax(0, 1fr); align-items: center; column-gap: 18px; }
+ .q2 .sup2 .qsup .qfig .fsvg { max-height: 40vh; }
+.q2 .cote.q2c .qch.avec-rep { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+ .q2 .cote.q2c .qsup { align-self: center; }
+/* ───── Étape 5 : espace enseignant (géométrie) ───── */
+.ctni .q2c .cvs, .ctni .q2c .crep { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1.2em; text-align: left; align-items: start; }
+.ctni .q2c .cvs > .cv, .ctni .q2c .crep > .cv { grid-column: 1 / -1; }
+.xmsg.xcent { background: #eef6e9; border-color: #a8cf94; color: #1f3d12; }

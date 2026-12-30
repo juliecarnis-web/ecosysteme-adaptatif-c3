@@ -1,0 +1,3 @@
+// QCM illustré au tableau : le dessin de « À retenir », et les mises en page à essayer.
+export const solution = (Q, images) => (Q.sol && !images ? Q.sol : null);
+export function versionsQcm(Q, montree, images) { const sol = montree && Q.sol && !images; return images ? ['', 'q4', 'serre', 'q4 serre', 'q4 serre bas', ...(Q.texte ? ['sup2 q4 serre bas', 'cote q2c', 'cote q2c serre', 'cote q2c serre bas'] : [])] : Q.texte ? ['cote', 'sup2', '', 'cote serre', 'sup2 serre', 'serre', 'cote serre bas', 'sup2 serre bas', 'serre bas'] : Q.fig ? (sol ? ['cote', '', 'cote2', 'cote serre', 'serre', 'cote serre bas', 'serre bas'] : ['cote', '', 'cote serre', 'serre']) : sol ? ['', 'cote2', 'serre', 'cote2 serre'] : ['', 'serre']; }

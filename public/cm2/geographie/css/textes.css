@@ -1,0 +1,334 @@
+/* Famille « textes » : phrases à trous, mots à toucher, « En classe » autour d'une phrase ou d'un texte.
+   Chargée après « exercices » (langue) ou avant « documents » (histoire, géographie, EMC). */
+/* ───── Visuels de la langue : voir la fin du fichier ───── */
+
+/* ───── Mode En classe (TNI) ───── */
+body.tni-play .site-header { display: none; }
+body.tni-play main { max-width: none; padding: 0; }
+.flash { min-height: 100dvh; display: flex; flex-direction: column; background: var(--paper); user-select: none; }
+.ftop { display: flex; align-items: center; gap: 18px; padding: 14px 28px 8px; font-weight: 700; font-size: clamp(1rem, 1.6vw, 1.5rem); }
+.ftop .fnotion { display: flex; align-items: center; gap: 12px; }
+.ftop .fnotion b { font-family: var(--f-title); font-weight: 400; background: var(--subject); color: var(--on-subject); border-radius: 50%; width: 2.3em; height: 2.3em; display: grid; place-items: center; font-size: .9em; }
+.ftop .fcount { margin-left: auto; font-size: 1.2em; }
+.ftop img { height: 54px; }
+.ftimer { height: clamp(10px, 1.6vh, 18px); background: var(--soft); margin: 0 28px; border-radius: 999px; overflow: hidden; }
+.ftimer i { display: block; height: 100%; width: 100%; background: var(--subject); transition: width .1s linear; }
+.ftimer.low i { background: var(--pink-ink); }
+.fmain { flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 20px 5vw; gap: 2vh; }
+.finstr { font-family: var(--f-title); font-size: clamp(1.4rem, 3.2vw, 3rem); margin: 0; }
+.fq { font-size: clamp(3.5rem, 11vw, 11rem); font-weight: 700; line-height: 1.2; display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: .2em; }
+.fq.smaller { font-size: clamp(2.6rem, 7vw, 7rem); }
+.fchoices { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.6vw; max-width: 94vw; }
+.fchoices span { display: inline-flex; align-items: center; gap: .5em; border: 4px solid var(--subject); border-radius: 22px; padding: .1em .6em; font-size: clamp(1.8rem, 4.2vw, 4.2rem); font-weight: 700; background: #fff; }
+.fchoices .lt { font-family: var(--f-title); font-weight: 400; background: var(--subject); color: var(--on-subject); border-radius: 50%; width: 1.7em; height: 1.7em; display: grid; place-items: center; font-size: .6em; }
+.fclock { font-size: clamp(2rem, 5vw, 4.5rem); font-weight: 700; min-width: 3ch; font-variant-numeric: tabular-nums; }
+.fclock.low { color: var(--pink-ink); animation: pulse .6s ease-in-out infinite alternate; }
+.fstop { font-family: var(--f-title); font-size: clamp(1.8rem, 4.2vw, 4rem); background: var(--subject); color: var(--on-subject); padding: .2em 1em; border-radius: 22px; }
+.fans { background: var(--subject); color: var(--on-subject); border-radius: 28px; padding: 1.5vh 4vw; margin-top: 1vh; }
+.fans .lab { font-family: var(--f-title); font-size: clamp(1rem, 2vw, 1.8rem); opacity: .85; margin: 0; }
+.fans .val { font-size: clamp(3rem, 9vw, 9rem); font-weight: 700; line-height: 1.2; display: flex; justify-content: center; flex-wrap: wrap; gap: .2em; }
+.fans .val.smaller { font-size: clamp(2rem, 5vw, 5rem); }
+.fmain.compact { justify-content: flex-start; padding-top: 8px; gap: 1vh; }
+.fmain.compact .finstr { display: none; }
+.fmain.compact .fq { font-size: clamp(2rem, 5vw, 4.2rem); }
+.fmain.compact .fans { padding: .6vh 3vw; margin-top: 0; }
+.fmain.compact .fans .val { font-size: clamp(2rem, 4.5vw, 4rem); }
+.fmain.compact .fans .lab { display: none; }
+.fmethod { background: #fff; border: 3px dashed var(--subject); border-radius: 24px; padding: 1vh 3vw 2vh; width: min(1200px, 100%); text-align: left; overflow: visible; }
+.fmethod .sol li { font-size: clamp(1.15rem, 2.2vw, 2rem); padding-left: 56px; }
+.fmethod .sol li::before { width: 40px; height: 40px; font-size: 1.1rem; }
+.fctrl { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; padding: 14px 20px 22px; background: linear-gradient(transparent, var(--paper) 30%); }
+.fctrl .btn { min-height: 56px; font-size: 1.1rem; }
+.fctrl .btn.go { font-size: 1.5rem; padding: .6em 2em; min-width: 14em; }
+.fctrl .btn kbd { font-family: var(--f-body); font-size: .75em; opacity: .6; border: 1px solid currentColor; border-radius: 5px; padding: 0 .35em; }
+.fend h1 { text-align: center; margin: 24px 0 8px; }
+.recap { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; padding: 0 28px 20px; }
+.recap div { background: #fff; border: 2px solid var(--subject); border-radius: 16px; padding: 10px 14px; display: flex; flex-direction: column; gap: 4px; }
+.recap small { color: var(--mute); font-weight: 700; }
+.recap .rq { font-size: 1.25rem; font-weight: 700; }
+.recap .ra { font-size: 1.25rem; font-weight: 700; color: var(--teal-ink); }
+dialog.set { border: 3px solid var(--subject); border-radius: 24px; padding: 24px 28px; max-width: 560px; width: calc(100% - 32px); font-family: var(--f-body); background: var(--paper); }
+dialog.set::backdrop { background: rgba(0, 0, 0, .45); }
+/* ───── Adaptations ───── */
+@media (max-width: 860px) {
+  .hero { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+  .two-col { grid-template-columns: 1fr; }
+  .picker { grid-template-columns: repeat(2, 1fr); }
+  .site-header .in { flex-wrap: wrap; }
+}
+@media (max-width: 520px) {
+  main { padding: 18px 14px 80px; }
+  .ex-q { font-size: 2rem; }
+  .picker { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .ncard .nnum { font-size: 2rem; }
+  .box, .pstep { padding: 18px; }
+  .brand span:not(.logo) { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+@media print {
+  .site-header, .fctrl, .actions, .no-print { display: none !important; }
+  body { background: #fff; }
+  .recap { padding: 0; }
+}
+/* ───── TNI : cartes côte à côte (multi-niveaux) et QCM ───── */
+.fcards { display: grid; grid-template-columns: repeat(var(--n, 1), minmax(0, 1fr)); gap: 2vmin; width: 100%; align-items: stretch; justify-content: center; }
+.fcards:has(.fcard:only-child) { display: flex; flex-direction: column; align-items: center; }
+.fcard { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.2vh; min-width: 0; }
+.fcard.multi { container-type: inline-size; border: 3px solid var(--line); border-radius: 26px; background: #fff; padding: 2vh 1.2vw; }
+.fcard .lvl { font-family: var(--f-title); font-size: clamp(.9rem, 1.6vw, 1.5rem); background: var(--soft); border: 2px solid var(--subject); border-radius: 999px; padding: .1em .9em; }
+.fcard.multi .fq { font-size: clamp(1.6rem, 13cqi, 7rem); }
+.fcard.multi .fq.smaller { font-size: clamp(1.4rem, 8cqi, 4rem); }
+.fcard.multi .fchoices { gap: 1.2cqi; max-width: 100%; }
+.fcard.multi .fchoices span { font-size: clamp(1.1rem, 7cqi, 2.6rem); border-width: 3px; border-radius: 16px; }
+.fcard.multi .fans { width: 100%; padding: 1vh 1.5cqi; border-radius: 20px; }
+.fcard.multi .fans .val { font-size: clamp(1.6rem, 12cqi, 5rem); }
+.fcard.multi .fans .val.smaller { font-size: clamp(1.3rem, 8cqi, 3rem); }
+.fcard.multi .fmethod { font-size: clamp(.85rem, 3.4cqi, 1.3rem); text-align: left; width: 100%; }
+.fwhy { font-size: clamp(1rem, 2.2vw, 2rem); margin: .4em 0 0; line-height: 1.35; font-weight: 400; }
+.fcard.multi .fwhy { font-size: clamp(.9rem, 4cqi, 1.4rem); }
+.fmain.multi { justify-content: safe center; padding: 1vh 2vw; align-self: stretch; width: 100%; box-sizing: border-box; }
+.fmain.multi.compact .fq { font-size: clamp(1.4rem, 8cqi, 3.4rem); }
+@media (max-width: 760px), (max-aspect-ratio: 1/1) {
+  .fcards { grid-template-columns: minmax(0, 1fr); }
+  .fcard.multi { flex-direction: row; flex-wrap: wrap; justify-content: space-between; padding: 1.2vh 3vw; }
+  .fcard.multi .fq { font-size: clamp(1.6rem, 6cqi, 3rem); }
+}
+.fmain.multi.compact { justify-content: flex-start; }
+.fcard.multi .fmethod .sol, .fcard.multi .fmethod .sol li { font-size: clamp(.8rem, 3.3cqi, 1.3rem); line-height: 1.35; }
+.fcard.multi .fmethod .sol { padding-left: 0; margin: 0; }
+.fcard.multi .fmethod .sol li { margin: .5em 0; }
+.fcard.multi .fmethod { padding: 1vh 1.2cqi; }
+.fcard.multi .fmethod svg { max-width: 100%; height: auto; }
+.fq.qtext, .fq.qtext.smaller { font-size: clamp(1.7rem, 3.8vw, 4rem); line-height: 1.25; max-width: 90vw; font-weight: 700; }
+.fcard.multi .fq.qtext { font-size: clamp(1.2rem, 6cqi, 2.4rem); }
+.fcard:not(.multi) .fchoices span { font-size: clamp(1.4rem, 3vw, 3rem); }
+.fcard:not(.multi) .fans:has(.fwhy) .val { font-size: clamp(1.6rem, 3.6vw, 3.6rem); }
+.fcard:not(.multi) .fans:has(.fwhy) { padding: 1.2vh 3vw; max-width: 90vw; }
+.fcard:not(.multi) .fchoices:has(+ .fans) span, .fmain:has(.fwhy) .fchoices span { font-size: clamp(1.2rem, 2.3vw, 2.3rem); }
+.fmain:has(.fwhy) .fchoices { gap: 1vh 1.2vw; }
+.fmain:has(.fwhy) .fq.qtext { font-size: clamp(1.5rem, 3.2vw, 3.2rem); }
+.choices.stack { display: grid; grid-template-columns: minmax(0, 1fr); max-width: 760px; }
+.choices.stack .choice { justify-content: flex-start; text-align: left; }
+/* ───── Logo (l'image est définie dans theme.css) ───── */
+.logo { display: inline-block; flex: none; background-position: center; background-size: contain; background-repeat: no-repeat; }
+.brand .logo { width: 46px; height: 52px; }
+.hero .logo { width: 100%; max-width: 220px; aspect-ratio: 360 / 439; }
+.ftop .logo { width: 46px; height: 56px; }
+/* ───── Étude de la langue : phrases, mots, conjugaison ───── */
+.ex-q.phrase, .phrase { display: block; font-size: clamp(1.35rem, 3.2vw, 1.95rem); font-weight: 400; line-height: 1.9; margin: .2em 0 .7em; }
+.trou { display: inline-block; min-width: 4.2em; border-bottom: 3px solid var(--subject); margin: 0 .15em; height: 1.1em; vertical-align: baseline; }
+.inf { font-family: var(--f-title); font-size: .78em; color: var(--subject-ink); white-space: nowrap; }
+.vb { font-weight: 700; color: var(--subject-ink); text-decoration: underline wavy var(--subject); text-underline-offset: 6px; }
+.src { font-size: .9rem; color: var(--mute); margin: -.3em 0 1em; }
+.src i { font-style: italic; }
+.ctx { background: var(--soft); border-left: 5px solid var(--subject); border-radius: 0 14px 14px 0; padding: 10px 16px; margin: 0 0 14px; font-size: 1.02rem; line-height: 1.7; color: var(--ink-2); }
+.ctx .now { color: var(--ink); font-weight: 700; }
+.ctx .lab { display: block; font-family: var(--f-title); font-size: .95rem; color: var(--subject-ink); margin-bottom: 2px; }
+/* Mots cliquables (type « je clique sur les mots ») */
+.toks { line-height: 2.3; }
+.tok { font: inherit; color: inherit; background: none; border: 0; border-bottom: 2.5px dashed var(--line); border-radius: 8px; padding: .05em .2em; margin: 0 .03em; cursor: pointer; }
+.tok:hover:not(:disabled) { background: var(--subject-soft); border-bottom-color: var(--subject); }
+.tok[aria-pressed="true"] { background: var(--subject); color: var(--on-subject); border-bottom-color: var(--subject-ink); }
+.tok:disabled { cursor: default; }
+.tok.good { background: var(--teal-soft); color: var(--teal-ink); border-bottom: 3px solid var(--teal-ink); font-weight: 700; }
+.tok.bad { background: var(--bad-soft); color: var(--bad); border-bottom-color: var(--bad); text-decoration: line-through; }
+.tok.miss { border-bottom: 3px solid var(--teal-ink); color: var(--teal-ink); font-weight: 700; }
+.punct { margin-left: -.15em; }
+/* Analyse : sujet souligné, radical en bleu, terminaison en rouge */
+.suj { text-decoration: underline; text-decoration-color: var(--subject); text-decoration-thickness: 3px; text-underline-offset: 6px; }
+.pro { font-family: var(--f-title); font-size: .8em; color: var(--subject-ink); background: var(--subject-soft); border-radius: 999px; padding: 0 .55em; margin: 0 .2em; white-space: nowrap; }
+.rad { color: var(--subject-texte); font-weight: 700; }
+.ter { color: var(--accent-2); font-weight: 700; }
+.ecran { text-decoration: line-through; text-decoration-color: var(--accent-2); }
+.vbox { display: inline-block; border: 2.5px solid var(--subject); border-radius: 10px; padding: 0 .3em; }
+.ctab { border-collapse: separate; border-spacing: 0; margin: 6px 0; background: #fff; border: 2px solid var(--subject); border-radius: 14px; overflow: hidden; font-size: 1.15rem; }
+.ctab-wrap { margin: 0; }
+.ctab-wrap figcaption { font-family: var(--f-title); font-size: 1rem; padding: 0 0 6px; }
+.ctab td { padding: 5px 16px; border-bottom: 1.5px solid var(--line); }
+.ctab tr:last-child td { border-bottom: 0; }
+.ctab td:first-child { color: var(--mute); text-align: right; }
+.ctab tr.on td { background: var(--subject-soft); }
+.ctab tr.on td:first-child { color: var(--subject-ink); font-weight: 700; }
+.sentence-viz { font-size: 1.3rem; line-height: 2.1; background: #fff; border: 2px dashed var(--subject); border-radius: 16px; padding: 8px 18px; margin: 6px 0; }
+.sentence-viz figcaption { font-size: .92rem; color: var(--ink-2); line-height: 1.5; }
+.viz-row.two { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.chips.small .chip { min-height: 34px; padding: .2em .8em; font-size: .9rem; }
+.ex-input.word { font-size: 1.7rem; width: min(17rem, 100%); }
+.ncard.soon { opacity: .55; cursor: not-allowed; }
+.ncard.soon:hover { transform: none; border-color: var(--line); }
+.soon-tag { font-size: .75rem; font-weight: 700; color: var(--mute); }
+/* TNI : phrases et mots */
+.fq.qtext .trou { min-width: 3.5em; }
+.fq.qtext.toks, .fans .val .toks { line-height: 1.8; }
+.fq.qtext { display: block; text-align: center; }
+.fans .val.phrase-ans { font-size: clamp(1.4rem, 3.2vw, 3.2rem); font-weight: 400; display: block; line-height: 1.6; }
+.fans .val.phrase-ans b, .fans .val.phrase-ans .good { font-weight: 700; }
+.fans .tok.good, .fans .good { background: #fff; color: var(--subject-ink); border-radius: 10px; padding: 0 .2em; }
+.fcard.multi .fans .val.phrase-ans { font-size: clamp(1.1rem, 5cqi, 2.2rem); }
+.fsrc { font-size: clamp(.85rem, 1.2vw, 1.15rem); color: var(--mute); margin: 0; }
+.fctx { font-size: clamp(1rem, 1.8vw, 1.8rem); color: var(--ink-2); max-width: 88vw; line-height: 1.5; margin: 0; }
+.fcard.multi .fctx { font-size: clamp(.85rem, 3.4cqi, 1.3rem); }
+.fmethod .sentence-viz { font-size: clamp(1.1rem, 2vw, 1.8rem); }
+@media (max-width: 520px) {
+  .ex-q.phrase, .phrase { font-size: 1.3rem; line-height: 1.85; }
+  .ctab { font-size: 1rem; }
+  .ctab td { padding: 4px 10px; }
+}
+.textlist { margin: 0; padding-left: 1.2em; columns: 2 260px; }
+.textlist li { margin: .2em 0; break-inside: avoid; }
+.textlist small { color: var(--mute); }
+.tok.elid { padding-right: .02em; margin-right: 0; }
+.tok.glue { padding-left: .02em; margin-left: 0; }
+span.elid + span.glue, .fans .tok.glue { margin-left: 0; }
+.choices.stack .choice { font-size: 1.15rem; font-weight: 400; min-height: 54px; line-height: 1.45; }
+.fchoices.stack { flex-direction: column; align-items: stretch; max-width: 92vw; }
+.fchoices.stack span { font-size: clamp(1rem, 2vw, 1.9rem); font-weight: 400; justify-content: flex-start; text-align: left; border-width: 3px; }
+.fcard.multi .fchoices.stack span { font-size: clamp(.85rem, 3.6cqi, 1.3rem); }
+.phrase .from { display: inline-block; color: var(--ink-2); font-size: .82em; line-height: 1.5; margin-bottom: .2em; }
+.trou.short { min-width: 1.6em; }
+.gs { text-decoration: underline; text-decoration-color: #2e7d32; text-decoration-thickness: 3px; text-underline-offset: 6px; }
+.gv { text-decoration: underline; text-decoration-color: var(--subject); text-decoration-thickness: 3px; text-underline-offset: 10px; }
+/* Accueil : liste des sources repliable */
+.sources > summary { cursor: pointer; list-style: none; display: inline-flex; align-items: center; gap: .5em; font-weight: 700; color: var(--subject-texte); padding: .4em .2em; border-radius: 8px; }
+.sources > summary::-webkit-details-marker { display: none; }
+.sources > summary::before { content: ""; width: .55em; height: .55em; border-right: .18em solid currentColor; border-bottom: .18em solid currentColor; transform: rotate(-45deg); transition: transform .2s; margin-right: .15em; }
+.sources[open] > summary::before { transform: rotate(45deg); }
+.sources > summary:hover { text-decoration: underline; }
+.sources > summary:focus-visible { outline: 3px solid var(--subject); outline-offset: 2px; }
+.sources .textlist { margin-top: .6em; }
+/* ───── TNI : hiérarchie et ajustement à l'écran ─────
+   Phrase support grande, réponses plus discrètes, contenu centré verticalement.
+   classroom.js ajuste --z (facteur de taille du texte) pour que tout tienne
+   exactement dans l'écran disponible, quelle que soit sa taille. */
+.flash { height: 100dvh; min-height: 0; overflow: hidden; }
+.fmain { --z: 1; min-height: 0; overflow: auto; justify-content: safe center; padding: 1.5vh 2.5vw; gap: 1.6vh; width: 100%; box-sizing: border-box; }
+.fmain > .finstr { font-size: calc(var(--z) * clamp(1.2rem, 2.3vw, 2.8rem)); line-height: 1.25; max-width: 100%; }
+.fcards { gap: 1.4vw; }
+.fcard { gap: calc(var(--z) * 1.2vh); }
+.fcard:not(.multi) { max-width: 100%; }
+.flash .phrase { font-size: 1em; line-height: 1.5; margin: .1em 0; font-weight: inherit; }
+.flash .phrase .from { font-size: .62em; }
+.fq { font-size: calc(var(--z) * clamp(3rem, 9vw, 10rem)); }
+.fq.smaller { font-size: calc(var(--z) * clamp(2.4rem, 6vw, 7rem)); }
+.fq.qtext, .fq.qtext.smaller { font-size: calc(var(--z) * clamp(1.9rem, 4.2vw, 6rem)); line-height: 1.3; max-width: 100%; }
+.fmain:has(.fwhy) .fq.qtext { font-size: calc(var(--z) * clamp(1.6rem, 3.4vw, 4.4rem)); }
+.fchoices .lt { flex-shrink: 0; }
+.fchoices span { border-width: 3px; border-radius: 18px; }
+.fcard:not(.multi) .fchoices { gap: 1.2vh 1.4vw; max-width: 100%; }
+.fcard:not(.multi) .fchoices span { font-size: calc(var(--z) * clamp(1rem, 1.8vw, 2.4rem)); }
+.fcard:not(.multi) .fchoices.stack { max-width: min(100%, 64em); }
+.fcard:not(.multi) .fchoices.stack span { font-size: calc(var(--z) * clamp(.95rem, 1.6vw, 2.1rem)); }
+.fcard:not(.multi) .fchoices:has(+ .fans) span, .fmain:has(.fwhy) .fchoices span { font-size: calc(var(--z) * clamp(.95rem, 1.5vw, 2rem)); }
+.fans { box-sizing: border-box; max-width: 100%; }
+.fans .lab { font-size: calc(var(--z) * clamp(1rem, 1.6vw, 1.8rem)); }
+.fans .val { font-size: calc(var(--z) * clamp(2.6rem, 7vw, 8rem)); }
+.fans .val.smaller { font-size: calc(var(--z) * clamp(1.6rem, 3.4vw, 4.4rem)); }
+.fans .val.phrase-ans { font-size: calc(var(--z) * clamp(1.7rem, 3.8vw, 5.2rem)); line-height: 1.45; }
+.fcard:not(.multi) .fans:has(.fwhy) .val { font-size: calc(var(--z) * clamp(1.5rem, 3vw, 3.6rem)); }
+.fwhy { font-size: calc(var(--z) * clamp(1rem, 1.9vw, 2.2rem)); }
+.fctx { font-size: calc(var(--z) * clamp(1rem, 1.7vw, 2rem)); max-width: 100%; }
+.fsrc { font-size: calc(var(--z) * clamp(.85rem, 1.1vw, 1.3rem)); }
+.fmethod { font-size: calc(var(--z) * clamp(1rem, 1.6vw, 1.8rem)); }
+.fmain.compact .fq, .fmain.compact .fq.qtext { font-size: calc(var(--z) * clamp(1.6rem, 3.4vw, 4rem)); }
+.fmain.compact .fans .val { font-size: calc(var(--z) * clamp(1.6rem, 3.4vw, 4rem)); }
+/* Plusieurs niveaux côte à côte : tailles relatives à la largeur de la carte (cqi) */
+.fmain.multi { padding: 1.2vh 1.6vw; }
+.fmain.multi > .finstr { font-size: calc(var(--z) * clamp(1.1rem, 2vw, 2.6rem)); }
+.fcard.multi { padding: 1.6vh 1.4vw; }
+.fcard.multi .lvl { font-size: calc(var(--z) * clamp(.9rem, 3.6cqi, 1.6rem)); }
+.fcard.multi .finstr { font-size: calc(var(--z) * clamp(.95rem, 4.2cqi, 2rem)); line-height: 1.25; }
+.fcard.multi .fq { font-size: calc(var(--z) * clamp(1.6rem, 12cqi, 7rem)); }
+.fcard.multi .fq.smaller { font-size: calc(var(--z) * clamp(1.4rem, 8cqi, 4.4rem)); }
+.fcard.multi .fq.qtext { font-size: calc(var(--z) * clamp(1.1rem, 6.6cqi, 3.6rem)); }
+.fcard.multi .fchoices span { font-size: calc(var(--z) * clamp(.95rem, 5cqi, 2.4rem)); }
+.fcard.multi .fchoices.stack span { font-size: calc(var(--z) * clamp(.85rem, 4cqi, 1.9rem)); }
+.fcard.multi .fans .val { font-size: calc(var(--z) * clamp(1.5rem, 11cqi, 5.5rem)); }
+.fcard.multi .fans .val.smaller { font-size: calc(var(--z) * clamp(1.1rem, 6.5cqi, 3.2rem)); }
+.fcard.multi .fans .val.phrase-ans { font-size: calc(var(--z) * clamp(1.05rem, 6cqi, 3rem)); }
+.fcard.multi .fwhy { font-size: calc(var(--z) * clamp(.9rem, 4cqi, 1.6rem)); }
+.fcard.multi .fctx { font-size: calc(var(--z) * clamp(.85rem, 3.6cqi, 1.6rem)); }
+.fcard.multi .fmethod, .fcard.multi .fmethod .sol, .fcard.multi .fmethod .sol li { font-size: calc(var(--z) * clamp(.8rem, 3.4cqi, 1.5rem)); }
+.fmain.multi.compact .fq, .fmain.multi.compact .fq.qtext { font-size: calc(var(--z) * clamp(1.1rem, 6cqi, 3rem)); }
+@media (max-width: 760px), (max-aspect-ratio: 1/1) {
+  .fcard.multi .fq.qtext { font-size: calc(var(--z) * clamp(1.1rem, 4.6cqi, 3rem)); }
+  .fcard.multi .fchoices span { font-size: calc(var(--z) * clamp(.95rem, 3.4cqi, 2rem)); }
+  .fcard.multi .fchoices.stack span { font-size: calc(var(--z) * clamp(.85rem, 3cqi, 1.7rem)); }
+}
+.fcard:not(.multi) .fchoices span { font-size: calc(var(--z) * clamp(.95rem, 1.5vw, 2rem)); }
+.fcard:not(.multi) .fchoices.stack span { font-size: calc(var(--z) * clamp(.9rem, 1.4vw, 1.9rem)); }
+/* ───── Conjugaison brute ───── */
+.cjf .pro { color: var(--subject-ink); }
+.cjf .inf { font-size: .7em; color: var(--ink-2); font-weight: 400; }
+.cjgrid { border-collapse: separate; border-spacing: 0 .25em; margin: .2em auto; text-align: left; }
+.cjgrid caption { font-family: var(--f-title); font-size: 1.15em; padding-bottom: .3em; color: var(--subject-ink); }
+.cjgrid th { font-weight: 700; padding: .1em .8em .1em 0; white-space: nowrap; color: var(--subject-ink); }
+.cjgrid td { padding: .1em 0; }
+.cjgrid .trou { display: inline-block; min-width: 6em; }
+.cjgrid.in input { font: inherit; font-size: 1.2rem; padding: .35em .6em; border: 2px solid var(--line); border-radius: 10px; width: min(17em, 60vw); }
+.cjgrid.in input:focus { border-color: var(--subject); outline: 3px solid var(--soft); }
+.cjgrid.in td.good input { border-color: #2e7d32; background: #eef7ee; }
+.cjgrid.in td.bad input { border-color: var(--pink-ink); background: #fdf0f3; }
+.cjgrid .fix { display: block; color: #2e7d32; font-weight: 700; padding: .15em .2em 0; }
+.cjgrid .fix:empty { display: none; }
+.ex-form.tab { flex-direction: column; align-items: center; }
+/* TNI */
+.fq.cjq { font-size: calc(var(--z) * clamp(1.4rem, 3vw, 3.8rem)); font-weight: 400; display: block; }
+.fq.cjq .trou { min-width: 7em; }
+.fans.tab .val, .fcard:not(.multi) .fans.tab .val.smaller { font-size: calc(var(--z) * clamp(1.3rem, 2.7vw, 3.4rem)); font-weight: 400; display: block; }
+.fans.tab .cjgrid caption, .fans.tab .cjgrid th { color: #fff; }
+.fcard.multi .fq.cjq { font-size: calc(var(--z) * clamp(.95rem, 5.4cqi, 2.6rem)); }
+.fcard.multi .fans.tab .val.smaller { font-size: calc(var(--z) * clamp(.9rem, 5cqi, 2.4rem)); }
+.cjf .nw { white-space: nowrap; }
+.fq .cjf { display: inline; }
+/* ───── Écran d'exercice (Apprendre, Réviser, S'entraîner) : pleine largeur, centré, texte qui suit l'écran ─────
+   Les tailles suivent la largeur ET la hauteur de l'écran (min(vw, vh)) pour rester lisibles sans défiler. */
+main:has(#exo) { max-width: none; width: 100%; box-sizing: border-box; padding: 2vh clamp(16px, 4vw, 80px) 3vh; min-height: calc(100dvh - var(--hh, 72px)); display: flex; flex-direction: column; }
+main:has(#exo) > .prog, main:has(#exo) > .dots, main:has(#exo) > .lhead, main:has(#exo) > h1 { width: 100%; max-width: 1500px; margin-left: auto; margin-right: auto; }
+#exo { flex: 1; display: flex; flex-direction: column; justify-content: safe center; width: 100%; }
+#exo .ex { width: 100%; max-width: 1500px; margin: 0 auto; }
+#exo .ex-instr { font-size: clamp(1.15rem, min(2.4vw, 3vh), 2.1rem); line-height: 1.35; margin-bottom: .6em; }
+#exo .ex-q { font-size: clamp(2rem, min(6vw, 8vh), 5.5rem); }
+#exo .ex-q.phrase, #exo .ex-q.toks { font-size: clamp(1.35rem, min(3.6vw, 4.6vh), 3.2rem); line-height: 1.75; }
+#exo .ex-q .phrase { font-size: 1em; }
+#exo .choice { font-size: clamp(1.15rem, min(2.2vw, 2.8vh), 2rem); min-height: clamp(56px, 7vh, 96px); }
+#exo .choice .lt { font-size: .75em; }
+#exo .choices { grid-template-columns: repeat(auto-fit, minmax(clamp(150px, 14vw, 280px), 1fr)); gap: clamp(10px, 1.2vw, 20px); }
+#exo .choices.stack { max-width: min(100%, 1100px); }
+#exo .ex-input { font-size: clamp(1.6rem, min(3.2vw, 4vh), 2.8rem); width: min(clamp(15rem, 24vw, 26rem), 100%); }
+#exo .ex-input.word { width: min(clamp(17rem, 30vw, 32rem), 100%); }
+#exo .btn.big { font-size: clamp(1.05rem, min(1.8vw, 2.3vh), 1.5rem); }
+#exo .fb, #exo .sol li, #exo .vnote { font-size: clamp(1.05rem, min(1.8vw, 2.2vh), 1.5rem); }
+#exo .fb strong.v { font-size: 1.05em; }
+#exo .cjgrid.in { font-size: clamp(1.1rem, min(2.2vw, 2.8vh), 2rem); }
+#exo .cjgrid.in input { font-size: 1em; width: min(14em, 55vw); }
+#exo .cjgrid.in td, #exo .cjgrid.in th { padding-top: .15em; padding-bottom: .15em; }
+#exo .timer { max-width: 100%; }
+@media (max-width: 520px) {
+  main:has(#exo) { padding: 12px 14px 40px; min-height: 0; }
+  #exo { justify-content: flex-start; }
+}
+#exo .ex-input::placeholder { font-size: .62em; font-weight: 400; }
+#exo .ex-q.concept { font-size: clamp(1.5rem, min(3.4vw, 5vh), 3.4rem); line-height: 1.35; }
+#exo .choices.stack { grid-template-columns: minmax(0, 1fr); }
+#exo .ctx { font-size: clamp(1.05rem, min(1.9vw, 2.6vh), 1.9rem); line-height: 1.6; }
+.offs { margin: .3em 0 0; font-style: italic; }
+.fctx-lab { font-weight: 700; color: var(--subject-ink); }
+/* ───── Orthographe : homophones, tests de remplacement, noyau, trous numérotés ───── */
+.hom { color: var(--subject-ink); background: var(--subject-soft); border-radius: 6px; padding: 0 .15em; }
+.tst-ok { color: #1b5e20; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.tst-ko { color: var(--bad); text-decoration: line-through; text-decoration-thickness: 2px; }
+sup.num { font-family: var(--f-body); font-size: .62em; font-weight: 700; color: var(--subject-ink); margin-left: .05em; }
+.noy { font-weight: 700; color: var(--subject-ink); border-bottom: 3px double var(--subject); }
+.homtab td { padding: .15em .6em; vertical-align: top; }
+.homtab td:first-child { white-space: nowrap; }
+.ex-q.phrase .from { display: block; font-size: .8em; color: var(--ink-2); margin-bottom: .15em; }
+@media (max-width: 560px) {
+  .table th, .table td { padding: 8px 6px; }
+  .minibar { width: 56px; }
+  .cjgrid th { white-space: normal; max-width: 9em; }
+  .cjgrid.in input { width: min(12em, 46vw); }
+  .homtab td:first-child { white-space: normal; }
+}
+.hero .logo { height: auto; }

@@ -1,0 +1,9 @@
+{
+ "v": 1,
+ "iter": 310000,
+ "salt": "ZWNvc3lzdGVtZS1jeWNsZTM6d694goBF6g3n5ScNFnXDnA==",
+ "check": "qZegP6pC+szcAapt/mKg5IXG8KiXk53wKo0+FGZZTYFm8z4=",
+ "manuel": true,
+ "groupe": true,
+ "n": 30
+}

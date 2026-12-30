@@ -1,0 +1,11 @@
+{
+  "name": "ecosysteme-dmc-cycle3",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Écosystème DMC! Cycle 3",
+  "scripts": {
+    "chiffrer": "node outils/chiffrer.mjs",
+    "controler": "node outils/controler.mjs"
+  }
+}

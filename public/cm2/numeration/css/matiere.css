@@ -1,0 +1,38 @@
+/* Numération — couleurs et réglages propres à cette matière. Chargé après socle.css et ateliers.css. */
+:root {
+  --ink: #141414;
+  --ink-2: #474747;
+  --mute: #767676;
+  --paper: #fdfcf9;
+  --card: #ffffff;
+  --line: #e9e6dd;
+  --soft: #f6f4ee;
+  --pink: #ef9a9a;
+  --pink-soft: #fdecea;
+  --pink-ink: #c62828;
+  --teal: #a5d6a7;
+  --teal-soft: #e8f5e9;
+  --teal-ink: #2e7d32;
+  --yellow: #ffcc80;
+  --yellow-soft: #fff3e0;
+  --yellow-ink: #9a5b00;
+  --bad: #b45309;
+  --bad-soft: #fff4e5;
+  --radius: 18px;
+  --f-title: 'Playwrite FR Moderne', 'Playwrite FR Trad', 'Segoe Script', 'Bradley Hand', 'Snell Roundhand', 'Comic Sans MS', cursive;
+  --f-body: 'Andika', 'Atkinson Hyperlegible', 'Trebuchet MS', 'Segoe UI', system-ui, sans-serif;
+  --shadow: 5px 5px 0 var(--ink);
+  --accent: #c62828;
+  --accent-soft: #fdecea;
+  --accent-ink: #8e1b1b;
+  --carry: #c62828;
+  --blue: #1f4fbf;
+}
+/* ───── Espace enseignant : couleurs de la matière (noir) et logo ───── */
+:root { --subject: #c62828; --subject-soft: #fdecea; --subject-ink: #8e1b1b; --accent-2: #c62828; }
+/* ═════════════ Numération : familles de chapitres, représentations, atelier ═════════════ */
+:root { --mio: #dcefd8; --mio-i: #2e6b32; --mil: #d9e7fb; --mil-i: #1c4e9c; --uni: #ffe6cc; --uni-i: #9a4400; }
+ .box .rouge { color: var(--accent); font-weight: 700; }
+.lcarte { position: relative; min-width: 0; background: #fff8ee; border-radius: 16px; padding: 16px 16px 12px; text-align: center; }
+ .lmemo td:last-child p { font-size: 1.3rem; }
+ .lmemo tbody tr:nth-child(3) { background: #f0f7e9; }

@@ -1,0 +1,64 @@
+/* Compréhension — ce qui est propre à cette matière. Chargé après socle.css, exercices.css, textes.css et supports.css. */
+/* Recto : texte du manuel à gauche, consigne et questions à droite. Le texte grandit (--bz) pour remplir la page. */
+.bbody { flex: 1; min-height: 0; overflow: hidden; --bz: 2; font-size: calc(12pt * var(--bz)); line-height: 1.42;
+  display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 8mm; }
+.bbody.bwide { grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr); }
+.bbody.bch0, .bbody.bch4, .bbody.bch7 { grid-template-columns: minmax(0, 2.1fr) minmax(0, 1fr); }
+ /* textes longs, questions courtes */
+.bbody.bch5 { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); }
+ /* les 4 illustrations sous les questions, à droite */
+.pgrid4 { flex: 1 1 auto; min-height: 0; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 3mm; margin-top: 2mm; }
+.pgrid4 img { width: 100%; height: 100%; min-height: 0; object-fit: contain; }
+.bbody.bch0 .xtexte .ppas, .bbody.bch0 .xtexte p { margin-bottom: .25em; }
+.bbody.bch0 { grid-template-columns: minmax(0, 2.5fr) minmax(0, 1fr); gap: 6mm; }
+.bbody.bch0 .xtexte { line-height: 1.32; }
+.bcol { min-height: 0; overflow: hidden; display: flex; flex-direction: column; }
+.bbody .xtexte { font-size: 1em; line-height: 1.42; }
+.bbody .ptitre { font-family: var(--f-title); color: #9a3d04; margin: 0 0 .3em; font-size: 1em; }
+.bbody .pban { max-height: 30mm; width: auto; max-width: 100%; margin: 0 0 3mm; flex: none; }
+.bbody .pimg { flex: 1 1 auto; min-height: 30mm; margin: 2mm 0 0; display: flex; align-items: center; justify-content: center; }
+.bbody .pimg img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }
+.bbody .ptexte { flex: none; }
+.bbody .xcons { font-size: .82em; font-weight: 700; color: #9a3d04; margin: 0 0 .6em; line-height: 1.35; }
+.bbody .xql { margin: 0; padding-left: 1.4em; }
+.bbody .xql li { margin: 0 0 .5em; }
+.bbody .xlines { margin-top: 2mm; }
+.bbody .pomis { font-size: 12pt; }
+/* Projection : sur téléphone, la page défile ; questions du détective numérotées. */
+@media (max-height: 820px) { .pplay .fctrl .btn.go { padding-top: 8px; padding-bottom: 8px; } }
+@media (max-width: 899px) { .pplay .pmain { grid-template-rows: none; } }
+@media (max-width: 700px) { .flash.pplay { height: auto; min-height: 100dvh; overflow: visible; } }
+.pql li.pinl { display: list-item; }
+.pql li.pinl .pqq { white-space: normal; }
+.pcorr b, .xc b { color: inherit; }
+.schema.chain { align-items: normal; flex-wrap: nowrap; }
+
+/* Verso des BEX : le souligné suit l'agrandissement du cahier. */
+.btext u { text-decoration-thickness: calc(.3mm * var(--zt)); text-underline-offset: calc(1mm * var(--zt)); }
+.btext u.g { text-decoration-color: #1f8a3b; }
+
+:root {
+  --matiere: var(--subject);
+  --logo-entete: 46px; --logo-accueil: 220px; --carte-mode: 230px;
+  --logo-l: 44px; --logo-h: 54px; --logo-fiche-l: 34px; --logo-fiche-h: 42px;
+  --shadow: 5px 5px 0 var(--subject);
+  /* teintes des fiches (orangé) */
+  --fiche: var(--subject); --fiche-titre: var(--subject-ink); --fiche-doux: #5b4a3f; --fiche-bord: #d6c3b4; --fiche-ligne: #efe2d8; --fiche-trait: #e4d4c7; --fiche-pointille: #d9a57c; --fiche-note: #fff7ef; --fiche-ombre: 60, 30, 10;
+  --pink: #f7a8c9;
+  --pink-soft: #fdeaf3;
+  --pink-ink: #b72b68;
+  --teal: #7fe0cd;
+  --teal-soft: #e3f8f3;
+  --teal-ink: #0b6e5d;
+  --yellow: #ffd96a;
+  --yellow-soft: #fff6d6;
+  --yellow-ink: #8a6a00;
+  --subject: #c4520a;       /* couleur de la matière (boutons, cartes, bordures, puces) — blanc dessus : 4,6:1 */
+  --subject-soft: #ffefe2;  /* fond clair de la même couleur (sélections, encadrés) */
+  --subject-ink: #9a3d04;   /* version foncée (textes colorés sur fond clair) */
+  --accent-2: #dd722c;      /* orange vif du logo : décor uniquement */
+}
+
+/* Logo de la matière (en-tête, accueil, TNI) */
+.logo { background-image: url('../assets/logo.png'); }
+.hero .logo { aspect-ratio: 358 / 440; }

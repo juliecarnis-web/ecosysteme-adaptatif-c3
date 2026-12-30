@@ -1,0 +1,53 @@
+/* EMC — ce qui est propre à cette matière. Chargé après socle.css et documents.css. */
+/* FAMILLE « DOCUMENTS » — leçons, questions et espace enseignant autour d’un document (EMC, Géographie, Histoire). */
+@font-face { font-family: 'Andika'; src: url('../../../commun/fonts/Andika-Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Andika'; src: url('../../../commun/fonts/Andika-BoldItalic.ttf') format('truetype'); font-weight: 700; font-style: italic; font-display: swap; }
+.ecles dt::first-letter { text-transform: uppercase; }
+.ftop .fcount, .ftop .fclock { flex: none; }
+/* Petit écran d'ordinateur : si le texte devait passer sous 16 px, la zone grossit et défile. */
+.fmain.scrolly { overflow-y: auto; justify-content: flex-start; }
+.fmain.multi .ftexte .texte.sup .bulles { gap: .2em; }
+.bq.bcols { column-count: 2; column-gap: 8mm; }
+.bq.bcols .xql li, .bq.bcols .xaide { break-inside: avoid; }
+.bq.bcols .xlines { column-span: all; }
+/* Images des leçons d'EMC (petites, recadrées dans les mémos) : ouvertes depuis un QCM, elles remplissent l'écran du zoom. */
+body:has(.qdoc) .zoomer .zstage img { width: 100%; height: 100%; }
+
+/* ═════════════════════════════════════════════════════════════════════
+   THÈME DE LA MATIÈRE — couleurs et logo.
+   Calcul mental : noir #141414.  Étude de la langue : bleu roi #2855a6.  Orthographe : vert #33702a.
+   Lecture-compréhension : orange #c4520a.  Histoire : bleu marine #1f3f75.
+   EMC : gris clair, la couleur de la matière dans la classe. Le gris clair #d9dbde sert de fond et de décor ;
+   un gris anthracite #50565d porte les boutons et les textes en couleur (texte blanc dessus : 7,4:1 ; un texte blanc
+   sur gris clair ne serait pas lisible).
+   ═════════════════════════════════════════════════════════════════════ */
+
+:root {
+  --matiere: var(--subject);
+  --logo-entete: 46px; --logo-accueil: 220px; --carte-mode: 230px;
+  --pink: #f7a8c9;
+  --pink-soft: #fdeaf3;
+  --pink-ink: #b72b68;
+  --teal: #7fe0cd;
+  --teal-soft: #e3f8f3;
+  --teal-ink: #0b6e5d;
+  --yellow: #ffd96a;
+  --yellow-soft: #fff6d6;
+  --yellow-ink: #8a6a00;
+  --subject: #50565d;       /* gris anthracite : boutons, puces, bordures fortes (lisible avec un texte blanc) */
+  --subject-soft: #eceef0;  /* gris très clair : sélections, encadrés */
+  --subject-ink: #33383d;   /* texte coloré sur fond clair */
+  --accent-2: #d9dbde;      /* GRIS CLAIR, couleur de l'EMC dans la classe : décor (bandeaux, ombres, cartes) */
+  --shadow: 5px 5px 0 var(--accent-2);
+}
+
+/* Logo de la matière (en-tête, accueil, TNI) */
+.logo { background-image: url('../assets/logo.png'); }
+.hero .logo { aspect-ratio: 560 / 412; }
+.brand .logo { width: 62px; height: 46px; }
+.ftop .logo { width: 72px; height: 54px; }
+.hero { grid-template-columns: 260px 1fr; }
+.hero .logo { max-width: 260px; }
+@media (max-width: 860px) { .hero { grid-template-columns: 1fr; } }
+/* Bandeau gris clair sous l'en-tête et autour des cartes de notion */
+.site-header { border-bottom: 6px solid var(--accent-2); }

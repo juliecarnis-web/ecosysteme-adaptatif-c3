@@ -1,0 +1,215 @@
+/* Géométrie — couleurs, figures, instruments, fiches. Chargé après socle.css, ateliers.css et figures.css. */
+:root {
+  --ink: #141414;
+  --ink-2: #474747;
+  --mute: #767676;
+  --paper: #fdfcf9;
+  --card: #ffffff;
+  --line: #e9e6dd;
+  --soft: #f6f4ee;
+  --pink: #a9d18e;
+  --pink-soft: #eaf4e2;
+  --pink-ink: #3f7f1f;
+  --teal: #a5d6a7;
+  --teal-soft: #e8f5e9;
+  --teal-ink: #2e7d32;
+  --yellow: #ffcc80;
+  --yellow-soft: #fff3e0;
+  --yellow-ink: #9a5b00;
+  --bad: #b45309;
+  --bad-soft: #fff4e5;
+  --radius: 18px;
+  --f-title: 'Playwrite FR Moderne', 'Playwrite FR Trad', 'Segoe Script', 'Bradley Hand', 'Snell Roundhand', 'Comic Sans MS', cursive;
+  --f-body: 'Andika', 'Atkinson Hyperlegible', 'Trebuchet MS', 'Segoe UI', system-ui, sans-serif;
+  --shadow: 5px 5px 0 var(--ink);
+  --accent: #3f7f1f;
+  --accent-soft: #eaf4e2;
+  --accent-ink: #2c5c14;
+  --carry: #c62828;
+  --blue: #1f4fbf;
+}
+/* ───── Espace enseignant : couleurs de la matière (noir) et logo ───── */
+:root { --subject: #3f7f1f; --subject-soft: #eaf4e2; --subject-ink: #2c5c14; --accent-2: #57a639; --prairie: #57a639; }
+/* ═════════════ Numération : familles de chapitres, représentations, atelier ═════════════ */
+:root { --mio: #dcefd8; --mio-i: #2e6b32; --mil: #d9e7fb; --mil-i: #1c4e9c; --uni: #ffe6cc; --uni-i: #9a4400; }
+ .box .rouge { color: #c62828; font-weight: 700; }
+.lcarte { position: relative; min-width: 0; background: #f4f9ef; border-radius: 16px; padding: 16px 16px 12px; text-align: center; }
+.cas text { font-size: 19px; font-weight: 700; fill: #2b2b2b; }
+ .cas { --cell: 46px; }
+main .exo-sup > .fsvg.sol3, main .frame > .fsvg.sol3, main .cstep .fsvg.sol3 { max-width: min(100%, 330px, calc(44vh / var(--ech) / var(--r, 1))) !important; }
+ main .cstep .fsvg.sol3 { max-width: 260px !important; }
+ .fnom { margin: 0; flex: 0 1 150px; min-width: 110px; text-align: center; display: grid; align-items: end; justify-items: center; }
+ .fnom .fsvg { width: 100%; max-height: 190px; }
+ .fnom figcaption { font-weight: 700; }
+ .cstep .fnom { flex-basis: 170px; }
+ .frame .fnom { flex-basis: 200px; }
+.cib { cursor: pointer; }
+ .cib > * { fill: transparent; stroke: transparent; stroke-linecap: round; }
+ .cib:focus { outline: none; }
+ .cib:focus-visible > *, .cib:hover > * { stroke: #57a639; stroke-opacity: .5; }
+ .cib > circle, .cib > .plein { stroke-width: 3; }
+ .cib:hover > circle, .cib:hover > .plein { fill: #57a639; fill-opacity: .28; stroke-opacity: 1; }
+.cib.sel > * { stroke: #3f7f1f; stroke-opacity: .62; }
+ .cib.sel > circle, .cib.sel > .plein { fill: #57a639; fill-opacity: .42; stroke-opacity: 1; stroke-width: 4; }
+ .cib:focus-visible > circle, .cib:focus-visible > .plein { stroke-opacity: 1; stroke-width: 4; }
+[data-fige] .cib { cursor: default; pointer-events: none; }
+ [data-fige] .chip, [data-fige] .fgb { cursor: default; }
+.fgs { display: grid !important; grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); gap: 12px; width: 100%; }
+ .fgb { position: relative; display: grid; place-items: center; background: #fff; border: 2.5px solid var(--ink); border-radius: 16px; padding: 34px 10px 12px; min-height: 130px; }
+ .fgb > b { position: absolute; top: 6px; left: 8px; width: 1.9em; height: 1.9em; border-radius: 50%; background: var(--ink); color: #fff; display: grid; place-items: center; }
+ .fgb .fsvg { width: 92%; max-height: 170px; margin: 0; }
+ .fgb[aria-pressed="true"] { border-color: var(--accent); border-width: 4px; background: var(--accent-soft); padding: 32.5px 8.5px 10.5px; }
+ .fgb[aria-pressed="true"] > b { background: var(--accent); }
+ .fgb[aria-pressed="true"]::after { content: '✓'; position: absolute; top: 4px; right: 10px; font-size: 1.5rem; font-weight: 700; color: var(--accent); }
+.sym { width: 1.35em; height: 1.35em; vertical-align: -.32em; }
+ .fl { width: 1.35em; height: 1.35em; vertical-align: -.3em; }
+ .fleches { display: inline-flex; flex-wrap: wrap; gap: .1em .2em; justify-content: center; }
+ .fleches .fl { width: 1.7em; height: 1.7em; }
+.fl-cadre { display: flex; justify-content: center; align-items: center; width: fit-content; max-width: 100%; min-height: 3em; margin: 10px auto; padding: 6px 16px; border: 2px solid var(--prairie); border-radius: 14px; background: #fff; }
+.traj { width: 100%; }
+ .traj .fl-cadre { width: min(100%, 560px); background: var(--accent-soft); border-style: dashed; }
+ .pave { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+ .pave button { width: 58px; height: 52px; border: 2px solid var(--ink); border-radius: 12px; background: #fff; display: grid; place-items: center; font-size: 1.3rem; }
+ .pave .fl { width: 30px; height: 30px; }
+ .pave button:disabled { opacity: .35; }
+.ang { position: relative; font-weight: 700; white-space: nowrap; }
+ .ang i { position: absolute; left: 0; right: 0; top: -.12em; height: .3em; border: solid currentColor; border-width: .09em 0 0; border-radius: 50% 50% 0 0 / 100% 100% 0 0; }
+ [data-av][aria-pressed="true"] { outline: 4px solid var(--prairie); outline-offset: 2px; }
+.lcartes.pas .lcarte { display: flex; flex-direction: column; }
+ .lcarte .fl-cadre { margin: 8px auto; }
+.sol3 { max-height: none; }
+ .exo-sup .figs > .fsvg.cas { flex: 0 1 380px; }
+.champ .sym { width: 1.9em; height: 1.9em; }
+ .chs.grille > .champ.nomme { flex: 1 1 250px; }
+@media (max-width: 640px) { .fnom { flex-basis: 42%; min-width: 0; } .fgs { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; } .fgb { min-height: 110px; padding: 26px 6px 8px; } .fgb .fsvg { width: 90%; } .exo-sup { padding: 8px; } .chs.grille > .champ.court { flex-basis: 44%; } .frame .fnom, .cstep .fnom { flex-basis: 44%; } .pave button { width: 50px; } }
+ @media (max-width: 640px) { .chs.grille > .champ.court.nomme { flex: 1 0 100%; } }
+/* Module « Déplier un solide » : tient en entier à l'écran (--dh : hauteur du dessin). */
+.deplier h2 { text-align: center; }
+ .dp-choix { justify-content: center; gap: 8px; }
+ .dp-vue { display: grid; place-items: center; margin: 12px 0; touch-action: none; cursor: grab; border-radius: 18px; background: #fff; border: 2px solid var(--line); user-select: none; -webkit-user-select: none; min-width: 0; }
+ .dp-vue:active { cursor: grabbing; }
+ .dp-vue .fsvg { width: 100%; height: auto; max-width: min(100%, calc(var(--dh, 60vh) * 1.4545)) !important; margin: 0; }
+ .dp-boule { display: grid; justify-items: center; align-content: center; gap: 12px; padding: 20px; }
+ .dp-boule .fsvg { width: 220px; }
+.dp-cmd { display: flex; flex-wrap: wrap; gap: 12px 26px; justify-content: center; align-items: center; }
+ .dp-cmd[hidden] { display: none; }
+ .dp-cur { display: flex; align-items: center; gap: 14px; flex: 1 1 340px; max-width: 520px; font-weight: 700; white-space: nowrap; }
+ .dp-cur input { flex: 1; min-width: 0; height: 44px; accent-color: var(--accent); cursor: pointer; }
+ .dp-btn { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+ .dp-btn .btn { padding: .5em 1em; }
+ .dp-btn [hidden] { display: none; }
+@media (min-width: 900px) { .deplier { --dh: calc(100vh / var(--ech) - 412px); padding-top: 14px; padding-bottom: 16px; } main:has(.deplier) { padding-top: 10px !important; padding-bottom: 4px !important; } main:has(.deplier) > h1 { font-size: 1.9rem; margin: 0; } main:has(.deplier) > .lead { margin-bottom: 8px; font-size: 1.05rem; max-width: none; } .deplier h2 { display: none; } .dp { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 0 20px; align-items: center; } .dp-choix { grid-row: 1 / 3; flex-direction: column; flex-wrap: nowrap; align-items: stretch; gap: calc((100vh / var(--ech) - 640px) / 30 + 3px); } .dp-choix .chip { font-size: .92rem; padding: .22em .9em; min-height: calc((100vh / var(--ech) - 300px) / 14); } .dp-vue { margin: 0 0 10px; height: var(--dh); overflow: hidden; } .dp-vue .fsvg { max-height: var(--dh); } }
+.deplier:fullscreen { background: #fff; display: grid; align-content: center; border: 0; border-radius: 0; --dh: calc(100vh - 130px); padding: 16px 28px; font-size: clamp(16px, 1.5vw, 34px); overflow: auto; }
+ .deplier:fullscreen .chip { font-size: 1em; min-height: 6.4vh; }
+ .deplier:fullscreen .btn { font-size: 1em; }
+main .ex:has(.fgs) > .exo-sup > .fsvg { max-width: min(100%, calc(24vh / var(--ech) / var(--r, 1))) !important; }
+ @media (min-width: 900px) { .fgb { min-height: 96px; padding: 10px 10px 10px 40px; } .fgb[aria-pressed="true"] { padding: 8.5px 8.5px 8.5px 38.5px; } .fgb .fsvg { width: 100%; max-height: calc(17vh / var(--ech)); } .ex:has(.fgs) .exo-sup { padding: 6px; } }
+.dp-ex { margin: 14px 0; text-align: center; }
+ .dp-ex.deplier { border: 2px solid var(--line); border-radius: 18px; padding: 12px; }
+ .dp-choix[hidden] { display: none; }
+ .dp-lien { text-align: center; }
+ .dp-lien p { margin: 4px 0 12px; }
+@media (min-width: 900px) {
+  .ex.cotes2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 26px; align-items: start; } .ex.cotes2 > * { grid-column: 1 / -1; } .ex.cotes2 > .exo-sup { grid-column: 1; } .ex.cotes2 > form { grid-column: 2; margin-top: 0; }
+  main .ex.cotes2 > .exo-sup > .fsvg { max-width: min(100%, calc(52vh / var(--ech) / var(--r, 1))) !important; } main .ex.cotes2:has(.fgs) > .exo-sup > .fsvg { max-width: min(100%, calc(36vh / var(--ech) / var(--r, 1))) !important; }
+  .ex.cotes2 .ordet { gap: 8px; } .ex.cotes2 .od-ma { gap: 4px; } .ex.cotes2 .od-ma li { min-height: 38px; padding: 2px 8px; } .ex.cotes2 .od-ma li.vide { min-height: 30px; } .ex.cotes2 .od-ma li.vide > b { width: 1.5em; height: 1.5em; } .ex.cotes2 .od-reste { gap: 5px; } .ex.cotes2 .od-reste button { min-height: 38px; padding: .2em .8em; } .ex.cotes2 .trous { gap: 4px; } .ex.cotes2 .trous li { line-height: 1.75; font-size: 1.02rem; } .ex.cotes2 .trous select { min-height: 36px; }
+}
+@media (min-width: 900px) { .ex.cotes2 .fgs.n3 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; } .ex.cotes2 .fgs.n3 .fgb { padding: 34px 6px 8px; } }
+ .ctni .crep .cvr { color: var(--accent-ink, #3F7F1F); }
+ .ctni .crep .cvr b { color: var(--accent-ink, #3F7F1F); }
+.ctni .cv .fgs { max-width: 760px; }
+ .ctni .cv .fgb { min-height: 0; padding: 30px 8px 8px; }
+ .ctni .cv .fgb .fsvg { width: 100%; max-height: none; }
+.ctni .dpcarte { height: 100%; display: flex; align-items: center; }
+ .ctni .dpcarte > div { width: 100%; }
+/* Instruments */
+.ctni .ovl { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 5; pointer-events: none; overflow: hidden; touch-action: none; }
+.ctni .ovl [data-h] { pointer-events: all; cursor: grab; }
+ .ctni .ovl .ofond { pointer-events: none; }
+ .ctni .ovl.dessin .ofond { pointer-events: all; cursor: crosshair; }
+ .ctni .ovl.gomme .ofond, .ctni .ovl.gomme .oins { cursor: cell; }
+.ctni .ovl.actif, .ctni .ovl.actif [data-h] { cursor: grabbing; }
+ .ctni .ovl .otraits, .ctni .ovl .ocomp, .ctni .ovl .oouv, .ctni .ovl .ohd text { pointer-events: none; }
+.ctni .ovl .oouv { font-weight: 700; fill: #1d5c2a; paint-order: stroke; stroke: #fff; stroke-width: 5px; }
+ .ctni .ovl .ohd text { font-weight: 700; font-family: var(--f-text, sans-serif); }
+.ctni .obar { position: absolute; left: 6px; z-index: 8; display: flex; flex-direction: column; flex-wrap: wrap; align-content: flex-start; justify-content: center; gap: 6px; padding: 6px; box-sizing: border-box; }
+.ctni .obar[hidden] { display: none; }
+.ctni .obt { width: clamp(50px, 6.2vh, 84px); height: clamp(50px, 6.2vh, 84px); border: 2px solid var(--line); border-radius: 14px; background: #fff; display: grid; place-items: center; padding: 5px; cursor: pointer; }
+.ctni .obt svg { width: 100%; height: 100%; display: block; }
+ .ctni .obt:hover { background: var(--soft); }
+ .ctni .obt[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); box-shadow: inset 0 0 0 2px var(--accent); }
+.ctni .obt:disabled { opacity: .35; cursor: default; }
+ .ctni .obt[hidden] { display: none; }
+ .ctni .obt:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.ctni.outils .pcols { padding-left: calc(var(--obw, 80px) + 12px); }
+ .ctni.outils.n1 .pcol { border-color: var(--line); }
+.ctni .obar, .ctni .obt, .ctni .fctrl .btn { touch-action: manipulation; }
+.ctni .fgs { gap: 8px; }
+ .ctni .fgs.n2, .ctni .fgs.n4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+ .ctni .fgs.n3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+ .ctni .fgs.n5, .ctni .fgs.n6 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.ctni .fgb { min-height: 0; padding: 28px 6px 6px; border-width: 2px; }
+ .ctni .fgb[aria-pressed="true"] { padding: 26.5px 4.5px 4.5px; }
+ .ctni .fgb .fsvg { width: 100%; max-height: none; }
+ .ctni .fgb > b { width: 1.6em; height: 1.6em; font-size: 16px; }
+.ctni.n1 .fgs.n4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+ .ctni.n1 .fgs.n3 { max-width: 900px; }
+.ctni .pave { gap: 6px; }
+ .ctni .pave button { min-height: 42px; width: 52px; }
+ .ctni .traj .fl-cadre { min-height: 40px; margin: 2px 0 4px; padding: 2px 8px; }
+.ctni .fl-cadre { margin: 4px 0; }
+.ctni .trch, .ctni .vnote, .ctni small { font-size: 16px; }
+.ctni .fp .fgs { max-width: 330px; margin: 0 auto; }
+ .ctni .fpp .fgs { max-width: 260px; margin: 0 auto; }
+.ang { display: inline-block; white-space: nowrap; }
+ .q2 .qfig .fl-cadre { flex: 0 0 auto; }
+ .q2 .qfig .figs > .fl-cadre { width: auto; }
+/* fiche A4 : figures en taille réelle (prof.js), sans cadre */
+.xpaper.xgeo .exo-sup { border: 0; background: none; padding: 0; box-shadow: none; margin: 2mm 0; display: flex; flex-wrap: wrap; gap: 4mm; align-items: center; justify-content: flex-start; }
+.xpaper.xgeo .exo-sup .fsvg.sol3 { width: 52mm; height: auto; }
+ .xpaper.xgeo .exo-sup .fl-cadre { font-size: 12pt; }
+.xpaper.xgeo .xcons { font-weight: 700; margin: 1mm 0 2mm; }
+ .xpaper.xgeo .ex-instr { font-size: 12pt; margin: 1mm 0; text-align: left; }
+ .xpaper.xgeo .exo-t { font-size: 12pt; text-align: left; margin: 1mm 0; }
+.xpaper.xgeo .xqs { display: grid; gap: 1.5mm 8mm; font-size: 12pt; }
+ .xpaper.xgeo .xq p { margin: 0; }
+ .xpaper.xgeo .xq .xl { display: inline-block; width: 60mm; border-bottom: 1px dotted #777; height: 1em; }
+.xpaper.xgeo .xc1 .xqs { grid-template-columns: 1fr 1fr; }
+.xpaper.xgeo .xc0 .xfig { display: grid; grid-template-columns: 60mm 1fr; column-gap: 6mm; align-items: start; }
+ .xpaper.xgeo .xc0 .xfig > .ex-instr { grid-column: 1 / -1; }
+.xpaper.xgeo .xfgs { display: flex; flex-wrap: wrap; gap: 4mm 8mm; align-items: center; margin-top: 2mm; }
+ .xpaper.xgeo .xfgb { display: flex; gap: 2mm; align-items: flex-start; }
+ .xpaper.xgeo .xfgb .fsvg { width: 30mm; height: auto; }
+.xpaper.xgeo .xitems { display: grid; gap: 4mm; }
+ .xpaper.xgeo .xit { break-inside: avoid; page-break-inside: avoid; display: flex; gap: 3mm; }
+ .xpaper.xgeo .xlet { font-size: 13pt; }
+.xpaper.xgeo .xz { border: 1px solid #c8c8c8; border-radius: 3mm; min-height: 25mm; padding: 2mm; color: #888; font-size: 10pt; }
+.xpaper.xgeo .xc5 .xqs, .xpaper.xgeo .xc7 .xqs { display: none; }
+ .xpaper.xgeo .xc5 .xitems { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+ .xpaper.xgeo .xc3 .xitems { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+.xpaper.xgeo .xc8 .xit + .xit .xfig { font-size: 12pt; }
+.xpaper.xgeo .xc3 .xitems, .xpaper.xgeo .xc5 .xitems { display: flex; flex-wrap: wrap; gap: 4mm 8mm; align-items: flex-start; }
+ .xpaper.xgeo .xit .xfig { min-width: 0; }
+ .xpaper.xgeo .xit .exo-sup .fsvg { flex: none; }
+.xpaper.xgeo .fsvg { max-height: none !important; }
+.xpaper.xgeo .fsvg[data-cm] { max-width: none !important; }
+/* BEX recto (géométrie) : le texte suit l'agrandissement (--bz), jamais sous 14 pt ; les figures restent en taille réelle */
+.xpaper.xgeo .brecto .xcons, .xpaper.xgeo .brecto .ex-instr, .xpaper.xgeo .brecto .exo-t, .xpaper.xgeo .brecto .xqs, .xpaper.xgeo .brecto .xlet, .xpaper.xgeo .brecto .fl-cadre { font-size: 1em; }
+.xpaper.xgeo .brecto .bbody { --bz: 2; font-size: calc(12pt * var(--bz)); line-height: 1.35; display: flex; flex-direction: column; gap: 3mm; }
+.xpaper.xgeo .brecto .bwork { flex: 1; min-height: 40mm; display: flex; }
+ .xpaper.xgeo .brecto .bwork .xz { flex: 1; }
+.xpaper.xgeo .brecto .xc1 .xqs { grid-template-columns: 1fr 1fr; }
+.xpaper.xgeo .brecto .xc8 .xit + .xit .xfig { font-size: 1em; }
+.xpaper.xgeo .brecto .bwork[hidden] { display: none; }
+/* Étape 7 : module « Tracer un polygone » (même cadre que « Déplier un solide ») */
+.tp-txt { margin: 0 0 10px; text-align: center; font-size: 1.1rem; min-height: 3.2em; }
+ .tp .dp-btn { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px; }
+ .tp .stepno { min-width: 4em; text-align: center; font-weight: 700; }
+.tp-vue .fsvg { width: 100%; height: auto; max-width: min(100%, calc(var(--dh, 60vh) * 1.3)) !important; }
+.deplier:fullscreen .tp-txt { font-size: 1.1em; }
+.tp .dp-btn .btn { padding-inline: .8em; }
+ .tp .dp-btn { gap: 6px; }
+.tp .dp-choix .chip { font-size: 1rem; }
+ @media (min-width: 900px) { .deplier.tracer { --dh: calc(100vh / var(--ech) - 470px); } .tp .tp-txt { margin-bottom: 6px; min-height: 0; } }
+ .lmemo td:last-child p { font-size: 1.3rem; }
+ .lmemo tbody tr:nth-child(3) { background: #f0f7e9; }

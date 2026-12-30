@@ -1,0 +1,29 @@
+/* Orthographe — ce qui est propre à cette matière. Chargé après socle.css, exercices.css et textes.css. */
+.trou { display: inline-block; min-width: 2.2em; border-bottom: .09em solid currentColor; vertical-align: baseline; height: .9em; }
+.trou.l { min-width: 3.6em; }
+.pplay .trou, .xpaper .trou { margin: 0 .15em; }
+
+:root {
+  --matiere: var(--subject);
+  --logo-entete: 46px; --logo-accueil: 220px; --carte-mode: 230px;
+  --logo-l: 44px; --logo-h: 54px; --logo-fiche-l: 34px; --logo-fiche-h: 42px;
+  --shadow: 5px 5px 0 var(--subject);
+  /* teintes des fiches (vert) */
+  --fiche: #33702a; --fiche-titre: #23501c; --fiche-doux: #46523f; --fiche-bord: #c3d3bd; --fiche-ligne: #e1ebdc; --fiche-trait: #d5e2cf; --fiche-pointille: #9cbf91; --fiche-note: #f3f8f1; --fiche-ombre: 20, 50, 15;
+  --pink: #f7a8c9;
+  --pink-soft: #fdeaf3;
+  --pink-ink: #b72b68;
+  --teal: #7fe0cd;
+  --teal-soft: #e3f8f3;
+  --teal-ink: #0b6e5d;
+  --yellow: #ffd96a;
+  --yellow-soft: #fff6d6;
+  --yellow-ink: #8a6a00;
+  --subject: #33702a;       /* couleur de la matière (boutons, cartes, bordures, puces) */
+  --subject-soft: #ebf3e7;  /* fond clair de la même couleur (sélections, encadrés) */
+  --subject-ink: #23501c;   /* version foncée (textes colorés sur fond clair) */
+  --accent-2: #c62828;      /* 2e couleur de la matière : terminaisons en rouge (code des slides) */
+}
+
+/* Logo de la matière (en-tête, accueil, TNI) */
+.logo { background-image: url('../assets/logo.png'); }

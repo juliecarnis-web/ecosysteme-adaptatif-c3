@@ -1,0 +1,108 @@
+{
+ "site": "cycle3",
+ "nom": "Écosystème DMC! Cycle 3",
+ "applis": [
+  {
+   "niveau": "cm2",
+   "id": "edl",
+   "nom": "Étude de la langue",
+   "coffre": "etude-langue-cm2",
+   "bexPdf": false
+  },
+  {
+   "niveau": "cm2",
+   "id": "orthographe",
+   "nom": "Orthographe",
+   "coffre": "orthographe-cm2",
+   "bexPdf": false
+  },
+  {
+   "niveau": "cm2",
+   "id": "vocabulaire",
+   "nom": "Vocabulaire",
+   "coffre": "vocabulaire-cm2",
+   "bexPdf": false
+  },
+  {
+   "niveau": "cm2",
+   "id": "comprehension",
+   "nom": "Compréhension",
+   "coffre": "comprehension-cm2",
+   "bexPdf": false
+  },
+  {
+   "niveau": "cm2",
+   "id": "calcul-mental",
+   "nom": "Calcul mental",
+   "coffre": "calcul-mental-cm2",
+   "bexPdf": false
+  },
+  {
+   "niveau": "cm2",
+   "id": "numeration",
+   "nom": "Numération",
+   "coffre": "numeration-cm2",
+   "bexPdf": false
+  },
+  {
+   "niveau": "cm2",
+   "id": "calcul-pose",
+   "nom": "Calcul posé",
+   "coffre": "calcul-pose-cm2",
+   "bexPdf": false
+  },
+  {
+   "niveau": "cm2",
+   "id": "problemes",
+   "nom": "Résolution de problèmes",
+   "coffre": "reso-pb-cm2",
+   "bexPdf": false
+  },
+  {
+   "niveau": "cm2",
+   "id": "geometrie",
+   "nom": "Géométrie",
+   "coffre": "geometrie-cm2",
+   "bexPdf": false
+  },
+  {
+   "niveau": "cm2",
+   "id": "grandeurs",
+   "nom": "Grandeurs et mesures",
+   "coffre": "grandeurs-mesures-cm2",
+   "bexPdf": false
+  },
+  {
+   "niveau": "cm2",
+   "id": "histoire",
+   "nom": "Histoire",
+   "coffre": "histoire-cm2",
+   "bexPdf": false
+  },
+  {
+   "niveau": "cm2",
+   "id": "geographie",
+   "nom": "Géographie",
+   "coffre": "geographie-cm2",
+   "bexPdf": true
+  },
+  {
+   "niveau": "cm2",
+   "id": "emc",
+   "nom": "EMC",
+   "coffre": "emc-cm2",
+   "bexPdf": false
+  }
+ ],
+ "extras": [
+  {
+   "niveau": "cm2",
+   "id": "missions",
+   "nom": "Missions",
+   "coffre": "cm2-missions",
+   "bexPdf": false,
+   "sansManuel": true,
+   "sujets": 144
+  }
+ ]
+}
