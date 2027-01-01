@@ -18,7 +18,7 @@
        "id": "dictees",
        "nom": "Dictées",
        "logo": "logos/dictees.png",
-       "url": null
+       "url": "cm1/dictees/"
       },
       {
        "id": "edl",
@@ -158,7 +158,7 @@
        "id": "dictees",
        "nom": "Dictées",
        "logo": "logos/dictees.png",
-       "url": null
+       "url": "cm2/dictees/"
       },
       {
        "id": "edl",

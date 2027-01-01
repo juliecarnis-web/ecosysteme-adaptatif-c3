@@ -3,6 +3,20 @@
  "nom": "Écosystème DMC! Cycle 3",
  "applis": [
   {
+   "niveau": "cm1",
+   "id": "dictees",
+   "nom": "Dictées",
+   "coffre": "dictees-cm1",
+   "bexPdf": false
+  },
+  {
+   "niveau": "cm2",
+   "id": "dictees",
+   "nom": "Dictées",
+   "coffre": "dictees-cm2",
+   "bexPdf": false
+  },
+  {
    "niveau": "cm2",
    "id": "edl",
    "nom": "Étude de la langue",

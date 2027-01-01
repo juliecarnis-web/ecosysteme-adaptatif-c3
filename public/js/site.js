@@ -15,7 +15,8 @@ export const SITE = {
       {
        "id": "dictees",
        "nom": "Dictées",
-       "logo": "logos/dictees.png"
+       "logo": "logos/dictees.png",
+       "url": "cm1/dictees/"
       },
       {
        "id": "edl",
@@ -135,7 +136,8 @@ export const SITE = {
       {
        "id": "dictees",
        "nom": "Dictées",
-       "logo": "logos/dictees.png"
+       "logo": "logos/dictees.png",
+       "url": "cm2/dictees/"
       },
       {
        "id": "edl",
