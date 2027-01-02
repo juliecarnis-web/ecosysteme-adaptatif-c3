@@ -1,0 +1,23 @@
+// QCM de la semaine 26. Forme : voir q23.js. Rédigées par Claude, validé par Julie.
+export const Q26 = [
+  ['Qui a créé Les Trois Grâces ?', 'Niki de Saint Phalle', ['Ella Fitzgerald', 'Claude Monet', 'Benvenuto Cellini'], 'C’est une œuvre de <b>Niki de Saint Phalle</b>.'],
+  ['Comment appelle-t-on ces sculptures ?', 'Des Nanas', ['Des géantes', 'Des poupées russes', 'Des Vénus'], 'L’artiste les a appelées des <b>Nanas</b>.'],
+  ['Une sculpture, c’est une œuvre…', 'dont on peut faire le tour', ['que l’on écoute', 'que l’on accroche toujours à plat', 'que l’on lit'], 'Elle a <b>plusieurs côtés</b>.'],
+  ['En quelle année Niki crée-t-elle ses premières Nanas ?', '1965', ['1565', '1865', '2015'], 'Les premières <b>Nanas</b> datent de 1965.'],
+  ['Dans la mythologie, qui sont les trois Grâces ?', 'Des déesses', ['Des sorcières', 'Des monstres', 'Des reines de France'], 'Ce sont trois <b>déesses</b>.'],
+  ['Que voulait montrer l’artiste avec ses Nanas ?', 'Des femmes libres et fortes', ['Des femmes tristes et seules', 'Des personnages de dessin animé', 'Des sportives célèbres'], 'Elles sont pleines de <b>joie</b>.'],
+  ['Comment les artistes représentent-ils souvent les trois Grâces ?', 'Nues', ['En armure', 'Avec des ailes', 'Sous la pluie'], 'Ici, elles portent des <b>maillots</b>.'],
+  ['De quand datent Les Trois Grâces ?', 'Des années 1990', ['Des années 1790', 'Des années 1890', 'Des années 2020'], 'Elles sont de la fin du <b>XXe siècle</b>.'],
+  ['Combien existe-t-il de versions de cette œuvre ?', 'Plusieurs', ['Une seule', 'Aucune', 'Un million'], 'Il y en a <b>plusieurs</b>, de tailles différentes.'],
+  ['Un socle, c’est…', 'la base d’une statue', ['un outil de sculpteur', 'une petite chaussette', 'un pas de danse'], 'Les Nanas sont sur un <b>socle</b> rond.'],
+  ['Un motif, c’est…', 'un petit dessin qui décore', ['un gros mot', 'une sorte de colle', 'un instrument de musique'], 'Il y a beaucoup de <b>motifs</b> sur les maillots.'],
+  ['« Monumental » veut dire…', 'très grand', ['très triste', 'tout petit', 'très vieux'], 'Comme un <b>monument</b>.'],
+  ['Dans quel pays est le Jardin des Tarots ?', 'En Italie', ['Au Japon', 'En Égypte', 'En Russie'], 'C’est un grand jardin de <b>sculptures</b>.'],
+  ['Comment s’appelle l’artiste qui a travaillé avec elle ?', 'Jean Tinguely', ['Gustave Eiffel', 'Louis Le Vau', 'Edgar Degas'], '<b>Jean Tinguely</b> était son mari.'],
+  ['À quelle grande période appartient cette œuvre ?', 'L’Époque contemporaine', ['Les Temps modernes', 'L’Antiquité', 'La Préhistoire'], 'Elle date de la fin du <b>XXe siècle</b>.'],
+  ['Une silhouette, c’est…', 'la forme d’un corps', ['une danse rapide', 'un tissu très fin', 'une petite lampe'], 'On reconnaît une <b>silhouette</b> sans voir le visage.'],
+  ['Que font les trois Nanas ?', 'Elles dansent.', ['Elles dorment.', 'Elles lisent.', 'Elles nagent.'], 'Elles sont en <b>mouvement</b>.', true],
+  ['Comment sont leurs corps ?', 'Très ronds', ['Très maigres', 'Carrés', 'Transparents'], 'Elles ont des <b>formes</b> rondes.', true],
+  ['Qu’est-ce que l’on ne voit pas ?', 'Leurs visages', ['Leurs jambes', 'Leurs bras', 'Leurs maillots'], 'Elles n’ont <b>pas de visage</b>.', true],
+  ['De quelles couleurs sont leurs corps ?', 'Rose, noir et jaune', ['Bleu, blanc et rouge', 'Vert, gris et marron', 'Tous blancs'], 'Chaque Nana a <b>sa couleur</b>.', true],
+];

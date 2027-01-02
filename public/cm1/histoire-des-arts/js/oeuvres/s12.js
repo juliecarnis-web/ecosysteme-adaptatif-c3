@@ -1,0 +1,75 @@
+// Semaine 12 : le château de Chambord. Sources : README.md. Dictée dessinée : texte de Julie (avec son accord : « peut-être inspiré par Léonard de Vinci »). Le reste est rédigé par Claude, validé par Julie.
+import { Q12 } from './q12.js';
+import { X12 } from './x12.js';
+export const S12 = {
+  id: '12', pret: true,
+  noms: { auteur: 'Auteur' },
+  dimensions: '156 m de long',
+  image: { l: 1600, h: 642, alt: 'Le château de Chambord : une longue façade blanche, de grosses tours rondes et un toit couvert de cheminées, au bord de l’eau.', legende: 'Le château de Chambord, façade nord-ouest', credit: 'Photo : Benh Lieu Song, CC BY-SA 3.0 (Wikimedia Commons)' },
+  dictee: {
+    texte: [
+      'Ferme les yeux. Imagine-toi au cœur d’une immense forêt royale, à l’époque de la Renaissance. Devant toi, surgissant du milieu des arbres et des marécages, se dresse un palais de pierre blanche absolument gigantesque et d’une blancheur éclatante. C’est le château de Chambord, voulu par le roi François Ier pour impressionner le monde entier.',
+      'Sa silhouette est reconnaissable entre toutes : en bas, sa structure est massive, carrée et fortifiée comme un château du Moyen Âge, flanquée de grosses tours rondes. Mais dès que l’on lève les yeux vers les toits, le monument se transforme en une véritable forêt de pierre sculptée.',
+      'Des dizaines de cheminées monumentales, de hautes lucarnes ciselées, des clochetons et des tourelles s’élancent vers le ciel, décorés de formes géométriques en ardoise noire.',
+      'Au centre de ce chef-d’œuvre se cache un escalier magique à double révolution, peut-être inspiré par Léonard de Vinci, où deux personnes peuvent monter en même temps sans jamais se croiser.',
+    ],
+    consigne: ['Sur ta feuille, trace au crayon la silhouette de ce château extraordinaire.', 'Dessine sa base solide avec ses grosses tours rondes, puis laisse libre cours à ton imagination pour remplir le toit d’une multitude de cheminées détaillées, de tourelles et de lucarnes pointues qui grimpent vers les nuages.', 'Comment imagines-tu ce rêve de pierre d’un roi de la Renaissance ?'],
+  },
+  presentation: 'Le château de Chambord est le plus grand château de la Loire. Le roi François Ier fait commencer les travaux en 1519. Il veut montrer sa puissance et recevoir ses invités pour la chasse. Chambord ressemble à un château fort, mais ses grandes fenêtres et ses décors sont de la Renaissance. Son escalier double est célèbre.',
+  observe: [
+    'Le château est très long et tout blanc.',
+    'Il a de grosses tours rondes, comme un château fort.',
+    'Il a aussi beaucoup de grandes fenêtres.',
+    'Le toit est couvert de cheminées, de tourelles et de petits clochers.',
+    'La gauche et la droite se ressemblent : le château est presque symétrique.',
+    'Devant, il y a une pelouse, un mur et de l’eau. Le château s’y reflète.',
+  ],
+  idee: 'François Ier fait construire Chambord à partir de 1519. C’est un château de la Renaissance, fait pour impressionner.',
+  mots: [
+    ['la Renaissance', 'l’époque, aux XVe et XVIe siècles, où les artistes s’inspirent de l’Antiquité et inventent de nouvelles formes'],
+    ['une lucarne', 'une petite fenêtre dans un toit'],
+    ['l’ardoise', 'une pierre grise et plate, utilisée pour couvrir les toits'],
+    ['un escalier à double révolution', 'deux escaliers qui tournent ensemble sans se croiser'],
+    ['une salamandre', 'un petit animal ; c’est l’emblème de François Ier'],
+    ['un emblème', 'un dessin qui représente une personne'],
+    ['symétrique', 'pareil des deux côtés d’une ligne'],
+  ],
+  savoir: [
+    'Le château a 426 pièces et 282 cheminées.',
+    'François Ier n’y a passé que quelques semaines. C’était surtout un château pour la chasse et pour la fête.',
+    'Léonard de Vinci était en France, invité par le roi. Il est mort quelques mois avant le début des travaux. Il a peut-être inspiré l’escalier.',
+    'Des salamandres sont sculptées dans tout le château.',
+  ],
+  pieges: [
+    'Chambord n’est <b>pas un vrai château fort</b>. Ses tours sont là pour faire beau, pas pour la guerre.',
+    'On ne sait <b>pas qui est l’architecte</b>. Léonard de Vinci a peut-être donné des idées.',
+    'Le roi ne vivait <b>pas à Chambord toute l’année</b>.',
+  ],
+  details: { toit: { x: 590, y: 65, w: 420, h: 195, nom: 'le toit' }, tour: { x: 590, y: 235, w: 150, h: 165, nom: 'une tour ronde' }, eau: { x: 300, y: 495, w: 1020, h: 145, nom: 'le reflet' } },
+  methode: [
+    ['Je regarde l’ensemble', 'Je cherche la <b>forme générale</b>. Ici, le château est long, blanc et presque symétrique.', null],
+    ['Je m’approche des détails', 'Je compare le <b>bas</b> et le <b>haut</b> : les murs sont simples, le toit est très décoré.', ['tour', 'toit']],
+    ['Je compare avec un autre château', 'Je pense à <b>Bonaguil</b> : là-bas, peu de fenêtres. Ici, il y en a partout. On ne craint plus l’ennemi.', null],
+    ['Je dis ce que je ressens', 'J’explique <b>pourquoi</b> : « Je suis ébloui, car le toit ressemble à une ville. »', null],
+  ],
+  banque: {
+    communs: ['un château', 'un roi', 'un toit', 'une cheminée', 'une lucarne', 'une tour', 'un escalier', 'une forêt', 'un reflet', 'une salamandre', 'la chasse'],
+    propres: ['Chambord', 'François Ier', 'la Loire', 'Léonard de Vinci'],
+    verbes: ['impressionner', 'construire', 'décorer', 'chasser', 'refléter', 'monter', 'inviter', 'briller'],
+    adjectifs: ['blanc', 'royal', 'immense', 'symétrique', 'élégant', 'rond', 'sculpté', 'luxueux', 'célèbre'],
+    invariables: ['devant', 'au milieu', 'partout', 'jamais', 'ensemble', 'surtout'],
+  },
+  ecrire: [
+    { id: 'presente', titre: 'Je présente', q: 'Présente le château : son nom, le lieu, l’époque, et le roi qui l’a voulu.', rappel: 'Je lis le cartel et je fais des phrases complètes.',
+      debuts: ['Ce château s’appelle…', 'Il se trouve…', 'Les travaux commencent…', 'Le roi François Ier voulait…'], aide: ['le château de Chambord', 'François Ier', 'la Renaissance', 'la chasse', 'impressionner'],
+      paras: ['Ce château s’appelle Chambord. Il se trouve près de la Loire.', 'Le roi François Ier l’a fait construire à partir de 1519. C’est un château de la Renaissance.', 'Le roi voulait impressionner tout le monde. Il y venait pour la chasse. On ne connaît pas l’architecte, mais Léonard de Vinci l’a peut-être inspiré.'] },
+    { id: 'decris', titre: 'Je décris', q: 'Décris le château : les murs, les tours, le toit, puis ce qu’il y a devant.', rappel: 'Je choisis un ordre : de bas en haut, puis devant. J’ajoute des adjectifs.',
+      debuts: ['Le château est…', 'De chaque côté,…', 'Sur le toit,…', 'Devant,…'], aide: ['blanc', 'une tour', 'rond', 'une cheminée', 'symétrique', 'un reflet'],
+      paras: ['Le château est long et blanc. Il a de grosses tours rondes.', 'Les murs ont beaucoup de grandes fenêtres. La gauche et la droite se ressemblent.', 'Sur le toit, il y a des dizaines de cheminées et de tourelles pointues. Devant, la pelouse est verte. Le château se reflète dans l’eau.'] },
+    { id: 'ressens', titre: 'Je ressens', avis: true, q: 'Tu es l’invité du roi François Ier. Tu arrives devant Chambord. Que ressens-tu ?', rappel: 'Je donne mon avis avec « je », puis j’explique avec « parce que » ou « car ».',
+      debuts: ['En arrivant, je ressens…', 'Je suis surpris par…', 'J’aimerais…', 'Je me demande…'], aide: ['immense', 'élégant', 'un escalier', 'parce que', 'impressionner'],
+      paras: ['Je suis impressionné par ce château.', 'Je suis impressionné parce qu’il est immense et que son toit ressemble à une ville.', 'J’aimerais monter dans l’escalier double et jouer à cache-cache avec mes amis. Je me demande si l’on a froid en hiver dans toutes ces pièces.'] },
+  ],
+  videos: [{ titre: 'Le château de Chambord', source: 'Le Monument préféré des Français, YouTube, 7 min', url: 'https://www.youtube.com/watch?v=TcIPi12lFgU' }],
+  qcm: Q12, exercices: X12,
+};

@@ -1,0 +1,23 @@
+// QCM de la semaine 1. Forme : voir q23.js. Rédigées par Claude, validé par Julie.
+export const Q01 = [
+  ['Dans quelle ville est la tour Eiffel ?', 'À Paris', ['À Marseille', 'À Lyon', 'À Londres'], 'La tour Eiffel est à <b>Paris</b>.'],
+  ['En quoi est faite la tour Eiffel ?', 'En fer', ['En pierre', 'En bois', 'En verre'], 'C’est une tour en <b>fer</b>.'],
+  ['En quelle année la tour est-elle inaugurée ?', 'En 1889', ['En 1789', 'En 1515', 'En 1989'], 'Elle est inaugurée le 31 mars <b>1889</b>.'],
+  ['Pour quel événement est-elle construite ?', 'L’Exposition universelle', ['Les Jeux olympiques', 'Le mariage d’un roi', 'La fin d’une guerre'], 'Elle est faite pour l’<b>Exposition universelle</b> de 1889.'],
+  ['Qui était Gustave Eiffel ?', 'Un chef d’entreprise et ingénieur', ['Un roi de France au Moyen Âge', 'Un peintre de la Renaissance', 'Un célèbre explorateur des mers'], 'Son entreprise, avec ses <b>ingénieurs</b>, a construit la tour.'],
+  ['Combien mesure la tour aujourd’hui ?', '330 mètres', ['33 mètres', '130 mètres', '3 300 mètres'], 'Avec ses antennes, elle mesure <b>330 mètres</b>.'],
+  ['Combien de temps a duré la construction ?', 'Un peu plus de 2 ans', ['Environ 2 semaines', 'Presque 20 ans', 'Plus de 100 ans'], 'Le chantier a duré <b>2 ans, 2 mois et 5 jours</b>.'],
+  ['Combien de temps la tour devait-elle rester ?', '20 ans', ['2 jours', '200 ans', '2 000 ans'], 'Elle devait être démontée au bout de <b>20 ans</b>.'],
+  ['Qu’est-ce qui a sauvé la tour ?', 'La radio', ['Le cinéma', 'Le train', 'Une tempête'], 'Son sommet servait d’<b>antenne</b> pour la radio.'],
+  ['Un rivet sert à…', 'attacher deux pièces de métal', ['peindre le haut de la tour', 'monter plus vite les marches', 'mesurer la force du vent'], 'Il y a 2 500 000 <b>rivets</b> dans la tour.'],
+  ['Que pensaient certains artistes de la tour en 1887 ?', 'Ils la trouvaient laide.', ['Ils la trouvaient trop petite.', 'Ils voulaient l’acheter.', 'Ils voulaient la repeindre.'], 'Ils ont écrit une lettre pour <b>protester</b>.'],
+  ['Une arche, c’est…', 'une ouverture arrondie', ['une pointe de métal', 'une longue échelle', 'une petite fenêtre'], 'On passe sous l’<b>arche</b> de la tour.'],
+  ['Qui a embelli le projet de la tour ?', 'L’architecte Stephen Sauvestre', ['Le peintre Claude Monet', 'Le roi Louis XIV', 'Le sculpteur Auguste Rodin'], 'L’<b>architecte</b> Stephen Sauvestre a dessiné les arches.'],
+  ['Un symbole, c’est…', 'une image qui fait penser à autre chose', ['un outil pour visser des pièces', 'une peinture sur un mur d’église', 'un plan dessiné par un maçon'], 'La tour est le <b>symbole</b> de Paris.'],
+  ['Que fait-on tous les sept ans environ ?', 'On repeint la tour.', ['On la démonte.', 'On change les rivets.', 'On la déplace.'], 'On la <b>repeint</b> à la main.'],
+  ['À quelle grande période appartient la tour ?', 'L’Époque contemporaine', ['Le Moyen Âge', 'L’Antiquité', 'La Préhistoire'], '1889 est après 1789 : c’est l’<b>Époque contemporaine</b>.'],
+  ['En 1889, la tour Eiffel était…', 'la plus haute tour du monde', ['la plus vieille tour de France', 'une tour pour les prisonniers', 'le château d’un grand roi'], 'C’était la <b>plus haute</b> tour du monde.'],
+  ['Comment est la tour en bas ?', 'Large', ['Pointue', 'Toute fine', 'Ronde'], 'Elle est <b>large</b> en bas et fine en haut.', true],
+  ['Que forment les barres de fer ?', 'Des croix', ['Des cercles', 'Des fleurs', 'Des lettres'], 'Les barres se croisent : ce sont des <b>croisillons</b>.', true],
+  ['Que voit-on entre les piliers ?', 'Une grande arche', ['Une porte en bois', 'Un mur de briques', 'Une statue de roi'], 'Une <b>arche</b> relie les piliers.', true],
+];

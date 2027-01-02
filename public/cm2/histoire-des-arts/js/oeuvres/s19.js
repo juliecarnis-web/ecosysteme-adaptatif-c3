@@ -1,0 +1,76 @@
+// Semaine 19 : la pyramide de Khéops. Sources : README.md. Dictée dessinée : texte de Julie (avec son accord : « l'un des plus célèbres monuments » au lieu de « le plus ancien »). Le reste est rédigé par Claude, validé par Julie.
+import { Q19 } from './q19.js';
+import { X19 } from './x19.js';
+export const S19 = {
+  id: '19', pret: true,
+  noms: { auteur: 'Architecte' },
+  dimensions: '146 m de haut à l’origine, 137 m aujourd’hui',
+  image: { l: 1400, h: 943, alt: 'La grande pyramide de Khéops vue d’un angle, sous un ciel bleu. À ses pieds, des visiteurs minuscules.', legende: 'La pyramide de Khéops, à Gizeh', credit: 'Photo : Gary Todd, CC0 (Wikimedia Commons)' },
+  dictee: {
+    texte: [
+      'Ferme les yeux. Imagine-toi transporté au cœur du désert égyptien, sur le plateau rocheux de Gizeh, sous un soleil brûlant et un ciel d’un bleu pur et infini. Devant toi, surgissant du sable doré, se dresse le plus colossal et l’un des plus célèbres monuments de pierre jamais construits par l’homme : la Grande Pyramide de Khéops.',
+      'Érigée il y a plus de 4 500 ans pour servir de tombeau d’éternité au pharaon Khéops, cette montagne géante est la seule des Sept Merveilles du monde antique à avoir survécu au temps. Sa silhouette à base carrée s’élance vers le ciel, formée de millions de blocs de calcaire géants, empilés avec une précision géométrique qui défie l’imagination.',
+      'Autrefois, ses parois étaient lisses et recouvertes de calcaire blanc étincelant, surmontées d’un pyramidion doré qui brillait sous le soleil comme un phare divin.',
+      'Aujourd’hui, sa surface escaladée par le temps révèle ses marches de pierre monumentales, debout au milieu du désert, gardienne de couloirs et de chambres secrètes encore enveloppés de mystère.',
+    ],
+    consigne: ['Sur ta feuille, trace au crayon la ligne horizontale du désert. Dessine ensuite la silhouette triangulaire et majestueuse de la pyramide de Khéops qui s’élève vers le ciel.', 'Tu peux ajouter de petits traits horizontaux et verticaux sur ses flancs pour représenter ses énormes blocs de pierre superposés, et pourquoi pas un grand soleil rayonnant juste au-dessus.', 'Comment imagines-tu ce géant de pierre endormi sous le soleil d’Égypte ?'],
+  },
+  presentation: 'La pyramide de Khéops est en Égypte, à Gizeh. Elle a été construite il y a plus de 4 500 ans pour être le tombeau du pharaon Khéops. C’est la plus grande des pyramides d’Égypte. Elle est faite de plus de deux millions de blocs de pierre. On n’a jamais retrouvé le corps du roi : son sarcophage est vide.',
+  observe: [
+    'La pyramide est immense. Elle remplit presque toute l’image.',
+    'On voit deux de ses faces, et l’angle entre les deux.',
+    'Elle est faite de blocs de pierre, posés en rangées comme des marches.',
+    'Les blocs du bas sont très gros.',
+    'La pierre est jaune clair, le ciel est bleu.',
+    'Les visiteurs, à ses pieds, paraissent minuscules.',
+  ],
+  idee: 'La pyramide de Khéops est le tombeau d’un pharaon, construit il y a plus de 4 500 ans en Égypte.',
+  mots: [
+    ['un pharaon', 'un roi de l’Égypte antique'],
+    ['un tombeau', 'un monument où l’on place un mort'],
+    ['un sarcophage', 'un grand cercueil de pierre'],
+    ['le calcaire', 'une pierre claire, assez facile à tailler'],
+    ['une momie', 'un corps mort préparé pour être conservé très longtemps'],
+    ['un archéologue', 'un savant qui cherche les traces du passé dans le sol'],
+    ['les Sept Merveilles du monde', 'sept monuments célèbres de l’Antiquité'],
+  ],
+  savoir: [
+    'Elle est restée la plus haute construction du monde pendant des milliers d’années.',
+    'Elle n’a pas été construite par des esclaves, mais par des ouvriers. On a retrouvé leurs maisons, tout près.',
+    'À l’origine, elle était lisse et blanche. Ce beau calcaire a été enlevé au fil du temps.',
+    'C’est la seule des Sept Merveilles du monde antique encore debout.',
+    'En 2017, des savants ont découvert à l’intérieur un grand espace vide, sans ouvrir la pyramide.',
+  ],
+  pieges: [
+    'Une pyramide n’a <b>pas une base en triangle</b> : sa base est un <b>carré</b>.',
+    'On ne sait <b>pas exactement comment</b> les blocs ont été montés. Il y a plusieurs hypothèses.',
+    'Ce n’est <b>pas le plus ancien</b> monument de l’année : les menhirs de Carnac sont plus vieux.',
+  ],
+  details: { sommet: { x: 640, y: 65, w: 245, h: 220, nom: 'le sommet' }, blocs: { x: 640, y: 560, w: 330, h: 260, nom: 'les blocs de pierre' }, gens: { x: 635, y: 810, w: 420, h: 130, nom: 'les visiteurs' } },
+  methode: [
+    ['Je regarde l’ensemble', 'Je cherche la <b>forme</b>. Ici, des faces en <b>triangle</b> qui se rejoignent au sommet.', null],
+    ['Je cherche l’échelle', 'Je compare la pyramide aux <b>personnes</b> : je comprends qu’elle est gigantesque.', ['gens']],
+    ['Je m’approche des détails', 'Je regarde les <b>blocs</b>. Chacun est presque aussi haut qu’un enfant.', ['blocs']],
+    ['Je dis ce que je ressens', 'J’explique <b>pourquoi</b> : « Je suis étonné, car ils n’avaient pas de machines. »', null],
+  ],
+  banque: {
+    communs: ['une pyramide', 'un pharaon', 'un bloc', 'un désert', 'le sable', 'un tombeau', 'un sommet', 'un ouvrier', 'une momie', 'un mystère', 'un triangle'],
+    propres: ['l’Égypte', 'Khéops', 'Gizeh', 'le Nil'],
+    verbes: ['construire', 'empiler', 'tirer', 'tailler', 'dominer', 'protéger', 'explorer', 'résister'],
+    adjectifs: ['gigantesque', 'antique', 'lourd', 'triangulaire', 'mystérieux', 'sec', 'éternel', 'solide', 'vide'],
+    invariables: ['au sommet', 'à l’intérieur', 'autrefois', 'encore', 'sans', 'longtemps'],
+  },
+  ecrire: [
+    { id: 'presente', titre: 'Je présente', q: 'Présente le monument : son nom, le lieu, l’époque, et à quoi il servait.', rappel: 'Je lis le cartel et je fais des phrases complètes.',
+      debuts: ['Ce monument s’appelle…', 'Il se trouve…', 'Il a été construit…', 'C’est le tombeau de…'], aide: ['la pyramide de Khéops', 'l’Égypte', 'un pharaon', 'un tombeau', 'l’Antiquité'],
+      paras: ['Ce monument s’appelle la pyramide de Khéops. Il se trouve à Gizeh, en Égypte.', 'Il a été construit il y a plus de 4 500 ans, pendant l’Antiquité.', 'C’est le tombeau du pharaon Khéops. Elle est faite de plus de deux millions de blocs de pierre. C’est la plus grande des pyramides d’Égypte.'] },
+    { id: 'decris', titre: 'Je décris', q: 'Décris la pyramide : sa forme, sa matière, sa taille.', rappel: 'Je décris d’abord la forme, puis les détails. J’ajoute des adjectifs.',
+      debuts: ['La pyramide a la forme…', 'Elle est faite de…', 'Au sommet,…', 'À ses pieds,…'], aide: ['triangulaire', 'un bloc', 'gigantesque', 'au sommet', 'le désert', 'minuscule'],
+      paras: ['La pyramide est immense. Ses faces sont des triangles.', 'Elle est faite de gros blocs de pierre jaune, posés en rangées. On dirait un escalier géant.', 'Au sommet, elle se termine en pointe. À ses pieds, les visiteurs paraissent minuscules. Autour, il y a du sable. Le ciel est très bleu.'] },
+    { id: 'ressens', titre: 'Je ressens', avis: true, q: 'Imagine que tu entres dans la pyramide. Que ressens-tu ?', rappel: 'Je donne mon avis avec « je », puis j’explique avec « parce que » ou « car ».',
+      debuts: ['Dans la pyramide, je ressens…', 'Je me demande…', 'J’ai peur de…', 'J’aimerais découvrir…'], aide: ['mystérieux', 'sombre', 'une momie', 'parce que', 'explorer'],
+      paras: ['J’ai un peu peur dans la pyramide.', 'J’ai peur parce que les couloirs sont étroits et sombres, et qu’il y a des tonnes de pierre au-dessus de moi.', 'Je me demande où est passé le pharaon. J’aimerais découvrir une chambre secrète avec un trésor, mais je n’aimerais pas rester seul.'] },
+  ],
+  videos: [{ titre: 'Les pyramides, un exploit d’ingénierie antique', source: 'Le Monde de Jamy, YouTube, 26 min', url: 'https://www.youtube.com/watch?v=wkAZM5BlEBk' }],
+  qcm: Q19, exercices: X19,
+};

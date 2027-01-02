@@ -1,0 +1,23 @@
+// QCM de la semaine 16. Forme : voir q23.js. Rédigées par Claude, validé par Julie.
+export const Q16 = [
+  ['Quel roi a fait de Versailles un immense palais ?', 'Louis XIV', ['François Ier', 'Clovis', 'Charlemagne'], '<b>Louis XIV</b> a transformé le château.'],
+  ['Quel est le surnom de Louis XIV ?', 'Le Roi-Soleil', ['Le Roi-Lion', 'Le Roi-Chevalier', 'Le Roi-Lune'], 'On l’appelle le <b>Roi-Soleil</b>.'],
+  ['À quoi servait le premier château de Versailles ?', 'À la chasse', ['À la guerre', 'À la prière', 'À la pêche'], 'Louis XIII y venait pour <b>chasser</b>.'],
+  ['En quelle année la cour s’installe-t-elle à Versailles ?', 'En 1682', ['En 1282', 'En 1519', 'En 1889'], 'Le roi s’installe en <b>1682</b>.'],
+  ['Comment s’appelle la pièce la plus célèbre ?', 'La galerie des Glaces', ['La salle des Taureaux', 'La chambre des Lords', 'La cave aux Trésors'], 'La <b>galerie des Glaces</b> compte 357 miroirs.'],
+  ['Dans « galerie des Glaces », une glace, c’est…', 'un miroir', ['un dessert froid', 'un morceau de banquise', 'une fenêtre cassée'], 'Autrefois, on disait « <b>glace</b> » pour miroir.'],
+  ['Qui a dessiné les jardins ?', 'André Le Nôtre', ['Gustave Eiffel', 'Claude Monet', 'Jean d’Orbais'], '<b>Le Nôtre</b> était le jardinier du roi.'],
+  ['Qui est Louis Le Vau ?', 'Un architecte', ['Un cuisinier', 'Un musicien', 'Un soldat'], 'Il est le premier <b>architecte</b> de Louis XIV à Versailles.'],
+  ['La cour du roi, c’est…', 'les gens qui vivent autour de lui', ['le terrain de jeu de ses enfants', 'la prison sous le château', 'la rivière qui passe au jardin'], 'La <b>cour</b> suit le roi partout.'],
+  ['Un courtisan cherche à…', 'plaire au roi', ['construire des ponts', 'voler le trésor', 'soigner les chevaux'], 'Le <b>courtisan</b> veut des faveurs du roi.'],
+  ['Comment sont les jardins à la française ?', 'Géométriques et bien taillés', ['Sauvages et en désordre', 'Remplis de sable', 'Plantés sur les toits'], 'Tout y est <b>aligné</b>.'],
+  ['À quelle grande période appartient ce palais ?', 'Les Temps modernes', ['Le Moyen Âge', 'L’Antiquité', 'L’Époque contemporaine'], 'Le XVIIe siècle fait partie des <b>Temps modernes</b>.'],
+  ['Jusqu’à quel événement la cour vit-elle à Versailles ?', 'La Révolution française', ['La Première Guerre mondiale', 'La découverte de Lascaux', 'Le sacre de Clovis'], 'La famille royale part en octobre <b>1789</b>.'],
+  ['Que voulait montrer Louis XIV avec ce palais ?', 'Sa puissance', ['Sa peur de l’ennemi', 'Sa pauvreté', 'Son goût du calme'], 'Le palais montre la <b>puissance</b> du roi.'],
+  ['Qu’est-ce que Versailles n’a pas ?', 'Des remparts', ['Des fenêtres', 'Des statues', 'Des bassins'], 'Ce n’est pas un <b>château fort</b>.'],
+  ['En quoi est la façade côté jardin ?', 'En pierre', ['En bois', 'En métal', 'En terre'], 'Côté jardin, tout est en <b>pierre</b>.'],
+  ['Qui était le père de Louis XIV ?', 'Louis XIII', ['Louis XV', 'Louis XVI', 'Henri IV'], '<b>Louis XIII</b> a fait bâtir le premier château.'],
+  ['Que voit-on sur le toit ?', 'Des statues et des vases', ['Des antennes', 'Des cheminées qui fument', 'Des arbres'], 'Le toit est <b>décoré</b>.', true],
+  ['Où le château se reflète-t-il ?', 'Dans un bassin', ['Dans un miroir de poche', 'Dans la mer', 'Dans une vitre'], 'L’eau du <b>bassin</b> fait comme un miroir.', true],
+  ['Comment sont placées les fenêtres ?', 'Bien alignées', ['Au hasard', 'En rond', 'Toutes de travers'], 'Les fenêtres sont <b>régulières</b>.', true],
+];

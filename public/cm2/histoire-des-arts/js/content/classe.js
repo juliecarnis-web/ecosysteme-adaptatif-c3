@@ -1,0 +1,23 @@
+// Textes de l'accueil, des leçons et de « En classe », propres à la matière. Le niveau (CM1, CM2) vient de reglages.js.
+export const CLASSE = {
+  typographie: true,
+  logo: 'Logo Histoire des arts : un portrait dans un cadre doré',
+  motNotion: 'Semaine', maitrise: 'œuvre', support: 'œuvre', ceReglage: 'ce réglage',
+  accueil: 'une œuvre par semaine. Je la dessine sans la voir, je la découvre, j’en parle et j’écris.',
+  apprendre: 'Je découvre l’œuvre en grand, avec la loupe. Je lis son cartel, j’observe et je retiens.',
+  reviser: 'Des questions sur l’artiste, l’époque, le lieu et ce que l’on voit.',
+  entrainer: 'Des exercices sur trois niveaux : l’œuvre, ses détails, son cartel, la frise et les mots.',
+  enClasse: 'La séance au tableau, étape par étape, puis les exercices flash et les QCM.',
+  supportsTitre: 'Nos œuvres', supportsVoir: 'Voir les crédits des images',
+  supportsNote: 'Les œuvres protégées sont montrées pour l’enseignement. Les autres images sont libres de droits.',
+  retiens: 'Ce que j’observe', idee: 'À retenir',
+  reviserIntro: 'Je vérifie que je connais l’œuvre.',
+  cahier: 'Une consigne, des débuts de phrases et des mots pour t’aider. Tu écris dans ton cahier, puis tu compares avec un exemple.',
+  intro: 'La séance de la semaine, étape par étape, puis des exercices flash sur l’ardoise.',
+  activite: 'Exercices sur l’œuvre', ecrit: 'J’écris', ecritCourt: 'J’écris',
+  aideEcrit: 'Une consigne d’écriture par écran. Les élèves écrivent, puis tu montres un exemple en trois parties.',
+  aideQcm: 'Une question par écran. Les élèves répondent sur l’ardoise par une lettre.',
+  titre: 'Exercices flash', supports: 'Je travaille…', tous: 'Tout',
+  aideSupports: 'L’œuvre et ses détails, le cartel et la frise, ou les mots pour en parler.',
+  reponsePrendLaPlace: true,
+};

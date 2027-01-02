@@ -1,5 +1,5 @@
 // Espace enseignant : la dictée bilan surprise de chaque semaine. Le texte vient du coffre (prive/surprises.mjs) ; ici, seulement l'écran et les calculs.
-import { lien, semaineCourante, titreSemaine, feuille, imprimer, ecranTni, app, esc, typo, store } from './commun.js';
+import { params, lien, semaineCourante, titreSemaine, feuille, imprimer, ecranTni, app, esc, typo, store } from './commun.js';
 import { decouper, pourcent, couleurSuivante } from './correction.js';
 import { SEMAINES, COULEURS, texteDe } from '../semaines/index.js';
 import { resume, unlocked, readJson } from '../coffre.js';
@@ -55,7 +55,7 @@ async function coffre(ctx) {
   ctx.mount(null);
   if (!unlocked()) await resume();
   if (!unlocked()) { COFFRE = null; location.hash = '#prof'; return false; }
-  if (!COFFRE) { ctx.setView('<h1>Dictées bilan surprises</h1><p class="lead">Ouverture du coffre…</p>', { title: 'Dictée surprise' }); try { COFFRE = (await readJson('exos.bin')).SURPRISES; } catch { location.hash = '#prof'; return false; } }
+  if (!COFFRE) { ctx.setView('<h1>Dictées bilan surprises</h1><p class="lead">Ouverture du coffre…</p>', { title: 'Dictée surprise' }); if (params().get('de') === 'prof') document.body.classList.add('tni-play'); try { COFFRE = (await readJson('exos.bin')).SURPRISES; } catch { location.hash = '#prof'; return false; } }
   return true;
 }
 /** #surprises : plusieurs semaines dans un seul PDF, une feuille par semaine. */
@@ -81,10 +81,13 @@ export async function plusieurs(ctx) {
   $('#simp').addEventListener('click', () => imprimer('corrige', $('#msg')));
 }
 export async function ouvrir(ctx) {
-  if (!await coffre(ctx)) return;
+  const direct = params().get('de') === 'prof';
+  if (direct) document.body.classList.add('tni-play'); // tout de suite : « Dans ma classe ! » croirait sinon la projection finie
+  if (!await coffre(ctx)) { document.body.classList.remove('tni-play'); return; }
   const s = semaineCourante();
   const L = COFFRE?.[s.id];
-  if (!L) { ctx.setView('<h1>Dictées bilan surprises</h1><p class="lead">Elles ne sont pas encore dans le coffre : relance « npm run chiffrer ».</p>', { title: 'Dictée surprise' }); return; }
+  if (!L) { document.body.classList.remove('tni-play'); ctx.setView('<h1>Dictées bilan surprises</h1><p class="lead">Elles ne sont pas encore dans le coffre : relance « npm run chiffrer ».</p>', { title: 'Dictée surprise' }); return; }
+  if (direct && L) return projeter(ctx, s, L, 0);
   const cfg = reglages(), i = SEMAINES.indexOf(s), av = SEMAINES[i - 1], ap = SEMAINES[i + 1];
   ctx.setView(typo(`<div class="no-print"><p class="dretour"><a href="#prof">← Espace enseignant</a></p><p class="dsem">${titreSemaine(s)}</p><h1>Dictée bilan surprise</h1><p class="lead">Règle de la semaine : ${s.regle}. Les trois couleurs se suivent et forment un seul texte.</p>
     <nav class="actions haut" aria-label="Changer de semaine">${av ? `<a class="btn ghost" href="${lien('surprise', av)}">← Semaine ${av.n}</a>` : ''}<label class="schoix">Semaine <select id="ssem">${SEMAINES.map((x) => `<option value="${x.id}"${x === s ? ' selected' : ''}>${x.n} · ${esc(x.oeuvre)}</option>`).join('')}</select></label>${ap ? `<a class="btn ghost" href="${lien('surprise', ap)}">Semaine ${ap.n} →</a>` : ''}</nav></div>
@@ -100,11 +103,13 @@ export async function ouvrir(ctx) {
   $('#ssem').addEventListener('change', (e) => { location.hash = `#surprise?n=${e.target.value}`; });
   brancherOptions(cfg, maj);
   $('#simp').addEventListener('click', () => imprimer('corrige', $('#msg')));
-  $('#sproj').addEventListener('click', () => {
-    let n = 1, rep = false, ui = { maj() {} };
-    const A = { suite: () => { if (n < 3) { n++; ui.maj(); } }, moins: () => { if (n > 1) { n--; ui.maj(); } }, rep: () => { rep = !rep; ui.maj(); } };
-    ui = ecranTni(ctx, { titre: `${titreSemaine(s)} · Correction`, quitter: () => ouvrir(ctx), touches: { ' ': A.suite, ArrowRight: A.suite, ArrowLeft: A.moins, r: A.rep }, dessiner: () => ({ actions: A, max: 2.2, cls: 'texte', droite: QUI[n - 1], corps: `<div class="dcorrige">${L.slice(0, n).map((l, k) => `<div class="dbloc sbloc ${COULEURS[k].cls}"><p>${enHtml(l, () => false, { reperes: rep })}</p></div>`).join('')}</div>`, boutons: `<button class="btn ghost" data-act="moins" ${n === 1 ? 'disabled' : ''}>◀</button><button class="btn go" data-act="suite" ${n === 3 ? 'disabled' : ''}>${n < 3 ? `Ajouter le ${nom(n + 1).toLowerCase()}` : 'Texte complet'} <kbd>Espace</kbd></button><button class="btn ghost" data-act="rep" aria-pressed="${rep}">${rep ? 'Cacher la règle' : 'Montrer la règle'} <kbd>R</kbd></button>` }) });
-  });
+  $('#sproj').addEventListener('click', () => projeter(ctx, s, L, 1));
+}
+/** Au tableau. depart 1 : la correction ; depart 0 : rien n'est montré (évaluation), puis la correction couleur par couleur. */
+function projeter(ctx, s, L, depart) {
+  const de = depart; let n = depart, rep = false, ui = { maj() {} };
+  const A = { suite: () => { if (n < 3) { n++; ui.maj(); } }, moins: () => { if (n > de) { n--; ui.maj(); } }, rep: () => { rep = !rep; ui.maj(); } };
+  ui = ecranTni(ctx, { titre: depart ? `${titreSemaine(s)} · Correction` : `Semaine ${s.n} · Dictée surprise`, quitter: depart ? () => ouvrir(ctx) : () => { location.hash = '#prof'; }, touches: { ' ': A.suite, ArrowRight: A.suite, ArrowLeft: A.moins, r: A.rep }, dessiner: () => ({ actions: A, max: 2.2, cls: 'texte', droite: n ? QUI[n - 1] : '', corps: !n ? `<div class="dattente"><h2>J'écoute, puis j'écris</h2><div class="dfaits">${[1, 2, 3].map((c) => `<span class="past ${COULEURS[c - 1].cls}">${nom(c)} : ${c} partie${c > 1 ? 's' : ''}</span>`).join('')}</div></div>` : `<div class="dcorrige">${L.slice(0, n).map((l, k) => `<div class="dbloc sbloc ${COULEURS[k].cls}"><p>${enHtml(l, () => false, { reperes: rep })}</p></div>`).join('')}</div>`, boutons: `<button class="btn ghost" data-act="moins" ${n === de ? 'disabled' : ''}>◀</button><button class="btn go" data-act="suite" ${n === 3 ? 'disabled' : ''}>${!n ? 'Montrer le texte jaune' : n < 3 ? `Ajouter le ${nom(n + 1).toLowerCase()}` : 'Texte complet'} <kbd>Espace</kbd></button><button class="btn ghost" data-act="rep" aria-pressed="${rep}">${rep ? 'Cacher la règle' : 'Montrer la règle'} <kbd>R</kbd></button>` }) });
 }
 /** Ajoute la rubrique dans l'accueil de l'espace enseignant (une fois le coffre ouvert). */
 export function rubrique() {

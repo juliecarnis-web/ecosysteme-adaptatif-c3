@@ -1,0 +1,76 @@
+// Semaine 2 : les arènes de Nîmes. Sources : README.md. Dictée dessinée : texte de Julie. Le reste est rédigé par Claude, validé par Julie.
+import { Q02 } from './q02.js';
+import { X02 } from './x02.js';
+export const S02 = {
+  id: '02', pret: true,
+  noms: { auteur: 'Auteur' },
+  dimensions: '133 m de long, 101 m de large, 21 m de haut',
+  image: { l: 1600, h: 728, alt: 'Les arènes de Nîmes : un grand monument arrondi en pierre, avec deux rangées d’arcades ; devant, une statue sur une place.', legende: 'Les arènes de Nîmes, vues de l’extérieur', credit: 'Photo : Armin Kübelbeck, CC BY-SA 3.0 (Wikimedia Commons)' },
+  dictee: {
+    texte: [
+      'Ferme les yeux. Imagine-toi transporté dans le sud de la France, il y a deux mille ans, sous le soleil brûlant de l’Empire romain.',
+      'Devant toi se dresse un monument colossal de pierre grise, un immense ovale symétrique qui semble défier le temps.',
+      'Sa façade est une véritable dentelle de pierre : elle est composée de deux niveaux superposés de dizaines de grandes arcades arrondies, de sombres arches régulières qui s’alignent et laissent deviner l’intérieur mystérieux du monument.',
+      'Au centre de cette couronne de pierre, cachée des regards extérieurs, s’étend une grande piste de sable elliptique où s’affrontaient autrefois les gladiateurs sous les clameurs de milliers de spectateurs.',
+    ],
+    consigne: ['Sur ta feuille, trace au crayon cet immense ovale de pierre hérité de l’Antiquité.', 'Dessine ses rangées d’arches superposées qui se répètent tout autour du monument, et imagine la grandeur de cette arène romaine sous le soleil.'],
+  },
+  presentation: 'Les arènes de Nîmes sont un amphithéâtre romain. Elles sont construites à la fin du Ier siècle, quand la Gaule fait partie de l’Empire romain. Environ 24 000 personnes pouvaient s’y asseoir pour regarder des combats de gladiateurs ou des chasses d’animaux sauvages. C’est l’un des amphithéâtres les mieux conservés du monde.',
+  observe: [
+    'Le monument est arrondi. Vu du ciel, il forme un ovale.',
+    'Il y a deux rangées d’arcades, l’une au-dessus de l’autre.',
+    'Les arcades se répètent : elles sont toutes de la même forme.',
+    'Il est construit avec de gros blocs de pierre.',
+    'La pierre est claire, avec des traces sombres laissées par le temps.',
+    'Devant, il y a une statue moderne : un homme tient une cape.',
+  ],
+  idee: 'Les arènes de Nîmes sont un amphithéâtre romain de la fin du Ier siècle. Les Romains y regardaient des spectacles.',
+  mots: [
+    ['un amphithéâtre', 'un grand monument ovale où les Romains regardaient des spectacles'],
+    ['une arène', 'la piste de sable où se passe le spectacle ; on donne aussi ce nom à tout le monument'],
+    ['une arcade', 'une ouverture arrondie en haut, portée par deux piliers'],
+    ['des gradins', 'des rangées de sièges, comme de grandes marches'],
+    ['un gladiateur', 'un combattant armé, dans les spectacles romains'],
+    ['un velum', 'une immense toile tendue au-dessus des gradins pour faire de l’ombre'],
+    ['une façade', 'le côté extérieur d’un bâtiment'],
+  ],
+  savoir: [
+    'Chaque niveau compte 60 arcades. Cela en fait 120 en tout !',
+    'Il y avait 34 rangées de gradins. Chacun s’asseyait selon sa place dans la société.',
+    'Des galeries et des escaliers permettaient aux gens d’entrer et de sortir vite.',
+    'Plus tard, des gens ont habité dedans. Il y a eu des maisons, des églises et même un château.',
+    'Aujourd’hui, on y organise encore des spectacles.',
+  ],
+  pieges: [
+    'Le plus souvent, un gladiateur combattait <b>un autre gladiateur</b>. Les combats contre des animaux étaient un autre spectacle : la chasse.',
+    'Ce ne sont pas des Gaulois d’avant la conquête : Nîmes est alors une ville <b>romaine</b>.',
+    'La <b>statue</b> devant le monument est moderne. Elle ne date pas des Romains.',
+  ],
+  details: { arcade: { x: 545, y: 160, w: 245, h: 330, nom: 'deux arcades superposées' }, statue: { x: 955, y: 395, w: 165, h: 160, nom: 'la statue' } },
+  methode: [
+    ['Je regarde l’ensemble', 'Je cherche la <b>forme</b> du monument. Ici, il est arrondi : il tourne de chaque côté de la photo.', null],
+    ['Je m’approche des détails', 'Je cherche ce qui se <b>répète</b>. Ici, ce sont les <b>arcades</b>.', ['arcade']],
+    ['Je sépare l’ancien et le moderne', 'Sur la photo, le monument a presque 2 000 ans. La <b>statue</b> et les grilles sont récentes.', ['statue']],
+    ['Je dis ce que je ressens', 'J’explique <b>pourquoi</b> : « Je suis étonné, car ce monument tient encore debout. »', null],
+  ],
+  banque: {
+    communs: ['un amphithéâtre', 'une arcade', 'un gradin', 'un gladiateur', 'une pierre', 'un spectacle', 'une foule', 'une piste', 'un ovale', 'une façade', 'une statue'],
+    propres: ['Nîmes', 'Rome', 'la Gaule', 'les Romains'],
+    verbes: ['construire', 'combattre', 'résister', 'entourer', 'applaudir', 'regarder', 'répéter', 'dominer'],
+    adjectifs: ['romain', 'colossal', 'rond', 'arrondi', 'antique', 'solide', 'régulier', 'ancien', 'bruyant'],
+    invariables: ['autour', 'dedans', 'dehors', 'autrefois', 'au-dessus', 'encore'],
+  },
+  ecrire: [
+    { id: 'presente', titre: 'Je présente', q: 'Présente le monument : son nom, le lieu, l’époque, et à quoi il servait.', rappel: 'Je lis le cartel et je fais des phrases complètes.',
+      debuts: ['Ce monument s’appelle…', 'Il se trouve…', 'Il a été construit…', 'Les Romains y venaient pour…'], aide: ['les arènes de Nîmes', 'un amphithéâtre', 'un spectacle', 'les Romains', 'un gladiateur'],
+      paras: ['Ce monument s’appelle les arènes de Nîmes. Il se trouve dans le sud de la France.', 'C’est un amphithéâtre romain. Il a été construit à la fin du Ier siècle.', 'Les Romains y venaient pour regarder des combats de gladiateurs et des chasses. Environ 24 000 personnes pouvaient s’asseoir sur les gradins.'] },
+    { id: 'decris', titre: 'Je décris', q: 'Décris les arènes : la forme, les arcades, la pierre.', rappel: 'Je décris d’abord la forme, puis les détails. J’ajoute des adjectifs.',
+      debuts: ['Le monument a la forme…', 'Sur la façade, on voit…', 'La pierre est…', 'Devant, il y a…'], aide: ['arrondi', 'une arcade', 'une rangée', 'régulier', 'au-dessus', 'une statue'],
+      paras: ['Le monument est arrondi. Il est grand et en pierre.', 'Sur la façade, on voit deux rangées d’arcades. Elles sont l’une au-dessus de l’autre, et toutes pareilles.', 'La pierre est claire, avec des taches sombres. Elle est usée par le temps. Devant, sur une grande place vide, il y a une statue noire.'] },
+    { id: 'ressens', titre: 'Je ressens', avis: true, q: 'Imagine que tu entres dans les arènes, un jour de spectacle. Que ressens-tu ?', rappel: 'Je donne mon avis avec « je », puis j’explique avec « parce que » ou « car ».',
+      debuts: ['Dans les arènes, je ressens…', 'J’entends…', 'J’aimerais…', 'Je n’aimerais pas…'], aide: ['une foule', 'bruyant', 'parce que', 'impressionné', 'un gladiateur'],
+      paras: ['Je me sens tout petit dans ce monument.', 'Je me sens petit parce que la foule est immense et que les murs sont très hauts.', 'J’entends les gens crier et applaudir. J’aimerais voir les costumes, mais je n’aimerais pas être un gladiateur, car j’aurais trop peur.'] },
+  ],
+  videos: [{ titre: 'Les arènes de Nîmes', source: 'Le Monument préféré des Français, YouTube, 6 min', url: 'https://www.youtube.com/watch?v=mfrZhLdl6nE' }],
+  qcm: Q02, exercices: X02,
+};

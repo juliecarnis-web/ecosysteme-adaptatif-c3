@@ -1,0 +1,75 @@
+// Semaine 18 : La Liberté guidant le peuple. Sources : README.md. Dictée dessinée : texte de Julie. Le reste est rédigé par Claude, validé par Julie.
+import { Q18 } from './q18.js';
+import { X18 } from './x18.js';
+export const S18 = {
+  id: '18', pret: true,
+  dimensions: '260 cm de haut, 325 cm de large',
+  image: { l: 1400, h: 1120, alt: 'Une femme au bonnet rouge, la poitrine découverte, brandit le drapeau bleu, blanc, rouge sur une barricade. Un garçon armé de pistolets et des hommes la suivent. Des morts sont au sol.', credit: 'Domaine public (Wikimedia Commons)' },
+  dictee: {
+    texte: [
+      'Ferme les yeux. Laisse-toi transporter au cœur de Paris, un jour de révolte, dans le vacarme des tambours et l’odeur de la poudre. Devant toi, une foule courageuse franchit une barricade faite de poutres et de pavés arrachés.',
+      'Au centre de cette tempête s’élève une femme magnifique et forte, qui semble guider tous les pas : c’est l’allégorie de la Liberté. Coiffée d’un bonnet phrygien, elle brandit fièrement de sa main droite le drapeau tricolore bleu, blanc, rouge, qui flotte dans le ciel nuageux, tandis qu’elle tient un fusil dans sa main gauche.',
+      'Autour d’elle, un jeune garçon déterminé avance avec des pistolets, et un homme au chapeau haut-de-forme s’élance à ses côtés.',
+      'Malgré la fumée blanche qui enveloppe la scène et les soldats tombés au sol, une lumière d’espoir éclaire le visage de cette Liberté qui mène le peuple vers la victoire.',
+    ],
+    consigne: ['Sur ta feuille, trace au crayon la silhouette de la Liberté debout, le bras levé tenant bien haut le drapeau tricolore.', 'Dessine à ses côtés les personnages de la foule, comme le jeune garçon aux pistolets, et à leurs pieds, les pavés de la barricade qui s’élèvent.', 'Comment imagines-tu ce grand élan de courage au milieu de la fumée ?'],
+  },
+  presentation: 'Eugène Delacroix a peint ce tableau en 1830. Cette année-là, en juillet, les Parisiens se révoltent contre le roi Charles X, qui veut réduire leurs libertés. Au bout de trois jours, le roi s’en va. La femme au drapeau n’est pas une vraie personne : elle représente la Liberté. C’est une allégorie.',
+  observe: [
+    'Une femme est au centre. Elle lève un drapeau bleu, blanc, rouge.',
+    'Elle porte un bonnet rouge : le bonnet phrygien, signe de liberté.',
+    'À droite, un jeune garçon tient deux pistolets.',
+    'À gauche, un homme au grand chapeau tient un fusil. Un autre a un sabre.',
+    'Au sol, des hommes sont morts. Ce combat a été violent.',
+    'Derrière, à travers la fumée, on voit les tours de Notre-Dame de Paris.',
+  ],
+  idee: 'Delacroix peint la révolution de juillet 1830. La femme au drapeau représente la Liberté.',
+  mots: [
+    ['une allégorie', 'un personnage qui représente une idée, comme la liberté ou la justice'],
+    ['une révolution', 'un moment où le peuple se soulève pour changer le pouvoir'],
+    ['une barricade', 'un mur fait avec des pavés et des meubles, pour bloquer une rue'],
+    ['un bonnet phrygien', 'un bonnet rouge, symbole de la liberté'],
+    ['le drapeau tricolore', 'le drapeau à trois couleurs : bleu, blanc, rouge'],
+    ['le peuple', 'tous les gens d’un pays'],
+    ['un pavé', 'une pierre qui couvre une rue'],
+  ],
+  savoir: [
+    'On appelle ces trois jours les Trois Glorieuses : les 27, 28 et 29 juillet 1830.',
+    'Delacroix n’a pas combattu, mais il était à Paris et il a vu ces journées.',
+    'Dans l’Antiquité, les déesses étaient souvent sculptées la poitrine découverte. Delacroix peint la Liberté comme elles.',
+    'Le tableau a été nettoyé en 2024. Un vieux vernis jauni a été enlevé : les couleurs sont redevenues vives.',
+    'Delacroix a signé sur un morceau de bois, à droite.',
+  ],
+  pieges: [
+    'Ce n’est <b>pas la Révolution de 1789</b>. C’est celle de <b>1830</b>.',
+    'La femme n’a <b>pas vraiment existé</b> : c’est une idée que l’on peint.',
+    'Le garçon n’est <b>pas Gavroche</b>. Victor Hugo a inventé Gavroche plus tard.',
+  ],
+  details: { liberte: { x: 785, y: 85, w: 165, h: 155, nom: 'le visage de la Liberté' }, garcon: { x: 930, y: 205, w: 255, h: 655, nom: 'le garçon aux pistolets' }, chapeau: { x: 240, y: 270, w: 270, h: 295, nom: 'l’homme au chapeau' }, ville: { x: 1170, y: 385, w: 230, h: 260, nom: 'Notre-Dame, au loin' } },
+  methode: [
+    ['Je regarde l’ensemble', 'Les personnages forment un <b>triangle</b>. Tout en haut : le <b>drapeau</b>.', null],
+    ['Je m’approche des détails', 'Je compare les <b>habits</b> : un ouvrier, un bourgeois, un enfant. Tout le peuple est là.', ['garcon', 'chapeau']],
+    ['Je cherche le lieu et la date', 'Je reconnais <b>Notre-Dame</b>, au fond à droite : on est à Paris.', ['ville']],
+    ['Je dis ce que je ressens', 'J’explique <b>pourquoi</b> : « Je suis triste pour les morts, mais j’admire leur courage. »', null],
+  ],
+  banque: {
+    communs: ['un drapeau', 'la liberté', 'une foule', 'une barricade', 'un fusil', 'un pavé', 'la fumée', 'un combat', 'un bonnet', 'le peuple', 'le courage'],
+    propres: ['Paris', 'Eugène Delacroix', 'Notre-Dame', 'Charles X'],
+    verbes: ['guider', 'brandir', 'avancer', 'combattre', 'se révolter', 'défendre', 'tomber', 'crier'],
+    adjectifs: ['courageux', 'tricolore', 'libre', 'violent', 'déterminé', 'sombre', 'fier', 'révolté', 'célèbre'],
+    invariables: ['en avant', 'au sol', 'derrière', 'contre', 'ensemble', 'malgré'],
+  },
+  ecrire: [
+    { id: 'presente', titre: 'Je présente', q: 'Présente l’œuvre : son titre, son auteur, sa date et l’événement qu’elle raconte.', rappel: 'Je lis le cartel et je fais des phrases complètes.',
+      debuts: ['Cette œuvre s’appelle…', 'C’est un tableau de…', 'Il raconte…', 'On peut le voir…'], aide: ['un tableau', 'Eugène Delacroix', '1830', 'une révolution', 'Paris'],
+      paras: ['Cette œuvre s’appelle La Liberté guidant le peuple. C’est un tableau d’Eugène Delacroix.', 'Il l’a peint en 1830. C’est une grande peinture à l’huile sur toile.', 'Il raconte la révolution de juillet 1830. Les Parisiens se battent contre le roi Charles X. On peut voir ce tableau au musée du Louvre, à Paris.'] },
+    { id: 'decris', titre: 'Je décris', q: 'Décris le tableau : la femme, les personnages autour d’elle, puis le fond.', rappel: 'Je commence par le centre. J’ajoute des adjectifs.',
+      debuts: ['Au centre, une femme…', 'À droite,…', 'À gauche,…', 'Au sol,…'], aide: ['brandir', 'un drapeau', 'un bonnet', 'un fusil', 'au sol', 'la fumée'],
+      paras: ['Au centre, une femme brandit le drapeau bleu, blanc, rouge.', 'Elle porte un bonnet rouge et tient un fusil. À droite, un garçon lève un pistolet. À gauche, un homme a un grand chapeau noir.', 'Au sol, il y a des pavés et des morts. Derrière, la fumée cache la ville. On devine les tours de Notre-Dame.'] },
+    { id: 'ressens', titre: 'Je ressens', avis: true, q: 'Dis ce que tu ressens devant ce tableau et explique pourquoi.', rappel: 'Je donne mon avis avec « je », puis j’explique avec « parce que » ou « car ».',
+      debuts: ['Ce tableau me…', 'J’admire…', 'Je suis triste pour…', 'La liberté, pour moi,…'], aide: ['courageux', 'violent', 'libre', 'parce que', 'mais'],
+      paras: ['Ce tableau m’impressionne.', 'Il m’impressionne parce que les gens avancent malgré le danger.', 'J’admire leur courage, mais je suis triste pour les morts. Pour moi, la liberté, c’est pouvoir dire ce que l’on pense sans avoir peur.'] },
+  ],
+  videos: [{ titre: 'La Liberté guidant le peuple', source: 'Lumni', url: 'https://www.lumni.fr/video/la-liberte-guidant-le-peuple-d-eugene-delacroix' }],
+  qcm: Q18, exercices: X18,
+};

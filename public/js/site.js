@@ -118,7 +118,8 @@ export const SITE = {
       {
        "id": "histoire-des-arts",
        "nom": "Histoire des arts",
-       "logo": "logos/histoire-des-arts.png"
+       "logo": "logos/histoire-des-arts.png",
+       "url": "cm1/histoire-des-arts/"
       }
      ]
     }
@@ -252,7 +253,8 @@ export const SITE = {
       {
        "id": "histoire-des-arts",
        "nom": "Histoire des arts",
-       "logo": "logos/histoire-des-arts.png"
+       "logo": "logos/histoire-des-arts.png",
+       "url": "cm2/histoire-des-arts/"
       }
      ]
     }

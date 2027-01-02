@@ -1,12 +1,17 @@
 // « En classe » : la liste du lundi et les textes du jeudi et du vendredi au tableau ; les dictées à trous à imprimer ou à projeter.
 import { dansPont, params, aff, esc, typo, s_, store, infoCouleur, cfgVoix, entete, lien, semaineCourante, propres, puces, valeur, ecranTni, feuille, imprimer, titreSemaine } from './commun.js';
+import { NOTIONS } from '../content/notions.js';
 import { $, $$ } from '../ui.js';
 import { COULEURS, SEMAINES, motsDe, phrases } from '../semaines/index.js';
 import { dicteur, taire, precharger } from './voix.js';
 import { jetons, possibles, tirer, trou, assembler, QUOI, AIDES } from './trous.js';
 
-/** Quitter le tableau : retour à « En classe » ; pendant une projection de « Dans ma classe ! », l'accueil, qui prévient le portail que c'est fini. */
-const retourClasse = () => { location.hash = dansPont() && !document.documentElement.classList.contains('pont-regle') ? '#accueil' : '#classe'; };
+/** Ouvert depuis l'espace enseignant ou « Dans ma classe ! » : on y revient, et rien n'est montré au départ. */
+/** Pendant une évaluation, pas le nom de l'œuvre : il donnerait des mots de la dictée. */
+const entree = (s) => (deProf() ? `Semaine ${s.n}` : titreSemaine(s));
+const deProf = () => params().get('de') === 'prof';
+/** Pendant une projection d'une étape gardée dans « Dans ma classe ! » : l'accueil, qui prévient le portail que c'est fini. */
+const retourClasse = () => { location.hash = deProf() ? '#prof' : dansPont() && !document.documentElement.classList.contains('pont-regle') ? '#accueil' : '#classe'; };
 /** Bas de la page « En classe » : choisir la semaine, puis le jour. */
 /** Nombre de lignes par colonne (lundi) qui donne les plus grandes lettres au tableau. */
 const lignes = (n) => { let m = [0, 9]; for (let r = 7; r <= 14; r++) { const t = Math.min(1240 / (n.reduce((a, x) => a + Math.ceil(x / r), 0) * 6.2 + n.length * 1.6), 530 / ((r + 2) * 1.3)); if (t > m[0]) m = [t, r]; } return m[1]; };
@@ -22,15 +27,24 @@ const TABLEAU = '&outil=dictee';
 const cartes = (s) => [[lien('classe-lundi', s, TABLEAU), 'Lundi : dictée de mots', 'La liste par couleur, à montrer ou à masquer.'], [lien('classe-jeudi', s, TABLEAU), 'Jeudi : autodictée', 'Les noms propres, puis la correction par couleur.'], [lien('classe-vendredi', s, TABLEAU), 'Vendredi : dictée préparée', 'La voix peut dicter. Puis la correction par couleur.'], [lien('classe-trous', s, TABLEAU), 'Dictée à trous', 'Une fiche à imprimer ou à projeter, pour les élèves en difficulté.']];
 export function brancherRubrique() { $('#dsemaine')?.addEventListener('change', (e) => { store.setPref('semaine', e.target.value); const s = SEMAINES.find((x) => x.id === e.target.value); $$('#djoursc a').forEach((a, i) => { a.href = cartes(s)[i][0]; }); }); }
 
-export function ouvrir(ctx, jour) { const s = semaineCourante(); (jour === 'lundi' ? mots : texte)(ctx, s, jour); }
+export function ouvrir(ctx, jour) { const s = semaineCourante(); ({ lundi: mots, mardi: regle }[jour] ?? texte)(ctx, s, jour); }
+
+// ───── Mardi : la règle, point par point ─────
+function regle(ctx, s) {
+  const r = NOTIONS.find((n) => n.id === s.id).retiens, T = [...r.points, `<b>L'idée clé :</b> ${r.idea}`]; let n = 1, ui = { maj() {} };
+  const A = { suite: () => { if (n < T.length) { n++; ui.maj(); } }, avant: () => { if (n > 1) { n--; ui.maj(); } } };
+  ui = ecranTni(ctx, { titre: `${titreSemaine(s)} · Mardi`, quitter: retourClasse, touches: { ' ': A.suite, ArrowRight: A.suite, ArrowLeft: A.avant },
+    dessiner: () => ({ actions: A, max: 2, cls: 'texte', droite: `${n} / ${T.length}`, corps: `<div class="dregletni"><h2>${s.regle}</h2>${T.slice(0, n).map((x, k) => `<p class="${k === T.length - 1 ? 'idee' : ''}">${x}</p>`).join('')}</div>`,
+      boutons: `<button class="btn ghost" data-act="avant" ${n > 1 ? '' : 'disabled'} aria-label="Revenir">◀</button><button class="btn go" data-act="suite" ${n < T.length ? '' : 'disabled'}>${n < T.length ? 'La suite' : 'Règle complète'} <kbd>Espace</kbd></button>` }) });
+}
 
 // ───── Lundi ─────
 function mots(ctx, s) {
-  const L = motsDe(s, 3); let caches = new Set(), cols = store.getPref('tniCouleurs', [1, 2, 3]);
+  const L = motsDe(s, 3); let caches = new Set(deProf() ? L.map((_, i) => i) : []), cols = store.getPref('tniCouleurs', [1, 2, 3]);
   const A = { masquer: () => { caches = caches.size ? new Set() : new Set(L.map((_, i) => i)); ui.maj(); } };
   for (const c of [1, 2, 3]) A[`c${c}`] = () => { cols = cols.includes(c) ? (cols.length > 1 ? cols.filter((x) => x !== c) : cols) : [...cols, c].sort(); store.setPref('tniCouleurs', cols); ui.maj(); };
   let ui = { maj() {} };
-  ui = ecranTni(ctx, { titre: `${titreSemaine(s)} · Lundi`, quitter: retourClasse, touches: { ' ': A.masquer, 1: A.c1, 2: A.c2, 3: A.c3 },
+  ui = ecranTni(ctx, { titre: `${entree(s)} · Lundi`, quitter: retourClasse, touches: { ' ': A.masquer, 1: A.c1, 2: A.c2, 3: A.c3 },
     dessiner() {
       setTimeout(() => $$('.dtm').forEach((b) => b.addEventListener('click', (e) => { const i = Number(b.dataset.i); if (!caches.delete(i)) caches.add(i); ui.maj(); if (!e.detail) $(`.dtm[data-i="${i}"]`)?.focus(); })), 0);
       return { actions: A, max: 2.2, droite: `${L.filter((x) => cols.includes(x.couleur)).length} mots`, cls: 'cols',
@@ -54,7 +68,7 @@ function texte(ctx, s, jour) {
   const arreter = () => { voix?.arreter(); voix = null; etat = null; };
   let ui = { maj() {} };
   const noms = () => propres(s, jour, max);
-  ui = ecranTni(ctx, { titre: `${titreSemaine(s)} · ${jour === 'jeudi' ? 'Jeudi, autodictée' : 'Vendredi, dictée'}`, quitter: retourClasse, nettoyer: taire, touches: { ' ': A.suite, ArrowRight: A.suite, ArrowLeft: A.avant, d: A.dicter, r: A.encore, 1: A.c1, 2: A.c2, 3: A.c3 },
+  ui = ecranTni(ctx, { titre: `${entree(s)} · ${jour === 'jeudi' ? 'Jeudi, autodictée' : 'Vendredi, dictée'}`, quitter: retourClasse, nettoyer: taire, touches: { ' ': A.suite, ArrowRight: A.suite, ArrowLeft: A.avant, d: A.dicter, r: A.encore, 1: A.c1, 2: A.c2, 3: A.c3 },
     dessiner() {
       setTimeout(() => $$('.dtj').forEach((b) => b.addEventListener('click', () => { mot = mot === Number(b.dataset.k) ? null : Number(b.dataset.k); ui.maj(); })), 0);
       const bloc = (b) => `<p class="dbloc ${infoCouleur(b).cls}">${b > vu ? '<span class="datt">…</span>' : assembler(J.filter((j) => j.couleur === b), (j) => `${j.note.aide ? `<button type="button" class="dtj${regle && j.note.regle ? ' regle' : ''}${mot === j.k ? ' on' : ''}" data-k="${j.k}">${aff(j.t)}</button>` : aff(j.t)}`)}</p>`;

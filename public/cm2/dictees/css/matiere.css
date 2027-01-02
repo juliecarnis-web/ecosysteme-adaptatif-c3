@@ -257,3 +257,16 @@ a.chip { text-decoration: none; }
 .in-hub .dbarre .dsem a { pointer-events: none; text-decoration: none; }
 /* Téléphone, grand texte : le haut-parleur, le mot à écrire et sa ponctuation peuvent passer à la ligne. */
 @media (max-width: 700px) { .dtexte .nw:has(.dtr) { white-space: normal; } }
+
+/* ───── Espace enseignant et « Dans ma classe ! » : les dictées de la semaine ───── */
+#djprof .dcoul { margin-bottom: 12px; }
+.dregletni { max-width: 46em; margin: 0 auto; }
+.dregletni h2 { font-size: 1.5em; margin: 0 0 .5em; }
+.dregletni p { margin: 0 0 .6em; line-height: 1.5; }
+.dregletni .idee { background: var(--subject-soft); border-radius: 14px; padding: .4em .7em; }
+.dxex .dli { height: 11mm; border-bottom: .3mm solid #8c8c8c; }
+.dxex .dpast { margin: 6px 0; }
+.dxex .dmots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 18px; }
+.dxex .dmots ol { margin: 8px 0 0; padding-left: 1.7em; }
+.dxex .dmots li { height: 9.5mm; border-bottom: .3mm solid #8c8c8c; padding-top: 3mm; }
+.dxex .dregle li { margin-bottom: 6px; }

@@ -1,0 +1,23 @@
+// QCM de la semaine 21. Forme : voir q23.js. Rédigées par Claude, validé par Julie.
+export const Q21 = [
+  ['Qui a dessiné La Vague ?', 'Katsushika Hokusai', ['Claude Monet', 'Léonard de Vinci', 'Vassily Kandinsky'], 'C’est une œuvre de <b>Hokusai</b>.'],
+  ['De quel pays est Hokusai ?', 'Du Japon', ['De Chine', 'D’Égypte', 'De Russie'], 'C’est un artiste <b>japonais</b>.'],
+  ['Une estampe, c’est…', 'une image imprimée', ['une statue de bois', 'une peinture sur un mur', 'un tissu brodé'], 'On l’<b>imprime</b> avec une planche gravée.'],
+  ['En quoi est la planche gravée ?', 'En bois', ['En verre', 'En papier', 'En or'], 'C’est une gravure sur <b>bois</b>.'],
+  ['Comment s’appelle le volcan, au fond ?', 'Le mont Fuji', ['Le mont Blanc', 'L’Etna', 'Le Vésuve'], 'C’est le <b>mont Fuji</b>.'],
+  ['Comment s’appelle la série de Hokusai ?', 'Trente-six vues du mont Fuji', ['Les Quatre Saisons du Japon', 'Cent vagues en colère', 'Douze mois à la mer'], 'La Vague fait partie des <b>Trente-six vues</b> du mont Fuji.'],
+  ['Vers quelle date La Vague a-t-elle été créée ?', 'Vers 1830-1832', ['Vers 1211', 'Vers 1500', 'Vers 1950'], 'Elle date d’environ <b>1830-1832</b>.'],
+  ['Quel âge avait Hokusai quand il a commencé la série ?', 'Environ 70 ans', ['Environ 7 ans', 'Environ 20 ans', 'Environ 110 ans'], 'Il avait environ <b>70 ans</b>.'],
+  ['Pourquoi y a-t-il plusieurs exemplaires de La Vague ?', 'On peut l’imprimer plusieurs fois.', ['Hokusai avait des jumeaux.', 'Des voleurs l’ont copiée.', 'Elle a été découpée.'], 'Une <b>estampe</b> s’imprime en plusieurs exemplaires.'],
+  ['Qui a creusé la planche de bois ?', 'Un graveur', ['Un pêcheur', 'Un pharaon', 'Un danseur'], 'Hokusai dessine, le <b>graveur</b> creuse.'],
+  ['Le bleu de Prusse, c’est…', 'un bleu profond', ['un pays du Nord', 'un vêtement de marin', 'un poisson bleu'], 'Ce <b>bleu</b> était nouveau au Japon.'],
+  ['Qu’admiraient les artistes français du XIXe siècle ?', 'Les estampes japonaises', ['Les bateaux japonais', 'Les volcans français', 'Les barques égyptiennes'], 'Les <b>estampes japonaises</b> les ont beaucoup inspirés.'],
+  ['L’arrière-plan, c’est…', 'le fond de l’image', ['le dos du papier', 'le cadre en bois', 'le coin en haut'], 'Le mont Fuji est à l’<b>arrière-plan</b>.'],
+  ['Les dimensions de La Vague sont proches…', 'd’une feuille de classeur', ['d’un timbre', 'd’une porte', 'd’un mur de classe'], 'Environ <b>25 cm sur 37 cm</b>.'],
+  ['« Déferler », pour une vague, c’est…', 'se casser en roulant', ['s’endormir', 'changer de couleur', 'geler d’un coup'], 'La vague va <b>déferler</b> sur les barques.'],
+  ['À quelle grande période appartient cette œuvre ?', 'L’Époque contemporaine', ['Le Moyen Âge', 'L’Antiquité', 'La Préhistoire'], '1831 est après 1789 : c’est l’<b>Époque contemporaine</b>.'],
+  ['À quoi ressemble l’écume ?', 'À des griffes', ['À des fleurs', 'À des lettres', 'À des maisons'], 'Les <b>griffes</b> rendent la vague menaçante.', true],
+  ['Comment paraît le mont Fuji ?', 'Tout petit', ['Immense', 'À l’envers', 'En feu'], 'Il est très <b>loin</b>.', true],
+  ['Que font les rameurs ?', 'Ils s’accrochent.', ['Ils plongent.', 'Ils applaudissent.', 'Ils pêchent.'], 'Ils sont en <b>danger</b>.', true],
+  ['Quelles couleurs dominent ?', 'Le bleu et le blanc', ['Le rouge et le vert', 'Le noir et l’orange', 'Le rose et le violet'], 'Le <b>bleu</b> et le blanc dominent.', true],
+];

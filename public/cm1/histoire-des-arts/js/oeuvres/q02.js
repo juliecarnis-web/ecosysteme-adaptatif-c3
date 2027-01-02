@@ -1,0 +1,23 @@
+// QCM de la semaine 2. Forme : voir q23.js. Rédigées par Claude, validé par Julie.
+export const Q02 = [
+  ['Qui a fait construire les arènes de Nîmes ?', 'Les Romains', ['Les Grecs', 'Les Vikings', 'Les Égyptiens'], 'C’est un monument <b>romain</b>.'],
+  ['À quelle période ont-elles été construites ?', 'Pendant l’Antiquité', ['Pendant la Préhistoire', 'À la Renaissance', 'À l’Époque contemporaine'], 'La fin du Ier siècle, c’est l’<b>Antiquité</b>.'],
+  ['Un amphithéâtre, c’est…', 'un lieu de spectacles, en forme d’ovale', ['un marché couvert au bord d’un fleuve', 'un temple carré pour prier les dieux', 'une longue route pavée vers la mer'], 'Les Romains y regardaient des <b>spectacles</b>.'],
+  ['Qui combattait dans les arènes ?', 'Les gladiateurs', ['Les chevaliers', 'Les mousquetaires', 'Les pirates'], 'Les <b>gladiateurs</b> étaient des combattants armés.'],
+  ['Contre qui un gladiateur combattait-il le plus souvent ?', 'Un autre gladiateur', ['Un roi de France', 'Un spectateur', 'Un dragon'], 'Il combattait le plus souvent <b>un autre gladiateur</b>.'],
+  ['Combien de spectateurs pouvaient entrer ?', 'Environ 24 000', ['Environ 240', 'Environ 2 400', 'Environ 2 millions'], 'Il y avait de la place pour environ <b>24 000</b> personnes.'],
+  ['Combien y a-t-il de niveaux d’arcades ?', 'Deux', ['Un', 'Cinq', 'Dix'], 'Il y a <b>deux</b> niveaux de 60 arcades.'],
+  ['Les gradins, ce sont…', 'des rangées de sièges', ['des casques de métal', 'des grilles de fer', 'des sacs de grains'], 'On s’assoit sur les <b>gradins</b>.'],
+  ['À quoi servait le velum ?', 'À faire de l’ombre', ['À attraper les lions', 'À chauffer les gradins', 'À cacher les gladiateurs'], 'Le <b>velum</b> était une grande toile tendue.'],
+  ['Quelle est la hauteur des arènes ?', '21 mètres', ['2 mètres', '210 mètres', '2 100 mètres'], 'La façade mesure <b>21 mètres</b> de haut.'],
+  ['En quoi sont construites les arènes ?', 'En pierre', ['En fer', 'En bois', 'En verre'], 'Elles sont faites de gros blocs de <b>pierre</b>.'],
+  ['Où se trouve Nîmes ?', 'Dans le sud de la France', ['Dans le nord de la France', 'En Italie, près de Rome', 'En Bretagne, face à l’océan'], 'Nîmes est dans le <b>sud</b>, dans le Gard.'],
+  ['Qu’y avait-il dans les arènes au Moyen Âge ?', 'Des maisons', ['Une piscine', 'Une gare', 'Un zoo'], 'Des gens y <b>habitaient</b> !'],
+  ['Que fait-on dans les arènes aujourd’hui ?', 'On y organise des spectacles.', ['On y élève des lions sauvages.', 'On y fabrique des blocs de pierre.', 'On y range les trésors des Romains.'], 'Elles servent encore à des <b>spectacles</b>.'],
+  ['Une arcade, c’est…', 'une ouverture arrondie en haut', ['une statue de cheval en bronze', 'une toile qui cache le soleil', 'une marche pour monter au temple'], 'Une <b>arcade</b> est portée par deux piliers.'],
+  ['Pourquoi y avait-il beaucoup d’escaliers ?', 'Pour faire entrer et sortir la foule', ['Pour entraîner les gladiateurs à courir', 'Pour décorer les murs de l’extérieur', 'Pour faire monter les chevaux sur le toit'], 'La <b>foule</b> pouvait circuler vite.'],
+  ['Les arènes de Nîmes ont presque…', '2 000 ans', ['20 ans', '200 ans', '20 000 ans'], 'Elles datent de la fin du <b>Ier siècle</b>.'],
+  ['Comment sont les arcades ?', 'Toutes de la même forme', ['Toutes différentes', 'Carrées en haut', 'Bouchées par des briques'], 'Les arcades se <b>répètent</b> tout autour.', true],
+  ['Que voit-on devant le monument ?', 'Une statue', ['Une fontaine', 'Un carrosse', 'Un éléphant'], 'Cette <b>statue</b> est moderne.', true],
+  ['Quelle est la forme du monument ?', 'Arrondie', ['Pointue', 'Carrée', 'En étoile'], 'Vu du ciel, c’est un <b>ovale</b>.', true],
+];

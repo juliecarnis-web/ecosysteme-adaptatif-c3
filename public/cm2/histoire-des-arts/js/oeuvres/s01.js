@@ -1,0 +1,76 @@
+// Semaine 1 : la tour Eiffel. Sources : README.md. Dictée dessinée : texte de Julie. Le reste est rédigé par Claude, validé par Julie.
+import { Q01 } from './q01.js';
+import { X01 } from './x01.js';
+export const S01 = {
+  id: '01', pret: true,
+  noms: { auteur: 'Auteurs' },
+  dimensions: '330 m de haut avec les antennes',
+  image: { l: 900, h: 1665, alt: 'La tour Eiffel vue du Champ-de-Mars : une haute tour de fer sous un ciel bleu, avec une grande arche entre ses piliers.', legende: 'La tour Eiffel vue du Champ-de-Mars', credit: 'Photo : Benh Lieu Song, domaine public (Wikimedia Commons)' },
+  dictee: {
+    texte: [
+      'Ferme les yeux. Voyageons dans le temps. Nous sommes en 1889, à Paris. C’est l’époque des grandes inventions, de la vapeur et du fer. Pour impressionner le monde entier, un ingénieur audacieux décide de construire la plus haute tour jamais réalisée par l’Homme. À l’époque, beaucoup crient au scandale et la traitent de « monstre de métal ». Pourtant, elle va devenir le symbole d’un pays tout entier…',
+      'Ferme les yeux. Imagine une silhouette géante de fer noir et de dentelle de métal qui s’élance vers les nuages. Sa base est large, faite de quatre piliers massifs ancrés dans le sol parisien, reliés par de grandes arches arrondies sous lesquelles on peut voir passer le ciel.',
+      'Plus on monte vers les hauteurs, plus ces lignes de fer se rapprochent, s’affinent et fusionnent pour former une flèche unique, si haute qu’elle semble vouloir toucher les étoiles.',
+      'C’est un monument né de l’époque industrielle, un défi fou lancé à la gravité en 1889 par un ingénieur audacieux.',
+    ],
+    consigne: ['Sur ta feuille, trace au crayon cette immense flèche de métal qui monte vers le ciel, ses arches au sol et sa structure en dentelle.', 'Comment imagines-tu ce géant de fer qui domine la ville ?'],
+  },
+  presentation: 'La tour Eiffel est à Paris. Elle est construite en un peu plus de deux ans, de 1887 à 1889, par l’entreprise de Gustave Eiffel. Elle est faite pour l’Exposition universelle, une grande fête des inventions. Elle devait rester vingt ans. Elle est toujours là : c’est le symbole de Paris.',
+  observe: [
+    'La tour est très haute et fine. Le ciel prend presque toute l’image.',
+    'En bas, elle est large. En haut, elle se termine en pointe.',
+    'Elle repose sur de gros piliers, reliés par une arche arrondie.',
+    'Le fer forme des croisillons. On voit le ciel au travers : on dirait de la dentelle.',
+    'Le ciel est bleu et l’herbe est verte. La tour se détache bien.',
+    'Au pied de la tour, les gens et les arbres paraissent minuscules.',
+  ],
+  idee: 'La tour Eiffel est une tour en fer, construite à Paris pour l’Exposition universelle de 1889. Elle mesure 330 mètres.',
+  mots: [
+    ['un ingénieur', 'une personne qui invente et calcule des machines ou des constructions'],
+    ['un pilier', 'un gros support qui porte une construction'],
+    ['une arche', 'une ouverture arrondie, comme sous un pont'],
+    ['un rivet', 'une sorte de gros clou qui attache deux pièces de métal'],
+    ['une Exposition universelle', 'une grande fête où les pays montrent leurs inventions'],
+    ['un croisillon', 'des barres qui se croisent en forme de X'],
+    ['un symbole', 'une image qui fait penser à autre chose : la tour Eiffel fait penser à Paris'],
+  ],
+  savoir: [
+    'Il a fallu 18 038 pièces de fer et 2 500 000 rivets pour l’assembler.',
+    'Deux ingénieurs, Maurice Koechlin et Émile Nouguier, ont eu l’idée de la tour. L’architecte Stephen Sauvestre l’a embellie.',
+    'En 1887, des artistes ont écrit une lettre pour protester. Ils trouvaient la tour très laide !',
+    'Elle a été sauvée par la radio : son sommet était idéal pour une antenne.',
+    'On la repeint à la main, tous les sept ans environ.',
+  ],
+  pieges: [
+    'Gustave Eiffel n’a <b>pas eu l’idée tout seul</b> : des ingénieurs et un architecte ont travaillé avec lui.',
+    'La tour est en <b>fer</b>, pas en pierre.',
+    'Elle n’était <b>pas faite pour durer</b> : on devait la démonter au bout de vingt ans.',
+  ],
+  details: { arche: { x: 170, y: 1060, w: 560, h: 340, nom: 'l’arche' }, fer: { x: 330, y: 480, w: 240, h: 360, nom: 'les croisillons' }, sommet: { x: 345, y: 110, w: 210, h: 290, nom: 'le sommet' } },
+  methode: [
+    ['Je regarde l’ensemble', 'Ce n’est pas un tableau : c’est un <b>monument</b>. Je regarde sa <b>silhouette</b>, large en bas et fine en haut.', null],
+    ['Je m’approche des détails', 'Je cherche de quoi il est fait. Ici, des barres de <b>fer</b> se croisent.', ['fer']],
+    ['Je cherche pourquoi il a été construit', 'Je lis le cartel et la date. En 1889, Paris veut montrer les <b>inventions</b> de son époque.', null],
+    ['Je dis ce que je ressens', 'J’explique <b>pourquoi</b> : « Je suis impressionné, car elle monte plus haut que tout. »', null],
+  ],
+  banque: {
+    communs: ['une tour', 'le fer', 'un pilier', 'une arche', 'un sommet', 'une dentelle', 'un ingénieur', 'un monument', 'un symbole', 'le ciel', 'une antenne'],
+    propres: ['Paris', 'Gustave Eiffel', 'la France', 'le Champ-de-Mars'],
+    verbes: ['dominer', 'monter', 'construire', 'assembler', 's’élancer', 'impressionner', 'relier', 'protester'],
+    adjectifs: ['haut', 'immense', 'métallique', 'pointu', 'élégant', 'célèbre', 'solide', 'audacieux'],
+    invariables: ['en haut', 'en bas', 'au-dessus', 'dessous', 'très', 'vers'],
+  },
+  ecrire: [
+    { id: 'presente', titre: 'Je présente', q: 'Présente le monument : son nom, le lieu, ses dates, et ceux qui l’ont construit.', rappel: 'Je lis le cartel et je fais des phrases complètes.',
+      debuts: ['Ce monument s’appelle…', 'Il se trouve…', 'Il a été construit…', 'Il mesure…'], aide: ['la tour Eiffel', 'Paris', 'un ingénieur', 'le fer', '1889'],
+      paras: ['Ce monument s’appelle la tour Eiffel. Il se trouve à Paris.', 'Il a été construit de 1887 à 1889 par l’entreprise de Gustave Eiffel. Il est en fer et mesure 330 mètres.', 'La tour a été faite pour l’Exposition universelle de 1889. Elle devait être démontée au bout de vingt ans. Aujourd’hui, c’est le symbole de Paris.'] },
+    { id: 'decris', titre: 'Je décris', q: 'Décris la tour, du bas vers le haut, puis ce qu’il y a autour.', rappel: 'Je choisis un ordre : de bas en haut. J’ajoute des adjectifs.',
+      debuts: ['En bas,…', 'Plus haut,…', 'Au sommet,…', 'Autour de la tour,…'], aide: ['un pilier', 'une arche', 'métallique', 'pointu', 'en bas', 'en haut'],
+      paras: ['En bas, la tour a de gros piliers et une grande arche.', 'Plus haut, elle devient fine. Ses barres de fer se croisent comme de la dentelle. On voit le ciel au travers.', 'Au sommet, elle se termine en pointe. Autour de la tour, il y a une pelouse verte et des arbres. Ils paraissent tout petits.'] },
+    { id: 'ressens', titre: 'Je ressens', avis: true, q: 'Dis ce que tu ressens devant la tour et explique pourquoi.', rappel: 'Je donne mon avis avec « je », puis j’explique avec « parce que » ou « car ».',
+      debuts: ['Devant la tour Eiffel, je ressens…', 'Elle me fait penser à…', 'Je la trouve…', 'Je me demande…'], aide: ['immense', 'élégant', 'parce que', 'impressionner', 'une dentelle'],
+      paras: ['Je trouve la tour Eiffel très belle.', 'Je la trouve belle parce qu’elle est immense et légère en même temps.', 'Elle me fait penser à une fusée prête à partir. Je me demande si les ouvriers avaient le vertige. À leur place, j’aurais eu peur !'] },
+  ],
+  videos: [{ titre: 'L’histoire de la tour Eiffel avec Jamy', source: 'Le Monde de Jamy, YouTube, 12 min', url: 'https://www.youtube.com/watch?v=En9MpiUMtSc' }],
+  qcm: Q01, exercices: X01,
+};

@@ -1,0 +1,81 @@
+// Semaine 11 : Summertime (à écouter). Photo fournie par Julie, affichée à sa demande : 800 pixels, sans version fine. Aucune parole recopiée. Sources : README.md. Dictée dessinée : texte de Julie (une phrase changée avec son accord, car elle traduisait presque les paroles). Texte sur l'esclavage validé par Julie. Le reste est rédigé par Claude, validé par Julie.
+import { Q11 } from './q11.js';
+import { X11 } from './x11.js';
+export const S11 = {
+  id: '11', pret: true, protegee: true,
+  noms: { auteur: 'Compositeur', technique: 'Genre', lieu: 'Pays' },
+  image: { l: 724, h: 800, fine: false, alt: 'Une photo en noir et blanc : une chanteuse en robe à motifs et un musicien à lunettes qui chante, une trompette dans les mains.', legende: 'Ella Fitzgerald et Louis Armstrong, qui ont chanté Summertime ensemble en 1957', credit: '© Droits réservés, photographe non identifié. Œuvre protégée, montrée pour l’enseignement' },
+  ecoute: { url: 'https://www.youtube.com/watch?v=2HJCN3upMHE', quoi: 'Summertime' },
+  devinette: 'Un soir d’été, une maman chante doucement pour endormir son bébé. Il fait chaud. La musique est lente.',
+  dictee: {
+    texte: [
+      'Ferme les yeux. Laisse-toi transporter par une fin d’après-midi étouffante et paisible dans le sud des États-Unis, sous un soleil lourd qui commence à se coucher. Dans le silence de la chaleur, une mélodie de jazz s’élève, douce, lente et envoûtante comme une caresse.',
+      'C’est Summertime, un chef-d’œuvre composé par George Gershwin, magnifiquement réinventé par la voix d’or d’Ella Fitzgerald. La chanson raconte un soir d’été doux et tranquille, près de l’eau et des champs de coton.',
+      'La voix d’Ella, souple et chaleureuse, s’étire et plane dans l’air comme une brise légère, t’invitant à te bercer doucement au rythme de cette berceuse devenue légendaire.',
+    ],
+    consigne: ['Sur ta feuille, trace au crayon une scène qui évoque la douceur de cet été en musique.', 'Tu peux dessiner un paysage paisible avec un fleuve tranquille sous un grand soleil couchant, des plantes de coton qui s’élancent vers le ciel, ou même une chanteuse de jazz micro en main, entourée de notes de musique qui flottent dans l’air chaud.', 'Comment imagines-tu le parfum et le rythme de cette douce berceuse d’été ?'],
+  },
+  presentation: 'Summertime est une berceuse. George Gershwin l’a écrite pour son opéra Porgy and Bess, joué pour la première fois en 1935. Une maman, Clara, la chante à son bébé. L’histoire se passe dans les années 1920, dans un quartier habité par des familles noires, au sud des États-Unis.',
+  observe: [
+    'La musique est lente et calme, comme un soir d’été.',
+    'Au début, on entend une trompette.',
+    'Puis une femme chante. Sa voix est claire et douce.',
+    'Un homme chante aussi. Sa voix est grave et un peu rauque.',
+    'D’autres instruments les accompagnent doucement.',
+    'Sur la photo, le musicien tient sa trompette et chante, la bouche grande ouverte.',
+  ],
+  idee: 'Summertime est une berceuse de George Gershwin, créée en 1935 pour un opéra. Les musiciens de jazz l’ont souvent reprise.',
+  mots: [
+    ['une berceuse', 'une chanson douce pour endormir un enfant'],
+    ['le jazz', 'une musique créée par les Noirs américains, où l’on invente souvent en jouant'],
+    ['un opéra', 'une histoire chantée, jouée sur scène avec un orchestre'],
+    ['un interprète', 'une personne qui chante ou joue l’œuvre d’un autre'],
+    ['une reprise', 'une nouvelle version d’une chanson'],
+    ['une trompette', 'un instrument à vent, en cuivre'],
+    ['un esclave', 'une personne privée de liberté, forcée de travailler sans salaire'],
+  ],
+  savoir: [
+    'Aux États-Unis, des hommes, des femmes et des enfants noirs ont été esclaves. On les forçait à travailler sans salaire, souvent dans les champs de coton.',
+    'L’esclavage a été aboli en 1865. Mais, longtemps après, les Noirs n’avaient toujours pas les mêmes droits que les Blancs.',
+    'L’histoire de Porgy and Bess se passe après l’esclavage, dans les années 1920.',
+    'Ella Fitzgerald et Louis Armstrong ont enregistré Summertime ensemble en 1957.',
+    'Des milliers de musiciens ont repris cette chanson.',
+  ],
+  pieges: [
+    'Ella Fitzgerald n’a <b>pas écrit</b> cette chanson. Elle la <b>chante</b>. Le compositeur est George Gershwin.',
+    'Summertime n’est <b>pas née dans le jazz</b> : elle vient d’un <b>opéra</b>.',
+    'La photo n’est <b>pas l’œuvre</b> de la semaine. L’œuvre, c’est la <b>musique</b>.',
+  ],
+  details: { chanteuse: { x: 40, y: 10, w: 200, h: 225, nom: 'la chanteuse' }, chanteur: { x: 445, y: 20, w: 190, h: 215, nom: 'le musicien qui chante' }, trompette: { x: 400, y: 465, w: 230, h: 300, nom: 'la trompette' } },
+  methode: [
+    ['J’écoute, les yeux fermés', 'Je me demande : la musique est-elle <b>lente</b> ou <b>rapide</b> ? <b>Douce</b> ou <b>forte</b> ?', null],
+    ['Je compare les voix', 'J’entends une voix <b>claire</b>, puis une voix <b>grave</b>. Laquelle est celle d’Ella ?', ['chanteuse', 'chanteur']],
+    ['Je cherche les instruments', 'J’entends une <b>trompette</b>. Elle joue avant les voix.', ['trompette']],
+    ['Je dis ce que je ressens', 'J’explique <b>pourquoi</b> : « Je me sens calme, car la musique est lente. »', null],
+  ],
+  banque: {
+    communs: ['une berceuse', 'une voix', 'une trompette', 'une chanteuse', 'l’été', 'la chaleur', 'un fleuve', 'le coton', 'un bébé', 'le jazz', 'le soir'],
+    propres: ['Gershwin', 'Ella Fitzgerald', 'Louis Armstrong', 'les États-Unis'],
+    verbes: ['chanter', 'bercer', 'endormir', 'écouter', 'fredonner', 'rêver', 'souffler', 'murmurer'],
+    adjectifs: ['doux', 'lent', 'chaud', 'tranquille', 'grave', 'clair', 'triste', 'célèbre', 'rauque'],
+    invariables: ['doucement', 'lentement', 'ensemble', 'pendant', 'puis', 'toujours'],
+  },
+  ecrire: [
+    { id: 'presente', titre: 'Je présente', q: 'Présente l’œuvre : son titre, son compositeur, sa date, et qui la chante.', rappel: 'Je lis le cartel et je fais des phrases complètes.',
+      debuts: ['Cette œuvre s’appelle…', 'Elle a été composée par…', 'C’est une berceuse…', 'Elle est chantée par…'], aide: ['une berceuse', 'George Gershwin', '1935', 'un opéra', 'Ella Fitzgerald'],
+      paras: ['Cette œuvre s’appelle Summertime. George Gershwin l’a composée.', 'C’est une berceuse. Elle vient d’un opéra américain de 1935, Porgy and Bess.', 'Nous avons écouté la version d’Ella Fitzgerald et de Louis Armstrong. Ils l’ont enregistrée en 1957. C’est une version de jazz.'] },
+    { id: 'decris', titre: 'Je décris', q: 'Décris la musique : sa vitesse, les voix, les instruments.', rappel: 'Je décris ce que j’entends, dans l’ordre. J’ajoute des adjectifs.',
+      debuts: ['Au début, j’entends…', 'La musique est…', 'La voix d’Ella…', 'La voix de Louis…'], aide: ['une trompette', 'lent', 'doux', 'clair', 'grave', 'ensemble'],
+      paras: ['Au début, j’entends une trompette. La musique est lente.', 'La voix d’Ella est claire et douce. Elle chante comme si elle berçait un bébé.', 'La voix de Louis est grave et rauque. Ensuite, ils chantent ensemble. Les deux voix sont très différentes, mais elles vont bien l’une avec l’autre.'] },
+    { id: 'ressens', titre: 'Je ressens', avis: true, q: 'Dis ce que tu ressens en écoutant cette berceuse et explique pourquoi.', rappel: 'Je donne mon avis avec « je », puis j’explique avec « parce que » ou « car ».',
+      debuts: ['Cette musique me rend…', 'Elle me fait penser à…', 'J’imagine…', 'Je préfère la voix de…'], aide: ['tranquille', 'l’été', 'rêver', 'parce que', 'doucement'],
+      paras: ['Cette musique me rend calme.', 'Elle me rend calme parce qu’elle est lente et douce, comme une caresse.', 'J’imagine un soir d’été, près d’un fleuve. Il fait très chaud et un bébé s’endort. Je préfère la voix de Louis, car elle est drôle et chaleureuse.'] },
+  ],
+  videos: [
+    { son: true, titre: 'Summertime, par Ella Fitzgerald et Louis Armstrong', source: 'Chaîne officielle d’Ella Fitzgerald, YouTube, 5 min', url: 'https://www.youtube.com/watch?v=2HJCN3upMHE' },
+    { titre: 'Summertime, par Ella Fitzgerald, en 1968', source: 'bessjazz, YouTube, 4 min', url: 'https://www.youtube.com/watch?v=u2bigf337aU' },
+    { titre: 'Analyse : Gershwin, Summertime', source: 'Mezzo-Forte, YouTube, 11 min', url: 'https://www.youtube.com/watch?v=myHRdDBn8RI' },
+  ],
+  ressenti: ['Maintenant, écoute bien la musique. Considérant ce que tu sais désormais, donne tous les mots qui te passent par l’esprit et qui évoquent cette œuvre. Au fur et à mesure, organise-les par classe grammaticale (nom, verbe, adjectif…).', 'Fais un bilan de ce que tu ressens en écoutant cette œuvre.'],
+  qcm: Q11, exercices: X11,
+};

@@ -1,0 +1,75 @@
+// Semaine 3 : la cathédrale de Reims. Sources : README.md. Dictée dessinée : texte de Julie. Le reste est rédigé par Claude, validé par Julie.
+import { Q03 } from './q03.js';
+import { X03 } from './x03.js';
+export const S03 = {
+  id: '03', pret: true,
+  noms: { auteur: 'Architectes' },
+  image: { l: 1100, h: 1467, alt: 'La façade de la cathédrale de Reims : trois portails pointus, une grande rosace et deux tours, dans une lumière dorée.', legende: 'La façade de la cathédrale de Reims', credit: 'Photo : Lumaca, CC BY-SA 4.0 (Wikimedia Commons)' },
+  dictee: {
+    texte: [
+      'Ferme les yeux. Laisse-toi transporter au Moyen Âge, au cœur d’une cité où s’épaissit le mystère des rois de France. Devant toi se dresse un joyau de pierre qui s’élance vers le ciel, une façade majestueuse sculptée comme une immense dentelle.',
+      'En bas, trois immenses portails en ogive, de grandes portes pointues creusées dans la pierre, t’invitent à entrer au milieu d’une foule de statues de pierre immobiles.',
+      'Juste au-dessus de la porte centrale, une immense rosace, un immense cercle de verre et de pierre semblable à une fleur épanouie, capte la lumière du soleil.',
+      'Tout en haut, la façade se sépare en deux hautes tours jumelles, élancées et ajourées, qui s’élèvent vers les nuages comme deux géantes bienveillantes veillant sur la ville.',
+    ],
+    consigne: ['Sur ta feuille, trace au crayon la silhouette de cette cathédrale gothique.', 'Dessine sa grande rosace centrale, ses trois portails pointus à la base et ses deux hautes tours symétriques qui grimpent vers le ciel.', 'Comment imagines-tu ce monument de lumière et de pierre ?'],
+  },
+  presentation: 'La cathédrale Notre-Dame de Reims est une grande église du Moyen Âge. On commence à la construire en 1211, après l’incendie de l’ancienne cathédrale. C’est une cathédrale gothique : elle est haute, claire et couverte de statues. C’est ici que les rois de France étaient sacrés. Elle est au patrimoine mondial de l’Unesco.',
+  observe: [
+    'La façade est très haute. Toutes les lignes montent vers le ciel.',
+    'En bas, il y a trois grands portails pointus.',
+    'Au milieu, une grande rosace ronde ressemble à une fleur.',
+    'En haut, deux tours se ressemblent comme des jumelles.',
+    'La pierre est sculptée partout, avec beaucoup de statues.',
+    'Si on plie l’image en deux, les deux côtés se ressemblent : la façade est symétrique.',
+  ],
+  idee: 'La cathédrale de Reims est une cathédrale gothique, commencée en 1211. C’est la cathédrale du sacre des rois de France.',
+  mots: [
+    ['une cathédrale', 'la grande église où se trouve le siège de l’évêque'],
+    ['gothique', 'un art du Moyen Âge : des murs hauts, des arcs pointus, beaucoup de lumière'],
+    ['un portail', 'une grande porte décorée'],
+    ['une ogive', 'un arc pointu en haut'],
+    ['une rosace', 'une grande fenêtre ronde, comme une fleur de pierre et de verre'],
+    ['un vitrail', 'une fenêtre faite de morceaux de verre de couleur'],
+    ['un sacre', 'la cérémonie où un homme devient roi, à l’église'],
+  ],
+  savoir: [
+    'Plusieurs architectes se sont suivis : Jean d’Orbais, Jean le Loup, Gaucher de Reims et Bernard de Soissons.',
+    'La cathédrale a plus de 2 300 statues. La plus célèbre est l’Ange au sourire, près du portail de gauche.',
+    'Le dernier roi sacré à Reims est Charles X, en 1825.',
+    'En 1914, pendant la Première Guerre mondiale, elle est bombardée et brûle. On a mis des années à la réparer.',
+    'Ses tours n’ont pas de flèche : on n’a jamais pu les terminer.',
+  ],
+  pieges: [
+    'Une cathédrale n’est <b>pas un château</b>. C’est une église.',
+    'Elle n’a <b>pas été construite en quelques années</b> : le chantier a duré très longtemps.',
+    'Ce n’est pas Notre-Dame de <b>Paris</b>. Celle-ci est à <b>Reims</b>.',
+  ],
+  details: { rosace: { x: 420, y: 630, w: 250, h: 260, nom: 'la rosace' }, portail: { x: 400, y: 920, w: 290, h: 460, nom: 'le portail du milieu' }, tour: { x: 200, y: 110, w: 250, h: 430, nom: 'une tour' } },
+  methode: [
+    ['Je regarde l’ensemble', 'Je découpe la façade en <b>trois étages</b> : les portails, la rosace, les tours.', null],
+    ['Je m’approche des détails', 'Je regarde les formes : des <b>pointes</b>, un grand <b>cercle</b>, des <b>statues</b>.', ['rosace']],
+    ['Je cherche à quoi sert le bâtiment', 'C’est une <b>église</b>. Ses murs hauts font lever les yeux vers le ciel.', ['portail']],
+    ['Je dis ce que je ressens', 'J’explique <b>pourquoi</b> : « Je suis émerveillé, car tout est sculpté à la main. »', null],
+  ],
+  banque: {
+    communs: ['une cathédrale', 'une façade', 'un portail', 'une rosace', 'un vitrail', 'une statue', 'une tour', 'la pierre', 'la lumière', 'un ange', 'un roi'],
+    propres: ['Reims', 'Notre-Dame', 'la Champagne', 'Jean d’Orbais'],
+    verbes: ['sculpter', 's’élever', 'bâtir', 'sacrer', 'éclairer', 'prier', 'admirer', 'réparer'],
+    adjectifs: ['gothique', 'pointu', 'symétrique', 'sculpté', 'majestueux', 'haut', 'doré', 'sacré', 'lumineux'],
+    invariables: ['au-dessus', 'au milieu', 'vers', 'partout', 'autrefois', 'très'],
+  },
+  ecrire: [
+    { id: 'presente', titre: 'Je présente', q: 'Présente le monument : son nom, le lieu, l’époque, et pourquoi il est célèbre.', rappel: 'Je lis le cartel et je fais des phrases complètes.',
+      debuts: ['Ce monument s’appelle…', 'Il se trouve…', 'On a commencé à le construire…', 'Il est célèbre parce que…'], aide: ['la cathédrale de Reims', 'le Moyen Âge', 'gothique', 'un roi', 'un sacre'],
+      paras: ['Ce monument s’appelle la cathédrale Notre-Dame de Reims.', 'C’est une grande église gothique. On a commencé à la construire en 1211, au Moyen Âge.', 'Elle est célèbre parce que les rois de France y étaient sacrés. Elle a été abîmée pendant la Première Guerre mondiale, puis réparée.'] },
+    { id: 'decris', titre: 'Je décris', q: 'Décris la façade, du bas vers le haut.', rappel: 'Je choisis un ordre : de bas en haut. J’ajoute des adjectifs.',
+      debuts: ['En bas,…', 'Au milieu,…', 'En haut,…', 'Sur toute la façade,…'], aide: ['un portail', 'pointu', 'une rosace', 'au milieu', 'une tour', 'sculpté'],
+      paras: ['En bas, il y a trois portails pointus. En haut, il y a deux tours.', 'Au milieu, on voit une grande rosace ronde. Elle ressemble à une fleur.', 'Sur toute la façade, la pierre est sculptée. Il y a des statues partout. Les deux tours sont hautes et pleines d’ouvertures : elles paraissent légères.'] },
+    { id: 'ressens', titre: 'Je ressens', avis: true, q: 'Dis ce que tu ressens devant la cathédrale et explique pourquoi.', rappel: 'Je donne mon avis avec « je », puis j’explique avec « parce que » ou « car ».',
+      debuts: ['Devant la cathédrale, je ressens…', 'Je suis étonné par…', 'Je pense aux personnes qui…', 'J’aimerais…'], aide: ['majestueux', 'admirer', 'parce que', 'un sculpteur', 'sculpté'],
+      paras: ['Je suis émerveillé par cette façade.', 'Je suis émerveillé parce que tout est sculpté, même tout en haut.', 'Je pense aux personnes qui ont taillé ces pierres. Elles n’avaient pas de machines. J’aimerais trouver l’Ange au sourire parmi toutes les statues.'] },
+  ],
+  videos: [{ titre: 'La cathédrale de Reims', source: 'Le Monument préféré des Français, YouTube, 8 min', url: 'https://www.youtube.com/watch?v=YVxcGhgIzVY' }],
+  qcm: Q03, exercices: X03,
+};

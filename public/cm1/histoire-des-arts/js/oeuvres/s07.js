@@ -1,0 +1,75 @@
+// Semaine 7 : Persée tenant la tête de Méduse. Sources : README.md. Dictée dessinée : texte de Julie (avec son accord : « les serpents de ses cheveux s'enroulant encore »). Présentation et texte sur la nudité : validés par Julie. Le reste est rédigé par Claude, validé par Julie.
+import { Q07 } from './q07.js';
+import { X07 } from './x07.js';
+export const S07 = {
+  id: '07', pret: true,
+  noms: { auteur: 'Sculpteur' },
+  dimensions: 'Plus de 5 m de haut avec le socle',
+  image: { l: 800, h: 1435, alt: 'Une statue de bronze : un jeune homme nu, un casque ailé sur la tête, tient une épée et lève la tête d’un monstre aux cheveux de serpents.', legende: 'Persée tenant la tête de Méduse, à Florence', credit: 'Photo : Jebulon, CC0 (Wikimedia Commons)' },
+  dictee: {
+    texte: [
+      'Ferme les yeux. Imagine-toi au cœur d’un palais ancien, sous une haute voûte de pierre gothique, où l’air est lourd de légendes. Devant toi s’élève une statue de bronze monumentale, figée dans un geste victorieux. C’est le héros Persée, juste après un combat redoutable.',
+      'Il est debout, son corps puissant et athlétique est presque nu, sa musculature sculptée avec précision. Il lève haut dans les airs, de sa main gauche, la tête décapitée de la redoutable Gorgone, Méduse, avec sa chevelure de serpents emmêlés. De son autre main, la droite, il tient encore son épée courbe, baissée vers le sol.',
+      'À ses pieds, sur un socle de pierre richement décoré d’arabesques, gît le corps tordu et vaincu de Méduse, au cou ensanglanté, les serpents de ses cheveux s’enroulant encore autour d’elle.',
+      'Cette œuvre est un chef-d’œuvre de la Renaissance, une sculpture vivante capturant la tension et le triomphe après une bataille mythique.',
+    ],
+    consigne: ['Sur ta feuille, trace au crayon la silhouette de ce Persée victorieux, levant la tête de Méduse comme un trophée.', 'Dessine le corps musclé du héros, son épée courbe et, à ses pieds, la forme vaincue de la Gorgone sur son piédestal de pierre sculpté.', 'Comment imagines-tu ce duel figé dans le bronze sous les arches de pierre ?'],
+  },
+  presentation: 'Cette grande statue de bronze est à Florence, en Italie. Benvenuto Cellini l’a faite entre 1545 et 1554. Elle montre Persée, un héros de la mythologie grecque. Il vient de vaincre Méduse, un monstre aux cheveux de serpents. Son regard changeait les gens en pierre.',
+  observe: [
+    'Persée est debout. Il lève la tête de Méduse de la main gauche.',
+    'Dans sa main droite, il tient une épée courbe.',
+    'Il baisse les yeux. Il ne crie pas sa victoire : son visage est calme.',
+    'Son casque et ses pieds portent des ailes.',
+    'Méduse est vaincue, à ses pieds. Ses cheveux sont des serpents.',
+    'Le bronze est sombre, avec des traces vertes laissées par le temps.',
+  ],
+  idee: 'Cellini a sculpté Persée en bronze entre 1545 et 1554. La statue raconte un mythe grec : la victoire sur Méduse.',
+  mots: [
+    ['une sculpture', 'une œuvre en volume : on peut en faire le tour'],
+    ['le bronze', 'un métal fait de cuivre et d’étain'],
+    ['un mythe', 'une histoire très ancienne, avec des dieux et des héros'],
+    ['une Gorgone', 'un monstre des mythes grecs, aux cheveux de serpents'],
+    ['un socle', 'ce qui porte une statue'],
+    ['fondre', 'chauffer un métal jusqu’à ce qu’il devienne liquide'],
+    ['un moule', 'une forme creuse où l’on verse le métal liquide'],
+  ],
+  savoir: [
+    'Dans l’Antiquité, les artistes représentaient souvent les dieux et les héros nus, pour montrer un corps parfait. À la Renaissance, les artistes reprennent cette idée.',
+    'Le mythe raconte que Persée n’a pas regardé Méduse en face. Il a regardé son reflet dans son bouclier.',
+    'Cellini a écrit son nom sur la bande qui barre la poitrine de Persée.',
+    'Le duc de Florence, Cosme de Médicis, a commandé la statue. Le travail a duré neuf ans.',
+  ],
+  pieges: [
+    'Persée n’a <b>jamais existé</b> : c’est le héros d’un mythe.',
+    'Le mythe est <b>grec et très ancien</b>. La statue, elle, date de la <b>Renaissance</b>.',
+    'Cette statue n’est <b>pas taillée</b> dans la pierre : le bronze a été fondu et coulé.',
+  ],
+  details: { meduse: { x: 435, y: 85, w: 165, h: 325, nom: 'la tête de Méduse' }, visage: { x: 145, y: 185, w: 215, h: 215, nom: 'le visage et le casque' }, epee: { x: 105, y: 675, w: 155, h: 115, nom: 'l’épée' }, nom: { x: 205, y: 405, w: 160, h: 235, nom: 'le nom du sculpteur' } },
+  methode: [
+    ['Je regarde l’ensemble', 'Une sculpture est en <b>volume</b>. Je cherche la forme générale : ici, un bras levé, un bras baissé.', null],
+    ['Je m’approche des détails', 'Je regarde les <b>objets</b> : l’épée, le casque ailé, la tête aux serpents. Ils m’aident à reconnaître le héros.', ['visage', 'meduse']],
+    ['Je cherche l’histoire', 'Je me demande : que vient-il de se passer ? Le sculpteur a choisi le moment juste <b>après le combat</b>.', null],
+    ['Je dis ce que je ressens', 'J’explique <b>pourquoi</b> : « Je suis étonné, car Persée a l’air triste. »', null],
+  ],
+  banque: {
+    communs: ['une statue', 'un héros', 'un monstre', 'un serpent', 'une épée', 'un casque', 'une aile', 'un socle', 'une victoire', 'un combat', 'le bronze'],
+    propres: ['Persée', 'Méduse', 'Benvenuto Cellini', 'Florence'],
+    verbes: ['vaincre', 'brandir', 'combattre', 'sculpter', 'fondre', 'lever', 'tenir', 'affronter'],
+    adjectifs: ['courageux', 'musclé', 'victorieux', 'terrible', 'calme', 'sombre', 'héroïque', 'monstrueux', 'fort'],
+    invariables: ['debout', 'en haut', 'à ses pieds', 'après', 'contre', 'sans'],
+  },
+  ecrire: [
+    { id: 'presente', titre: 'Je présente', q: 'Présente l’œuvre : son titre, son auteur, sa date et le lieu où on peut la voir.', rappel: 'Je lis le cartel et je fais des phrases complètes.',
+      debuts: ['Cette œuvre s’appelle…', 'C’est une sculpture de…', 'Elle a été faite…', 'Elle se trouve…'], aide: ['une statue', 'Benvenuto Cellini', 'le bronze', 'Florence', 'un héros'],
+      paras: ['Cette œuvre s’appelle Persée tenant la tête de Méduse.', 'C’est une sculpture en bronze de Benvenuto Cellini. Il l’a faite entre 1545 et 1554.', 'Elle se trouve à Florence, en Italie, sur une place. Elle raconte un mythe grec : le héros Persée vient de vaincre Méduse.'] },
+    { id: 'decris', titre: 'Je décris', q: 'Décris la statue : le héros, ses objets, puis Méduse.', rappel: 'Je commence par le personnage principal. J’ajoute des adjectifs.',
+      debuts: ['On voit un homme…', 'Dans sa main droite,…', 'Dans sa main gauche,…', 'À ses pieds,…'], aide: ['debout', 'musclé', 'une épée', 'un casque', 'un serpent', 'à ses pieds'],
+      paras: ['On voit un homme debout. Il tient une épée et la tête d’un monstre.', 'Dans sa main droite, il a une épée courbe. Dans sa main gauche, il lève la tête de Méduse. Son casque a des ailes.', 'À ses pieds, le corps de Méduse est tombé. Ses cheveux sont des serpents. Persée baisse les yeux. Son visage est calme.'] },
+    { id: 'ressens', titre: 'Je ressens', avis: true, q: 'Dis ce que tu ressens devant cette statue et explique pourquoi.', rappel: 'Je donne mon avis avec « je », puis j’explique avec « parce que » ou « car ».',
+      debuts: ['Devant cette statue, je ressens…', 'Persée me semble…', 'Méduse me fait…', 'Je me demande…'], aide: ['courageux', 'terrible', 'calme', 'parce que', 'un combat'],
+      paras: ['Cette statue m’impressionne.', 'Elle m’impressionne parce que Persée est immense et que Méduse fait peur.', 'Persée me semble courageux, mais un peu triste. Je me demande si Méduse était vraiment méchante. Je n’aurais pas osé la regarder !'] },
+  ],
+  videos: [{ titre: 'Persée, Méduse et prophétie', source: 'Nota Bene, YouTube, 7 min', url: 'https://www.youtube.com/watch?v=HRToM-5V2Nc' }],
+  qcm: Q07, exercices: X07,
+};

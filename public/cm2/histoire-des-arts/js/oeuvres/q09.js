@@ -1,0 +1,23 @@
+// QCM de la semaine 9. Forme : voir q23.js. Rédigées par Claude, validé par Julie.
+export const Q09 = [
+  ['Bonaguil est…', 'un château fort', ['une cathédrale', 'un amphithéâtre', 'une pyramide'], 'C’est un <b>château fort</b> : il sert à se défendre.'],
+  ['À quelle période a-t-il été construit ?', 'Au Moyen Âge', ['Pendant l’Antiquité', 'À la Préhistoire', 'À l’Époque contemporaine'], 'Il date du XIIIe siècle : c’est le <b>Moyen Âge</b>.'],
+  ['Dans quel département est-il ?', 'Le Lot-et-Garonne', ['La Dordogne', 'Le Morbihan', 'Le Loir-et-Cher'], 'Il est dans le <b>Lot-et-Garonne</b>.'],
+  ['Qui a agrandi le château à la fin du XVe siècle ?', 'Bérenger de Roquefeuil', ['Louis XIV', 'Gustave Eiffel', 'Jules César'], 'Le baron <b>Bérenger de Roquefeuil</b> l’a transformé.'],
+  ['Pourquoi a-t-il agrandi le château ?', 'Pour résister aux canons', ['Pour faire des bals', 'Pour loger des touristes', 'Pour élever des chevaux'], 'Les <b>canons</b> étaient des armes nouvelles.'],
+  ['Combien de fois le château a-t-il été attaqué ?', 'Jamais', ['Une fois', 'Dix fois', 'Cent fois'], 'Il n’a <b>jamais</b> été attaqué !'],
+  ['Le donjon, c’est…', 'la tour la plus haute et la plus solide', ['la cuisine où l’on prépare le repas', 'le petit village au pied du château', 'le trou creusé autour des murailles'], 'On se réfugiait dans le <b>donjon</b>.'],
+  ['À quoi ressemble le donjon de Bonaguil ?', 'À l’avant d’un bateau', ['À une fleur', 'À un œuf', 'À une étoile'], 'Il a la forme d’une <b>proue de navire</b>.'],
+  ['À quoi sert un pont-levis ?', 'À ouvrir ou fermer l’entrée', ['À traverser la mer en bateau', 'À sonner l’heure du repas', 'À puiser de l’eau au puits'], 'On lève le <b>pont-levis</b> quand l’ennemi arrive.'],
+  ['Une meurtrière, c’est…', 'une fente dans un mur', ['une sorte d’épée', 'une femme chevalier', 'un grand tonneau'], 'On tire par la <b>meurtrière</b> sans être touché.'],
+  ['Une courtine, c’est…', 'un mur entre deux tours', ['un rideau de velours', 'une petite chambre', 'un jardin de fleurs'], 'La <b>courtine</b> relie les tours.'],
+  ['Où le château est-il construit ?', 'Sur un rocher', ['Sur une île', 'Dans une grotte', 'Sur une plage'], 'Il est bâti sur un <b>éperon rocheux</b>.'],
+  ['À quoi servent les mâchicoulis ?', 'À jeter des objets sur l’ennemi', ['À mâcher la viande du banquet', 'À faire sécher le linge au soleil', 'À ranger les couronnes du seigneur'], 'Les <b>mâchicoulis</b> sont percés de trous.'],
+  ['Une barbacane protège…', 'l’entrée du château', ['la barbe du baron', 'le puits de la cour', 'les champs de blé'], 'La <b>barbacane</b> est devant l’entrée.'],
+  ['Combien y avait-il de ponts-levis ?', 'Sept', ['Aucun', 'Un seul', 'Cent'], 'Il y avait <b>sept</b> ponts-levis.'],
+  ['Que veut dire « médiéval » ?', 'Du Moyen Âge', ['De la mer', 'Du milieu du mois', 'De la médecine'], 'Un château <b>médiéval</b> date du Moyen Âge.'],
+  ['Que veut dire « imprenable » ?', 'Que l’ennemi ne peut pas prendre', ['Que l’on peut plier et ranger', 'Que personne ne veut regarder', 'Qui coûte beaucoup trop cher'], 'Le château semblait <b>imprenable</b>.'],
+  ['Où est le village par rapport au château ?', 'En bas', ['En haut', 'À l’intérieur', 'Sur le toit'], 'Le château <b>domine</b> le village.', true],
+  ['Quelle est la forme de la tour de gauche ?', 'Ronde', ['Carrée', 'Pointue', 'En étoile'], 'Une tour <b>ronde</b> résiste mieux aux boulets.', true],
+  ['Comment sont les fenêtres du château ?', 'Peu nombreuses', ['Immenses', 'Partout', 'Rondes comme des hublots'], 'Trop d’<b>ouvertures</b> rendraient le mur fragile.', true],
+];

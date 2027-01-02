@@ -1,0 +1,26 @@
+// QCM de la semaine 23 : [question, bonne réponse, [trois autres], « À retenir », regarder l'image ?]. Rédigées par Claude, validé par Julie.
+// Chaque réponse est dans la leçon ou se voit sur l'œuvre (dernier élément : true).
+export const Q23 = [
+  ['Qui a peint La Joconde ?', 'Léonard de Vinci', ['Claude Monet', 'Sandro Botticelli', 'Eugène Delacroix'], 'La Joconde est un portrait peint par <b>Léonard de Vinci</b>.'],
+  ['De quel pays vient Léonard de Vinci ?', 'L’Italie', ['La France', 'L’Espagne', 'L’Angleterre'], 'Léonard de Vinci est un artiste <b>italien</b>.'],
+  ['À quelle époque vit Léonard de Vinci ?', 'À la Renaissance', ['À la Préhistoire', 'Pendant l’Antiquité', 'À l’Époque contemporaine'], 'Léonard de Vinci est un artiste de la <b>Renaissance</b>.'],
+  ['Quand Léonard de Vinci commence-t-il ce tableau ?', 'En 1503', ['En 1789', 'En 1911', 'En 1214'], 'Il commence La Joconde en <b>1503</b>.'],
+  ['Où peut-on voir La Joconde aujourd’hui ?', 'Au musée du Louvre', ['Au musée d’Orsay', 'Au château de Versailles', 'Au château de Chambord'], 'La Joconde est au <b>musée du Louvre</b>, à Paris.'],
+  ['Qui est la femme du tableau ?', 'Lisa Gherardini', ['La reine de France', 'La mère du peintre', 'La déesse Vénus'], 'C’est <b>Lisa Gherardini</b>, une femme de Florence.'],
+  ['Pourquoi l’appelle-t-on « La Joconde » ?', 'C’est la femme de Giocondo.', ['C’est le nom de son village.', 'C’est le nom de sa robe brodée.', 'C’est le nom du peintre italien.'], 'Son mari s’appelle Francesco del <b>Giocondo</b>.'],
+  ['Que veut dire « Mona Lisa » ?', 'Madame Lisa', ['Petite Lisa', 'La belle Lisa', 'Lisa qui sourit'], 'En italien ancien, « Mona » veut dire <b>madame</b>.'],
+  ['Quel roi de France achète le tableau ?', 'François Ier', ['Louis XIV', 'Charlemagne', 'Henri IV'], '<b>François Ier</b> achète La Joconde en 1518.'],
+  ['Sur quoi La Joconde est-elle peinte ?', 'Sur du bois', ['Sur une toile', 'Sur un mur', 'Sur du papier'], 'Elle est peinte sur du <b>bois</b> de peuplier, pas sur une toile.'],
+  ['Avec quelle peinture est-elle faite ?', 'De la peinture à l’huile', ['De la peinture à l’eau', 'De la peinture en bombe', 'De la craie de couleur'], 'C’est une <b>peinture à l’huile</b> sur bois.'],
+  ['Quelle est la hauteur du tableau ?', '77 cm', ['7 cm', '3 mètres', '7 mètres'], 'Le tableau est petit : <b>77 cm</b> de haut et 53 cm de large.'],
+  ['Un portrait, c’est…', 'l’image d’une personne', ['l’image d’un grand paysage', 'l’image d’un bouquet de fleurs', 'le cadre doré du tableau'], 'Un <b>portrait</b> montre une personne.'],
+  ['Le sfumato, c’est…', 'des contours doux, comme dans la fumée', ['des traits noirs autour de chaque forme', 'des petits points de toutes les couleurs', 'un cadre en bois sculpté et doré'], 'Avec le <b>sfumato</b>, les contours sont doux et un peu flous.'],
+  ['L’arrière-plan d’un tableau, c’est…', 'ce qui est au fond de l’image', ['ce qui est le plus près de nous', 'l’autre côté du panneau de bois', 'ce qui est écrit sur le cartel'], 'L’<b>arrière-plan</b> est ce qui semble le plus loin.'],
+  ['Que s’est-il passé en 1911 ?', 'Le tableau a été volé.', ['Le tableau a été peint.', 'Le tableau a brûlé.', 'Un roi a acheté le tableau.'], 'En <b>1911</b>, un Italien vole La Joconde au Louvre. On la retrouve deux ans plus tard.'],
+  ['Où a-t-on retrouvé le tableau volé ?', 'À Florence', ['À Londres', 'À Versailles', 'À New York'], 'On retrouve La Joconde à <b>Florence</b>, en Italie.'],
+  ['Comment sont placées ses mains ?', 'L’une sur l’autre', ['Levées vers le ciel', 'Cachées dans son dos', 'Posées sur ses joues'], 'Ses mains sont posées <b>l’une sur l’autre</b>, devant elle.', true],
+  ['Que voit-on derrière la femme ?', 'Un paysage', ['Une ville avec des tours', 'Un mur rouge', 'Une foule de gens'], 'À l’arrière-plan, il y a un <b>paysage</b> : un chemin, un pont, de l’eau, des montagnes.', true],
+  ['Que porte-t-elle sur ses cheveux ?', 'Un voile très fin', ['Une couronne en or', 'Un grand chapeau', 'Un foulard rouge vif'], 'Un <b>voile</b> très fin couvre ses cheveux.', true],
+  ['Comment est tourné son visage ?', 'Presque de face', ['Complètement de profil', 'Vers le sol', 'De dos'], 'Son visage est <b>presque de face</b> : elle nous regarde.', true],
+  ['Où sont les couleurs froides du paysage ?', 'En haut', ['En bas', 'Sur ses mains', 'Il n’y en a pas'], 'En haut du paysage, les montagnes sont <b>bleutées</b> : ce sont des couleurs froides.', true],
+];

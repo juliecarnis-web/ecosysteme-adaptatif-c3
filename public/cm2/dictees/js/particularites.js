@@ -6,12 +6,13 @@ import * as classe from './dictee/classe.js';
 import * as jours from './dictee/jours.js';
 import { HUB } from './hub.js';
 import { DICTEES, ouvrir as reviser } from './dictee/reviser.js';
+import * as portail from './dictee/portail.js';
 import * as surprise from './dictee/surprise.js';
 import { appliquerLecture, couleur, setCouleur, choixCouleur, ceQueFait, typo, store } from './dictee/commun.js';
 import { SEMAINES } from './semaines/index.js';
 
 appliquerLecture();
-const ROUTES = { semaine: semaine.ouvrir, lundi: lundi.ouvrir, jeudi: (c) => texte.ouvrir(c, 'jeudi'), vendredi: (c) => texte.ouvrir(c, 'vendredi'), 'classe-lundi': (c) => classe.ouvrir(c, 'lundi'), 'classe-jeudi': (c) => classe.ouvrir(c, 'jeudi'), 'classe-vendredi': (c) => classe.ouvrir(c, 'vendredi'), trous: classe.trous, 'classe-trous': classe.trous, ...Object.fromEntries(DICTEES.map((d) => [d.id, (c) => reviser(c, d)])), surprise: surprise.ouvrir, surprises: surprise.plusieurs, jours: jours.choisir };
+const ROUTES = { semaine: semaine.ouvrir, lundi: lundi.ouvrir, jeudi: (c) => texte.ouvrir(c, 'jeudi'), vendredi: (c) => texte.ouvrir(c, 'vendredi'), 'classe-lundi': (c) => classe.ouvrir(c, 'lundi'), 'classe-mardi': (c) => classe.ouvrir(c, 'mardi'), 'classe-jeudi': (c) => classe.ouvrir(c, 'jeudi'), 'classe-vendredi': (c) => classe.ouvrir(c, 'vendredi'), trous: classe.trous, 'classe-trous': classe.trous, ...Object.fromEntries(DICTEES.map((d) => [d.id, (c) => reviser(c, d)])), surprise: surprise.ouvrir, surprises: surprise.plusieurs, jours: jours.choisir };
 export const PLUS = {
   accueil: () => `<section class="dcoul" id="macouleur"><b>Ma couleur</b>${choixCouleur(couleur())}<span class="vnote">${ceQueFait(couleur())}</span></section>`,
   classe: classe.rubrique,
@@ -28,7 +29,7 @@ export const PLUS = {
 // ⚠ Provisoire (voir DEMANDES-SOCLE.md) : le moteur n'a pas encore de point d'accroche pour ces retouches, faites juste après l'affichage d'un écran.
 function retoucher() {
   const app = document.getElementById('app'), $ = (q) => app.querySelector(q);
-  if ($('#pcart')) return surprise.rubrique();
+  if ($('#pcart')) { portail.choisie(); if (!$('#djprof')) { surprise.rubrique(); portail.rubrique(); } return; }
   if (!HUB && jours.retoucher(app)) return;
   if ($('.modes') && !$('#macouleur')?.dataset.fait) {
     // Accueil : les cartes ouvrent la semaine ; la couleur passe avant elles.

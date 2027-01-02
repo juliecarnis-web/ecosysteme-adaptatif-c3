@@ -1,0 +1,23 @@
+// QCM de la semaine 11. Forme : voir q23.js. Rédigées par Claude, validé par Julie.
+export const Q11 = [
+  ['Qui a composé Summertime ?', 'George Gershwin', ['Antonio Vivaldi', 'Louis Armstrong', 'Ella Fitzgerald'], 'Le compositeur est <b>George Gershwin</b>.'],
+  ['Une berceuse sert à…', 'endormir un enfant', ['marcher au pas', 'fêter un anniversaire', 'encourager une équipe'], 'C’est une chanson <b>douce</b>.'],
+  ['De quel spectacle vient cette chanson ?', 'D’un opéra', ['D’un ballet', 'D’un cirque', 'D’un film muet'], 'Elle vient de l’<b>opéra</b> Porgy and Bess.'],
+  ['En quelle année cet opéra est-il joué pour la première fois ?', '1935', ['1725', '1877', '2005'], 'Porgy and Bess date de <b>1935</b>.'],
+  ['Dans l’opéra, qui chante la berceuse ?', 'Clara, une maman', ['Un roi', 'Un soldat', 'Un marchand'], '<b>Clara</b> endort son bébé.'],
+  ['Dans quel pays se passe l’histoire ?', 'Aux États-Unis', ['En France', 'Au Japon', 'En Italie'], 'Elle se passe au sud des <b>États-Unis</b>.'],
+  ['En quelle année Ella Fitzgerald et Louis Armstrong l’enregistrent-ils ?', '1957', ['1865', '1900', '1999'], 'Leur version date de <b>1957</b>.'],
+  ['Quel est le rôle d’Ella Fitzgerald ?', 'Elle chante.', ['Elle a écrit la musique.', 'Elle dirige l’orchestre.', 'Elle joue de la trompette.'], 'Elle est l’<b>interprète</b>.'],
+  ['De quel instrument joue Louis Armstrong ?', 'De la trompette', ['Du violon', 'Du hautbois', 'Du piano'], 'La <b>trompette</b> est un instrument à vent.'],
+  ['Le jazz, c’est une musique créée par…', 'les Noirs américains', ['les rois de France', 'les Grecs de l’Antiquité', 'les moines du Moyen Âge'], 'Le <b>jazz</b> est né aux États-Unis.'],
+  ['Un esclave, c’est…', 'une personne privée de liberté', ['une personne très pauvre', 'un ouvrier bien payé', 'un habitant de la campagne'], 'Il était forcé de travailler <b>sans salaire</b>.'],
+  ['Quand l’esclavage est-il aboli aux États-Unis ?', 'En 1865', ['En 1492', 'En 1935', 'En 1957'], 'Il est interdit depuis <b>1865</b>.'],
+  ['Où beaucoup d’esclaves travaillaient-ils ?', 'Dans les champs de coton', ['Dans les mines d’or du roi', 'Sur les grands bateaux à vapeur', 'Dans les ateliers de peinture'], 'Le <b>coton</b> sert à faire du tissu.'],
+  ['Une reprise, c’est…', 'une nouvelle version d’une chanson', ['un opéra que l’on joue sans musique', 'une chanson que personne ne connaît', 'un disque cassé que l’on répare'], 'Il existe des milliers de <b>reprises</b> de Summertime.'],
+  ['L’histoire de Porgy and Bess se passe…', 'dans les années 1920', ['pendant l’Antiquité', 'au temps de Louis XIV', 'pendant la Préhistoire'], 'Elle se passe <b>après</b> l’esclavage.'],
+  ['À quelle grande période appartient cette musique ?', 'L’Époque contemporaine', ['Les Temps modernes', 'Le Moyen Âge', 'L’Antiquité'], '1935 est après 1789 : c’est l’<b>Époque contemporaine</b>.'],
+  ['Un interprète, c’est une personne qui…', 'chante ou joue une œuvre', ['écrit les lois d’un pays', 'vend les billets du concert', 'fabrique les instruments'], 'Ella et Louis sont les <b>interprètes</b>.'],
+  ['Comment est cette musique ?', 'Lente et douce', ['Rapide et bruyante', 'Forte comme un orage', 'Drôle et sautillante'], 'C’est une <b>berceuse</b>.', true],
+  ['Comment est la voix de Louis Armstrong ?', 'Grave et rauque', ['Aiguë et claire', 'Comme une voix de bébé', 'Toute petite'], 'Sa <b>voix</b> se reconnaît tout de suite.', true],
+  ['Quel instrument entend-on au début ?', 'Une trompette', ['Un tambour', 'Une guitare électrique', 'Une cloche'], 'La <b>trompette</b> joue avant les voix.', true],
+];

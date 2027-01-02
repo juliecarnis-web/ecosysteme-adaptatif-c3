@@ -1,0 +1,76 @@
+// Semaine 9 : le château de Bonaguil. Sources : README.md. Dictée dessinée : texte de Julie. Le reste est rédigé par Claude, validé par Julie.
+import { Q09 } from './q09.js';
+import { X09 } from './x09.js';
+export const S09 = {
+  id: '09', pret: true,
+  noms: { auteur: 'Auteur' },
+  image: { l: 1500, h: 1066, alt: 'Le château de Bonaguil : de grosses tours de pierre dominent un petit village et des arbres, sous un ciel bleu.', legende: 'Le château de Bonaguil et son village', credit: 'Photo : Sebring12Hrs, CC BY-SA 4.0 (Wikimedia Commons)' },
+  dictee: {
+    texte: [
+      'Ferme les yeux. Voyageons dans le temps pour rejoindre la fin du Moyen Âge, au sommet d’une colline rocheuse entourée de forêts denses et mystérieuses. Devant toi se dresse une forteresse de pierre absolument gigantesque, réputée pour être l’un des plus beaux et des plus puissants châteaux forts de France. C’est le château de Bonaguil.',
+      'Sa silhouette imposante est dominée par un donjon colossal en forme de proue de navire, pointé vers l’horizon comme pour fendre le vent.',
+      'Tout autour de ce cœur de pierre, des courtines, d’épaisses murailles crénelées et de hautes tours rondes reliées entre elles s’élèvent pour former un rempart imprenable.',
+      'Au pied de ces murailles géantes, des fossés profonds creusés à même le roc encerclent le château, tandis que d’impressionnantes terrasses fortifiées et des meurtrières rappellent que ce monument était une véritable machine de guerre.',
+    ],
+    consigne: ['Sur ta feuille, trace au crayon la silhouette de cette forteresse médiévale.', 'Dessine son donjon pointu en forme de bateau qui domine le paysage, ses grosses tours rondes et ses murailles crénelées perchées sur leur éperon rocheux.', 'Comment imagines-tu ce château invincible au-dessus de la forêt ?'],
+  },
+  presentation: 'Le château de Bonaguil est un château fort du Lot-et-Garonne. Il est construit au XIIIe siècle, sur un rocher. À la fin du XVe siècle, le baron Bérenger de Roquefeuil l’agrandit pour résister aux canons. Il a de grosses tours, des fossés et sept ponts-levis. Pourtant, le château n’a jamais été attaqué !',
+  observe: [
+    'Le château est en haut. Le village est en bas.',
+    'De grosses tours rondes dominent les maisons.',
+    'Les murs sont épais. Il y a peu de fenêtres.',
+    'En haut d’une tour, des pierres dépassent du mur : ce sont des mâchicoulis.',
+    'Au milieu, une tour est carrée.',
+    'Les maisons du village sont en pierre, comme le château.',
+  ],
+  idee: 'Bonaguil est un château fort du XIIIe siècle, transformé à la fin du Moyen Âge pour résister aux canons.',
+  mots: [
+    ['un château fort', 'un château fait pour se défendre, au Moyen Âge'],
+    ['un donjon', 'la plus haute tour du château, la plus solide'],
+    ['une courtine', 'un mur qui relie deux tours'],
+    ['un créneau', 'un creux en haut d’un mur, pour voir et tirer'],
+    ['un mâchicoulis', 'un balcon de pierre percé de trous, pour jeter des objets sur l’ennemi'],
+    ['une meurtrière', 'une fente étroite dans un mur, pour tirer sans être touché'],
+    ['un fossé', 'un grand trou creusé autour du château'],
+    ['un pont-levis', 'un pont que l’on peut lever pour fermer l’entrée'],
+  ],
+  savoir: [
+    'Le donjon a une forme rare : vu d’en haut, il ressemble à l’avant d’un bateau.',
+    'Les fossés sont creusés dans le rocher.',
+    'Les travaux du baron ont duré une trentaine d’années.',
+    'Une barbacane protège l’entrée. C’est un petit château devant le grand.',
+    'À cette époque, d’autres seigneurs construisaient déjà des châteaux pour faire la fête et se promener.',
+  ],
+  pieges: [
+    'Bonaguil n’est <b>pas un palais</b> comme Chambord ou Versailles : il est fait pour se <b>défendre</b>.',
+    'Il n’a <b>jamais été attaqué</b>, même s’il était prêt pour la guerre.',
+    'Les maisons ne font <b>pas partie du château</b> : c’est le village.',
+  ],
+  details: { tour: { x: 225, y: 200, w: 395, h: 470, nom: 'la grosse tour' }, donjon: { x: 915, y: 100, w: 415, h: 540, nom: 'les tours de droite et le donjon' }, village: { x: 190, y: 585, w: 790, h: 470, nom: 'le village' } },
+  methode: [
+    ['Je regarde l’ensemble', 'Je cherche où est le château. Ici, il est <b>en hauteur</b> : on voit venir l’ennemi de loin.', null],
+    ['Je m’approche des détails', 'Je cherche ce qui sert à se <b>défendre</b> : murs épais, mâchicoulis, petites ouvertures.', ['tour']],
+    ['Je compare', 'Je compare le <b>château</b> et les <b>maisons</b> : leur taille, leurs fenêtres, leur place.', ['village']],
+    ['Je dis ce que je ressens', 'J’explique <b>pourquoi</b> : « Je me sens en sécurité, car les murs sont très épais. »', null],
+  ],
+  banque: {
+    communs: ['un château', 'un donjon', 'une tour', 'une muraille', 'un fossé', 'un créneau', 'un seigneur', 'un chevalier', 'un rocher', 'un village', 'une forteresse'],
+    propres: ['Bonaguil', 'Bérenger de Roquefeuil', 'le Lot-et-Garonne', 'le Moyen Âge'],
+    verbes: ['défendre', 'protéger', 'surveiller', 'attaquer', 'dominer', 'résister', 'creuser', 'fortifier'],
+    adjectifs: ['médiéval', 'puissant', 'épais', 'rond', 'imprenable', 'massif', 'haut', 'solide', 'gris'],
+    invariables: ['au-dessus', 'en bas', 'autour', 'derrière', 'jamais', 'contre'],
+  },
+  ecrire: [
+    { id: 'presente', titre: 'Je présente', q: 'Présente le château : son nom, le lieu, l’époque, et à quoi il servait.', rappel: 'Je lis le cartel et je fais des phrases complètes.',
+      debuts: ['Ce château s’appelle…', 'Il se trouve…', 'Il a été construit…', 'Il servait à…'], aide: ['le château de Bonaguil', 'un château fort', 'le Moyen Âge', 'un baron', 'défendre'],
+      paras: ['Ce château s’appelle Bonaguil. C’est un château fort.', 'Il se trouve dans le Lot-et-Garonne. Il a été construit au XIIIe siècle, puis agrandi à la fin du XVe siècle.', 'Il servait à se défendre contre les ennemis et leurs canons. Le baron Bérenger de Roquefeuil l’a rendu très puissant. Pourtant, personne ne l’a attaqué.'] },
+    { id: 'decris', titre: 'Je décris', q: 'Décris le château et ce qu’il y a autour.', rappel: 'Je décris d’abord le château, puis le village. J’ajoute des adjectifs.',
+      debuts: ['En haut, on voit…', 'Les tours sont…', 'Les murs sont…', 'En bas,…'], aide: ['une tour', 'rond', 'épais', 'un mâchicoulis', 'un village', 'en bas'],
+      paras: ['En haut, on voit un grand château de pierre. Il a de grosses tours.', 'Les tours sont rondes et massives. Les murs sont épais, avec très peu de fenêtres. Une tour est carrée.', 'En bas, il y a un petit village. Ses maisons sont en pierre, elles aussi. Des arbres verts poussent entre le village et le château.'] },
+    { id: 'ressens', titre: 'Je ressens', avis: true, q: 'Dis ce que tu ressens devant ce château et explique pourquoi.', rappel: 'Je donne mon avis avec « je », puis j’explique avec « parce que » ou « car ».',
+      debuts: ['Devant ce château, je me sens…', 'Il me fait penser à…', 'Si j’habitais ici,…', 'Je me demande…'], aide: ['imprenable', 'massif', 'un chevalier', 'parce que', 'protéger'],
+      paras: ['Je me sens tout petit devant ce château.', 'Je me sens tout petit parce que les tours sont énormes et qu’elles me regardent d’en haut.', 'Il me fait penser à un livre de chevaliers. Si j’habitais ici, je monterais en haut du donjon pour surveiller la forêt.'] },
+  ],
+  videos: [{ titre: 'Château de Bonaguil', source: 'Château de Bonaguil, YouTube, 1 min', url: 'https://www.youtube.com/watch?v=-s--H53P398' }],
+  qcm: Q09, exercices: X09,
+};

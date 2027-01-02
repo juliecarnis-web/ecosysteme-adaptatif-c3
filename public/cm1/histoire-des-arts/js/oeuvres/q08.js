@@ -1,0 +1,23 @@
+// QCM de la semaine 8. Forme : voir q23.js. Rédigées par Claude, validé par Julie.
+export const Q08 = [
+  ['Qui a peint ce tableau ?', 'Sandro Botticelli', ['Léonard de Vinci', 'Claude Monet', 'Vassily Kandinsky'], 'C’est un tableau de <b>Sandro Botticelli</b>.'],
+  ['Qui est Vénus ?', 'La déesse de l’amour', ['La reine de France', 'Une sirène', 'La déesse de la guerre'], 'Elle est la déesse de l’<b>amour</b> et de la beauté.'],
+  ['D’où vient Vénus, dans le mythe ?', 'De la mer', ['D’un volcan', 'D’une forêt', 'De la lune'], 'Elle est née de l’<b>écume</b> de la mer.'],
+  ['Dans quelle ville est ce tableau ?', 'À Florence', ['À Paris', 'À Londres', 'À Moscou'], 'Il est à la galerie des Offices, à <b>Florence</b>.'],
+  ['Vers quelle date a-t-il été peint ?', 'Vers 1485', ['Vers 1211', 'Vers 1789', 'Vers 1925'], 'Il a été peint vers <b>1485</b>.'],
+  ['Comment s’appelle cette époque ?', 'La Renaissance', ['L’Antiquité', 'La Préhistoire', 'L’époque des usines'], 'C’est la <b>Renaissance</b>.'],
+  ['Quel est le nom grec de Vénus ?', 'Aphrodite', ['Méduse', 'Athéna', 'Odette'], 'Les Grecs l’appelaient <b>Aphrodite</b>.'],
+  ['Qui est Zéphyr ?', 'Un dieu du vent', ['Un roi de la mer', 'Un peintre', 'Un cheval ailé'], '<b>Zéphyr</b> est le vent de l’ouest.'],
+  ['L’écume, c’est…', 'la mousse des vagues', ['le sable de la plage', 'un petit poisson', 'une algue verte'], 'Vénus est née de l’<b>écume</b>.'],
+  ['Le rivage, c’est…', 'le bord de la mer', ['le fond de l’océan', 'le haut d’une montagne', 'le milieu d’une forêt'], 'Vénus arrive sur le <b>rivage</b>.'],
+  ['Que montre vraiment ce tableau ?', 'L’arrivée de Vénus sur la terre', ['Le mariage de Vénus et de Zéphyr', 'Une tempête qui détruit un port', 'Un concours de costumes fleuris'], 'Elle est déjà née et <b>arrive</b> sur la terre.'],
+  ['Sur quoi est peint ce tableau ?', 'Sur de la toile', ['Sur un mur', 'Sur de la pierre', 'Sur du verre'], 'C’est une grande <b>toile</b>.'],
+  ['Avec quoi les couleurs sont-elles mélangées ?', 'De l’œuf', ['Du lait', 'Du miel', 'De la farine'], 'C’est une peinture à l’<b>œuf</b>.'],
+  ['Pourquoi le peintre montre-t-il Vénus nue ?', 'Comme les artistes de l’Antiquité', ['Parce qu’elle a perdu sa robe', 'Parce qu’il n’avait plus de peinture', 'Parce qu’elle prend une douche'], 'On montrait ainsi un corps <b>parfait</b>.'],
+  ['Le tableau est large d’environ…', 'trois mètres', ['trente centimètres', 'trente mètres', 'trois kilomètres'], 'Il mesure <b>278,5 cm</b> de large.'],
+  ['Vénus a-t-elle vraiment existé ?', 'Non, c’est un mythe.', ['Oui, à Florence.', 'Oui, à Rome.', 'Oui, en Grèce.'], 'C’est un personnage des <b>mythes</b>.'],
+  ['Sur quoi Vénus est-elle debout ?', 'Un coquillage', ['Un bateau', 'Un rocher', 'Un dauphin'], 'C’est un immense <b>coquillage</b>.', true],
+  ['Que tend la jeune femme de droite ?', 'Un manteau', ['Un miroir', 'Une couronne', 'Un panier'], 'Elle veut <b>couvrir</b> Vénus.', true],
+  ['Que voit-on voler dans l’air ?', 'Des roses', ['Des oiseaux', 'Des papillons', 'Des flocons'], 'Des <b>roses</b> accompagnent le vent.', true],
+  ['Comment sont les cheveux de Vénus ?', 'Longs et blonds', ['Courts et noirs', 'Gris et frisés', 'Cachés sous un voile'], 'Ses cheveux <b>ondulent</b> dans le vent.', true],
+];

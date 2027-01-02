@@ -1,0 +1,23 @@
+// QCM de la semaine 13. Forme : voir q23.js. Rédigées par Claude, validé par Julie.
+export const Q13 = [
+  ['Les Très Riches Heures, c’est…', 'un livre de prières', ['une horloge en or', 'un château fort', 'une chanson'], 'C’est un <b>livre d’heures</b> : un livre de prières.'],
+  ['Pour qui ce livre a-t-il été fait ?', 'Pour le duc de Berry', ['Pour Jules César', 'Pour François Ier', 'Pour Gustave Eiffel'], 'Le <b>duc de Berry</b> était un très riche seigneur.'],
+  ['Qui a peint cette page ?', 'Les frères de Limbourg', ['Les frères Lumière', 'Léonard de Vinci', 'Sandro Botticelli'], 'Trois <b>frères</b> : Paul, Jean et Herman.'],
+  ['À quelle période ce livre a-t-il été peint ?', 'Au Moyen Âge', ['À la Préhistoire', 'Pendant l’Antiquité', 'À l’Époque contemporaine'], 'C’est le début du XVe siècle, à la fin du <b>Moyen Âge</b>.'],
+  ['Un manuscrit, c’est un livre…', 'écrit à la main', ['imprimé à la machine', 'sans aucune image', 'écrit par des enfants'], 'Dans « <b>manuscrit</b> », « manu » vient de « main ».'],
+  ['Une enluminure, c’est…', 'une peinture dans un livre ancien', ['une lampe posée sur un bureau', 'une fenêtre de cathédrale', 'un bijou porté par une reine'], 'L’<b>enluminure</b> décore la page.'],
+  ['Quel mois montre cette page ?', 'Le mois d’août', ['Le mois de janvier', 'Le mois de novembre', 'Le mois de mars'], 'On est en <b>août</b> : il fait chaud, on moissonne.'],
+  ['Avec quel animal les nobles chassent-ils ?', 'Le faucon', ['Le lion', 'Le hibou', 'Le chat'], 'La chasse au faucon s’appelle la <b>fauconnerie</b>.'],
+  ['La moisson, c’est…', 'la récolte du blé', ['la tonte des moutons', 'la plantation des arbres', 'la pêche en rivière'], 'Les paysans font la <b>moisson</b> en été.'],
+  ['Sur quoi ce livre est-il peint ?', 'Du parchemin', ['Du papier journal', 'De la toile', 'Du bois'], 'Le <b>parchemin</b> est une peau d’animal préparée.'],
+  ['Que voit-on dans le demi-cercle bleu ?', 'Le ciel et le zodiaque', ['La mer et les poissons', 'Une carte de France', 'Le plan du château'], 'On voit le Lion et la Vierge, des signes du <b>zodiaque</b>.'],
+  ['À qui appartenait le château peint au fond ?', 'Au duc de Berry', ['Aux paysans', 'Au roi d’Angleterre', 'Aux frères de Limbourg'], 'C’est le château d’<b>Étampes</b>.'],
+  ['Les frères de Limbourg ont-ils fini le livre ?', 'Non, ils sont morts avant.', ['Oui, en une semaine.', 'Non, ils l’ont perdu.', 'Oui, en vingt ans.'], 'D’autres peintres l’ont <b>terminé</b>.'],
+  ['Où ce livre est-il gardé ?', 'À Chantilly', ['À Versailles', 'À Londres', 'À Nîmes'], 'Il est au musée Condé, à <b>Chantilly</b>.'],
+  ['Pourquoi montre-t-on rarement ce livre ?', 'La lumière l’abîmerait.', ['Il est trop lourd à porter.', 'Il a été volé.', 'Personne ne veut le voir.'], 'Il est très <b>fragile</b>.'],
+  ['Au Moyen Âge, la plupart des gens étaient…', 'paysans', ['ducs', 'peintres', 'cavaliers'], 'Les <b>nobles</b> étaient peu nombreux.'],
+  ['Combien de pages de mois y a-t-il dans un calendrier ?', 'Douze', ['Quatre', 'Sept', 'Trente'], 'Une image pour chaque <b>mois</b>.'],
+  ['Que font les personnages dans la rivière ?', 'Ils se baignent.', ['Ils pêchent des perles.', 'Ils construisent un pont.', 'Ils lavent les chevaux.'], 'En août, il fait <b>chaud</b>.', true],
+  ['Comment se déplacent les nobles ?', 'À cheval', ['En bateau', 'En charrette', 'À dos d’âne'], 'Les <b>nobles</b> sont à cheval.', true],
+  ['Que voit-on tout au fond ?', 'Un château', ['Une cathédrale en feu', 'Une montagne enneigée', 'Un bateau'], 'Le <b>château</b> est à l’arrière-plan.', true],
+];

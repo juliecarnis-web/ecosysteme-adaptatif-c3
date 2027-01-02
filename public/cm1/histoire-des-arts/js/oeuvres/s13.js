@@ -1,0 +1,75 @@
+// Semaine 13 : Les Très Riches Heures du duc de Berry, le mois d'août. Sources : README.md. Dictée dessinée : texte de Julie (avec son accord : « décoré d'étoiles », « fin cadre doré »). Le reste est rédigé par Claude, validé par Julie.
+import { Q13 } from './q13.js';
+import { X13 } from './x13.js';
+export const S13 = {
+  id: '13', pret: true,
+  noms: { auteur: 'Artistes' },
+  dimensions: 'Une page de 29 cm sur 21 cm environ',
+  image: { l: 950, h: 1543, alt: 'Une page peinte : en haut, un demi-cercle bleu avec des étoiles ; en dessous, un château, des moissonneurs, et des cavaliers richement habillés avec leurs faucons.', legende: 'Le mois d’août', credit: 'Domaine public (Wikimedia Commons)' },
+  dictee: {
+    texte: [
+      'Ferme les yeux. Voyage dans le temps pour rejoindre le début du XVe siècle, à la cour d’un très riche seigneur du Moyen Âge. Devant toi s’ouvre un livre de prières d’une richesse incroyable, un manuscrit précieux aux pages enluminées de couleurs éclatantes et d’or. C’est Les Très Riches Heures du duc de Berry.',
+      'En haut de la page, un grand demi-cercle bleu profond représente le ciel et la voûte céleste, décoré d’étoiles dorées et de signes du zodiaque. Juste en dessous, le dessin te montre une scène de la vie quotidienne de l’époque, où l’on voit un immense château fort qui s’élève fièrement à l’arrière-plan avec ses tourelles et ses drapeaux qui flottent au vent.',
+      'Au premier plan, de petits personnages s’activent dans la campagne : des paysans travaillant dans les champs de blé ou des seigneurs à cheval traversant la forêt. Tout le dessin est entouré d’un fin cadre doré, comme une fenêtre ouverte sur le passé.',
+    ],
+    consigne: ['Sur ta feuille, trace au crayon ce calendrier médiéval. Dessine un grand demi-cercle en haut de ta page pour le ciel étoilé, puis, juste en dessous, la haute silhouette d’un château fort entouré de ses collines.', 'Ajoute au premier plan des petits cavaliers à cheval ou des personnages qui s’activent dans la nature.', 'Comment imagines-tu cette page de livre précieuse venue du Moyen Âge ?'],
+  },
+  presentation: 'Les Très Riches Heures sont un livre de prières du Moyen Âge. Les trois frères de Limbourg l’ont peint pour le duc de Berry, un seigneur très riche. Le livre commence par un calendrier : une image pour chaque mois. Ici, c’est le mois d’août. Des nobles partent à la chasse au faucon. Derrière, des paysans moissonnent.',
+  observe: [
+    'En haut, un demi-cercle bleu montre le ciel, le soleil et deux signes du zodiaque.',
+    'Devant, des nobles à cheval portent de riches habits. Certains tiennent un faucon.',
+    'Un homme à pied marche devant eux, avec un long bâton.',
+    'Derrière, des paysans coupent le blé et le chargent sur une charrette.',
+    'Des gens se baignent dans la rivière : il fait chaud.',
+    'Au fond, il y a un grand château clair.',
+  ],
+  idee: 'Cette page montre le mois d’août dans un livre de prières du XVe siècle, peint à la main par les frères de Limbourg.',
+  mots: [
+    ['un manuscrit', 'un livre écrit à la main'],
+    ['une enluminure', 'une peinture qui décore un livre du Moyen Âge'],
+    ['un livre d’heures', 'un livre de prières, pour chaque moment de la journée'],
+    ['un parchemin', 'une peau d’animal préparée pour écrire dessus'],
+    ['le zodiaque', 'les douze signes du ciel : le Lion, la Vierge…'],
+    ['la fauconnerie', 'la chasse avec un faucon'],
+    ['la moisson', 'la récolte du blé, en été'],
+    ['un duc', 'un grand seigneur, juste en dessous du roi'],
+  ],
+  savoir: [
+    'Les trois frères s’appelaient Paul, Jean et Herman. Ils sont morts en 1416, avant d’avoir fini. D’autres peintres ont terminé le livre.',
+    'Le château est celui d’Étampes. Il appartenait au duc.',
+    'Dans le ciel, on voit le Lion et la Vierge, les deux signes du mois d’août.',
+    'Le livre est gardé à Chantilly. On ne le montre presque jamais, car la lumière l’abîmerait.',
+  ],
+  pieges: [
+    'Ce n’est <b>pas un tableau</b> accroché au mur : c’est la page d’un <b>livre</b>.',
+    'Ce livre n’est <b>pas imprimé</b>. Tout est fait à la main.',
+    'Au Moyen Âge, tout le monde ne vivait <b>pas comme ces nobles</b> : la plupart des gens étaient paysans.',
+  ],
+  details: { nobles: { x: 30, y: 895, w: 790, h: 540, nom: 'les cavaliers' }, chateau: { x: 210, y: 400, w: 450, h: 320, nom: 'le château' }, moisson: { x: 130, y: 640, w: 620, h: 190, nom: 'la moisson' }, ciel: { x: 30, y: 20, w: 890, h: 460, nom: 'le ciel' } },
+  methode: [
+    ['Je regarde l’ensemble', 'Je découpe la page en <b>deux</b> : le ciel, en haut, et la scène, en bas.', null],
+    ['Je cherche les plans', '<b>Premier plan</b> : les nobles. <b>Deuxième plan</b> : les paysans. <b>Arrière-plan</b> : le château.', ['nobles', 'chateau']],
+    ['Je compare les personnages', 'Je regarde leurs <b>habits</b> et ce qu’ils font. Les uns s’amusent, les autres <b>travaillent</b>.', ['moisson']],
+    ['Je dis ce que je ressens', 'J’explique <b>pourquoi</b> : « J’admire ce livre, car chaque détail est minuscule. »', null],
+  ],
+  banque: {
+    communs: ['un livre', 'une enluminure', 'un cavalier', 'un faucon', 'un paysan', 'le blé', 'un château', 'une robe', 'une étoile', 'un calendrier', 'une moisson'],
+    propres: ['le duc de Berry', 'les frères de Limbourg', 'Chantilly', 'le Moyen Âge'],
+    verbes: ['peindre', 'chasser', 'moissonner', 'chevaucher', 'se baigner', 'récolter', 'décorer', 'prier'],
+    adjectifs: ['précieux', 'noble', 'riche', 'doré', 'médiéval', 'bleu', 'élégant', 'minuscule', 'ancien'],
+    invariables: ['au premier plan', 'derrière', 'au fond', 'en haut', 'pendant', 'lentement'],
+  },
+  ecrire: [
+    { id: 'presente', titre: 'Je présente', q: 'Présente l’œuvre : son titre, ses auteurs, l’époque, et ce que c’est.', rappel: 'Je lis le cartel et je fais des phrases complètes.',
+      debuts: ['Cette œuvre s’appelle…', 'C’est une page de…', 'Elle a été peinte par…', 'Le livre est gardé…'], aide: ['un livre', 'les frères de Limbourg', 'le duc de Berry', 'une enluminure', 'le Moyen Âge'],
+      paras: ['Cette œuvre s’appelle Les Très Riches Heures du duc de Berry. C’est une page de livre.', 'Elle a été peinte par les frères de Limbourg au début du XVe siècle. Elle montre le mois d’août.', 'C’est un livre de prières, écrit et peint à la main. Il a été fait pour un seigneur très riche. Il est gardé au musée Condé, à Chantilly.'] },
+    { id: 'decris', titre: 'Je décris', q: 'Décris la page : le ciel, les nobles, les paysans, puis le château.', rappel: 'Je vais du premier plan vers le fond. J’ajoute des adjectifs.',
+      debuts: ['En haut, on voit…', 'Au premier plan,…', 'Derrière eux,…', 'Au fond,…'], aide: ['une étoile', 'un cavalier', 'un faucon', 'un paysan', 'derrière', 'au fond'],
+      paras: ['En haut, on voit un demi-cercle bleu avec des étoiles. En bas, il y a des cavaliers.', 'Au premier plan, des nobles partent à la chasse. Ils ont de riches habits et des faucons. Deux chiens les suivent.', 'Derrière eux, des paysans coupent le blé. D’autres personnes se baignent dans la rivière. Au fond, un grand château domine la campagne.'] },
+    { id: 'ressens', titre: 'Je ressens', avis: true, q: 'Choisis un personnage. Que ressent-il ? Et toi, que ressens-tu en regardant cette page ?', rappel: 'Je donne mon avis avec « je », puis j’explique avec « parce que » ou « car ».',
+      debuts: ['Je choisis…', 'Il se sent…', 'À sa place, je…', 'Cette page me…'], aide: ['un paysan', 'noble', 'fatigué', 'parce que', 'précieux'],
+      paras: ['Je choisis un paysan. Il est fatigué.', 'Il est fatigué parce qu’il coupe le blé en plein soleil depuis le matin.', 'À sa place, j’irais me baigner dans la rivière. Cette page me plaît, car je découvre toujours un nouveau détail.'] },
+  ],
+  videos: [{ titre: 'Enluminures : Les Très Riches Heures', source: 'Art en lignes, YouTube, 3 min', url: 'https://www.youtube.com/watch?v=S_kh096_eJs' }],
+  qcm: Q13, exercices: X13,
+};

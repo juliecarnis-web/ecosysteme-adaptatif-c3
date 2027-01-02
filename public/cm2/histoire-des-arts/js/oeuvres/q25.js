@@ -1,0 +1,23 @@
+// QCM de la semaine 25. Forme : voir q23.js. Rédigées par Claude, validé par Julie.
+export const Q25 = [
+  ['Qui a peint Le Bassin aux nymphéas ?', 'Claude Monet', ['Eugène Delacroix', 'Léonard de Vinci', 'Sandro Botticelli'], 'C’est un tableau de <b>Claude Monet</b>.'],
+  ['En quelle année Monet l’a-t-il peint ?', '1899', ['1499', '1699', '1999'], 'Monet l’a peint en <b>1899</b>.'],
+  ['Un nymphéa, c’est…', 'un nénuphar', ['une nymphe', 'un poisson', 'un petit pont'], 'C’est une plante qui <b>flotte</b> sur l’eau.'],
+  ['Où est ce jardin ?', 'À Giverny, en France', ['À Tokyo, au Japon', 'À Londres, en Angleterre', 'À Florence, en Italie'], '<b>Giverny</b> est un village de Normandie.'],
+  ['À qui était ce jardin ?', 'À Monet lui-même', ['Au roi Louis XIV', 'À la ville de Paris', 'À un empereur du Japon'], 'Monet a peint <b>son</b> jardin.'],
+  ['De quel style est le pont ?', 'Japonais', ['Romain', 'Gothique', 'Égyptien'], 'Monet aimait l’art du <b>Japon</b>.'],
+  ['Dans quelle ville est ce tableau ?', 'Londres', ['Paris', 'New York', 'Moscou'], 'Il est à la <b>National Gallery</b>, à Londres.'],
+  ['Monet est un peintre…', 'impressionniste', ['préhistorique', 'abstrait', 'du Moyen Âge'], 'L’<b>impressionnisme</b> montre la lumière et l’instant.'],
+  ['Comment Monet pose-t-il la peinture ?', 'Par petites touches', ['En très grandes taches d’encre', 'Avec des carrés de verre', 'Avec du fil de laine'], 'De près, on voit les <b>touches</b> de couleur.'],
+  ['Un reflet, c’est…', 'une image dans l’eau', ['un bruit dans l’eau', 'un poisson brillant', 'une couleur très sombre'], 'L’eau est comme un <b>miroir</b>.'],
+  ['Combien de tableaux de nymphéas Monet a-t-il peints ?', 'Environ 250', ['Un seul', 'Environ 10', 'Plus de 10 000'], 'Il a peint ce sujet pendant des <b>années</b>.'],
+  ['Une série, c’est…', 'plusieurs œuvres sur un même sujet', ['un tableau découpé en morceaux', 'une œuvre que l’on n’a pas finie', 'une rangée de chaises au musée'], 'Monet a peint le même <b>pont</b> plusieurs fois.'],
+  ['Avec quoi le tableau est-il peint ?', 'De la peinture à l’huile', ['De l’encre', 'De la craie', 'De la peinture à l’œuf'], 'C’est une <b>huile</b> sur toile.'],
+  ['Qu’a fait Monet en 1893 ?', 'Il a acheté un terrain.', ['Il a vendu sa maison.', 'Il est parti au Japon.', 'Il a construit une tour.'], 'Il y a fait creuser un <b>bassin</b>.'],
+  ['Un saule pleureur, c’est…', 'un arbre aux branches tombantes', ['un enfant triste au bord de l’eau', 'un oiseau qui chante la nuit', 'un jardinier qui a mal au dos'], 'Ses <b>branches</b> descendent vers le sol.'],
+  ['À quelle grande période appartient ce tableau ?', 'L’Époque contemporaine', ['Les Temps modernes', 'Le Moyen Âge', 'L’Antiquité'], '1899 est après 1789 : c’est l’<b>Époque contemporaine</b>.'],
+  ['Qu’est-ce qui traverse le tableau ?', 'Un pont', ['Une route', 'Un arc-en-ciel', 'Un train'], 'Le <b>pont</b> va d’un bord à l’autre.', true],
+  ['Combien de personnes voit-on ?', 'Aucune', ['Une', 'Deux', 'Cinq'], 'Le jardin est <b>vide</b> et calme.', true],
+  ['Quelle couleur voit-on le plus ?', 'Le vert', ['Le rouge', 'Le noir', 'L’orange'], 'Le <b>vert</b> des plantes est partout.', true],
+  ['Quelle forme a le pont ?', 'Une courbe', ['Un carré', 'Un zigzag', 'Une croix'], 'C’est une grande ligne <b>courbe</b>.', true],
+];

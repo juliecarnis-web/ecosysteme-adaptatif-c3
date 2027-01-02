@@ -1,0 +1,23 @@
+// QCM de la semaine 24. Forme : voir q23.js. Rédigées par Claude, validé par Julie.
+export const Q24 = [
+  ['Qui cette statue représente-t-elle ?', 'Niké, la déesse de la victoire', ['Vénus, la déesse de l’amour', 'Guenièvre, la reine d’Arthur', 'Méduse, le monstre aux serpents'], '<b>Niké</b> veut dire « victoire » en grec.'],
+  ['En quoi est la statue ?', 'En marbre', ['En bronze', 'En bois', 'En plâtre'], 'Le <b>marbre</b> est une pierre.'],
+  ['Dans quel pays l’a-t-on retrouvée ?', 'En Grèce', ['En France', 'En Égypte', 'En Italie'], 'Samothrace est une île de <b>Grèce</b>.'],
+  ['Où peut-on la voir aujourd’hui ?', 'Au musée du Louvre', ['Au musée de Cluny', 'Au château de Versailles', 'Sur l’île de Samothrace'], 'Elle est au <b>Louvre</b>, à Paris.'],
+  ['Sur quoi la déesse se pose-t-elle ?', 'L’avant d’un bateau', ['Le toit d’un temple', 'Le dos d’un cheval', 'Un gros rocher'], 'L’avant d’un bateau s’appelle la <b>proue</b>.'],
+  ['Qui a découvert la statue en 1863 ?', 'Charles Champoiseau', ['Léonard de Vinci', 'Gustave Eiffel', 'Claude Monet'], '<b>Champoiseau</b> travaillait pour la France.'],
+  ['Dans quel état l’a-t-on trouvée ?', 'Cassée en morceaux', ['Toute neuve', 'Peinte en bleu', 'Enfermée dans un coffre'], 'Il y avait plus de <b>100 fragments</b>.'],
+  ['Qu’est-ce qui n’a jamais été retrouvé ?', 'La tête', ['Les ailes', 'La robe', 'Le bateau'], 'On ne connaît pas son <b>visage</b>.'],
+  ['Comment s’appelle le sculpteur ?', 'On ne le sait pas.', ['Benvenuto Cellini', 'Niki de Saint Phalle', 'Hémiounou'], 'Le <b>sculpteur</b> est inconnu.'],
+  ['À quelle grande période appartient la statue ?', 'L’Antiquité', ['La Préhistoire', 'Le Moyen Âge', 'Les Temps modernes'], 'Vers 190 avant Jésus-Christ, c’est l’<b>Antiquité</b>.'],
+  ['Un drapé, c’est…', 'les plis d’un tissu', ['le mât d’un drapeau', 'un drap de lit', 'une aile repliée'], 'Le <b>drapé</b> montre le vent et le mouvement.'],
+  ['Un fragment, c’est…', 'un morceau', ['un parfum', 'un outil', 'un dessin'], 'La statue était en <b>fragments</b>.'],
+  ['Que célèbre sans doute cette statue ?', 'Une bataille gagnée en mer', ['Le mariage d’un roi', 'La construction d’un pont', 'La fin d’une tempête de neige'], 'C’est pour cela qu’il y a un <b>bateau</b>.'],
+  ['Où est-elle placée au Louvre ?', 'En haut d’un escalier', ['Dans une cave', 'Sur le toit', 'Dans une vitrine'], 'On la voit de loin, en montant l’<b>escalier</b>.'],
+  ['Un sanctuaire, c’est…', 'un lieu sacré', ['un atelier de sculpteur', 'un port de pêche', 'un marché couvert'], 'La statue était dans un <b>sanctuaire</b>.'],
+  ['À quoi sert une restauration ?', 'À réparer une œuvre abîmée', ['À préparer un repas', 'À vendre une œuvre', 'À copier une œuvre'], 'La <b>restauration</b> de 2014 a nettoyé le marbre.'],
+  ['Que manque-t-il à la statue ?', 'La tête et les bras', ['Les jambes et la robe', 'Les ailes et le buste', 'Rien du tout'], 'Ils se sont <b>cassés</b>.', true],
+  ['Qu’a-t-elle dans le dos ?', 'Des ailes', ['Un sac', 'Un bouclier', 'Une cape'], 'C’est une déesse <b>ailée</b>.', true],
+  ['De quelle couleur est le bateau ?', 'Gris', ['Blanc', 'Rouge', 'Vert'], 'Il est en marbre <b>gris</b>.', true],
+  ['Que fait le vent à sa robe ?', 'Il la colle à son corps.', ['Il la déchire.', 'Il la cache.', 'Il la mouille.'], 'On voit les <b>plis</b> du tissu.', true],
+];

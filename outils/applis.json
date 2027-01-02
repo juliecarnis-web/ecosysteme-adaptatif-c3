@@ -10,6 +10,13 @@
    "bexPdf": false
   },
   {
+   "niveau": "cm1",
+   "id": "histoire-des-arts",
+   "nom": "Histoire des arts",
+   "coffre": "histoire-des-arts-cm1",
+   "bexPdf": false
+  },
+  {
    "niveau": "cm2",
    "id": "dictees",
    "nom": "Dictées",
@@ -105,6 +112,13 @@
    "id": "emc",
    "nom": "EMC",
    "coffre": "emc-cm2",
+   "bexPdf": false
+  },
+  {
+   "niveau": "cm2",
+   "id": "histoire-des-arts",
+   "nom": "Histoire des arts",
+   "coffre": "histoire-des-arts-cm2",
    "bexPdf": false
   }
  ],

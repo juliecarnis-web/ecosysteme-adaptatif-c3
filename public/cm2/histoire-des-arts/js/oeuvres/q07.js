@@ -1,0 +1,23 @@
+// QCM de la semaine 7. Forme : voir q23.js. Rédigées par Claude, validé par Julie.
+export const Q07 = [
+  ['Qui a sculpté cette statue ?', 'Benvenuto Cellini', ['Léonard de Vinci', 'Gustave Eiffel', 'Edgar Degas'], 'C’est une œuvre de <b>Benvenuto Cellini</b>.'],
+  ['Dans quelle ville est cette statue ?', 'À Florence', ['À Athènes', 'À Paris', 'À Venise'], 'Elle est à <b>Florence</b>, en Italie.'],
+  ['En quoi est faite la statue ?', 'En bronze', ['En marbre', 'En bois', 'En argile'], 'Le <b>bronze</b> est un métal.'],
+  ['Qui est Persée ?', 'Un héros des mythes grecs', ['Un roi de France', 'Un peintre italien', 'Un chevalier du Moyen Âge'], 'C’est un <b>héros</b> de la mythologie.'],
+  ['Qui est Méduse ?', 'Un monstre', ['Une reine de France', 'La sœur de Persée', 'Une déesse de l’amour'], 'C’est une <b>Gorgone</b>.'],
+  ['Que se passait-il quand on regardait Méduse ?', 'On était changé en pierre.', ['On s’endormait cent ans.', 'On devenait un oiseau.', 'On perdait la mémoire.'], 'Son <b>regard</b> changeait les gens en pierre.'],
+  ['Qu’a Méduse à la place des cheveux ?', 'Des serpents', ['Des plumes', 'Des flammes', 'Des feuilles'], 'Ses cheveux sont des <b>serpents</b>.'],
+  ['Comment Persée a-t-il évité le regard de Méduse ?', 'Il a regardé son reflet.', ['Il a fermé la porte.', 'Il a couru très vite.', 'Il a mis des lunettes.'], 'Il a utilisé son <b>bouclier</b> comme un miroir.'],
+  ['Un mythe, c’est…', 'une histoire avec des dieux et des héros', ['un article paru dans le journal', 'une recette de cuisine grecque', 'une leçon de calcul très ancienne'], 'Les <b>mythes</b> grecs sont très anciens.'],
+  ['À quelle époque Cellini a-t-il fait cette statue ?', 'À la Renaissance', ['À la Préhistoire', 'Pendant l’Antiquité', 'À l’Époque contemporaine'], 'De 1545 à 1554 : c’est la <b>Renaissance</b>.'],
+  ['Combien d’années a duré le travail ?', 'Neuf ans', ['Neuf jours', 'Neuf mois', 'Quatre-vingt-dix ans'], 'De 1545 à 1554, il y a <b>neuf ans</b>.'],
+  ['Comment fait-on une statue en bronze ?', 'On verse du métal fondu dans un moule.', ['On taille un très gros rocher.', 'On colle des feuilles de papier.', 'On assemble des briques.'], 'Le métal est <b>fondu</b>, puis coulé.'],
+  ['Qui a commandé cette statue ?', 'Le duc de Florence', ['Le roi d’Égypte', 'Le maire de Paris', 'L’empereur du Japon'], 'C’est <b>Cosme de Médicis</b>.'],
+  ['Pourquoi l’artiste a-t-il sculpté un héros nu ?', 'Comme les artistes de l’Antiquité', ['Parce qu’il faisait très chaud', 'Parce qu’il manquait de bronze', 'Parce que la statue était cassée'], 'On montrait ainsi un corps <b>parfait</b>.'],
+  ['Une sculpture, c’est une œuvre…', 'en volume', ['que l’on écoute', 'écrite dans un livre', 'toute plate'], 'On peut tourner <b>autour</b>.'],
+  ['Le socle sert à…', 'porter la statue', ['cacher la statue', 'éclairer la statue', 'nettoyer la statue'], 'La statue est posée sur un <b>socle</b>.'],
+  ['Qu’est-ce qui est le plus ancien ?', 'Le mythe de Persée', ['La statue de Cellini', 'La tour Eiffel', 'Le château de Versailles'], 'Le <b>mythe</b> date de l’Antiquité.'],
+  ['Que tient Persée dans sa main droite ?', 'Une épée', ['Un livre', 'Une lance', 'Un drapeau'], 'C’est une <b>épée</b> courbe.', true],
+  ['Que porte Persée sur la tête ?', 'Un casque ailé', ['Une couronne', 'Un chapeau', 'Un turban'], 'Son casque a des <b>ailes</b>.', true],
+  ['Comment est le visage de Persée ?', 'Calme', ['En colère', 'Hilare', 'Effrayé'], 'Il <b>baisse</b> les yeux.', true],
+];

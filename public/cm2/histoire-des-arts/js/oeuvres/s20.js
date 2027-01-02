@@ -1,0 +1,76 @@
+// Semaine 20 : Le Dictateur. Affiche fournie par Julie, montrée à sa demande : 800 pixels, sans version fine. Sources : README.md. Dictée dessinée : texte de Julie. Texte sur le nazisme validé par Julie. Le reste est rédigé par Claude, validé par Julie.
+import { Q20 } from './q20.js';
+import { X20 } from './x20.js';
+export const S20 = {
+  id: '20', pret: true, protegee: true,
+  noms: { auteur: 'Réalisateur', technique: 'Genre', lieu: 'Pays', dimensions: 'Durée' },
+  dimensions: 'environ 2 heures',
+  image: { l: 598, h: 800, fine: false, alt: 'Une affiche rouge : un petit barbier en blouse blanche peigne une énorme tête jaune sans yeux, avec une mèche noire et une moustache carrée.', legende: 'Une affiche belge du film Le Dictateur', credit: '© Droits réservés, affichiste non identifié. Œuvre protégée, montrée pour l’enseignement' },
+  dictee: {
+    texte: [
+      'Ferme les yeux. Imagine-toi dans le bureau immense et vide d’un palais imposant, au cœur d’un film en noir et blanc. Devant toi, un homme portant un uniforme militaire et une petite moustache carrée entame une danse d’une grâce et d’une légèreté presque magiques. C’est le génial Charlie Chaplin dans son chef-d’œuvre, Le Dictateur.',
+      'L’homme ne combat pas avec des armes, mais fait virevolter entre ses mains un immense ballon gonflable représentant le globe terrestre. Avec la délicatesse d’un danseur de ballet, il pousse la Terre du bout des doigts, la fait rebondir sur son front, sur son genou, et la regarde s’envoler vers le plafond avant de la rattraper.',
+      'C’est un moment de pure poésie visuelle, à la fois drôle et profondément marquant, où la folie du pouvoir se transforme en un jeu d’enfant fragile, prêt à éclater à tout moment.',
+    ],
+    consigne: ['Sur ta feuille, trace au crayon la silhouette de ce personnage en costume militaire, les bras grands ouverts en pleine danse.', 'Dessine au-dessus de lui, ou sur le bout de son doigt, un grand ballon rond représentant la Terre avec la forme des continents.', 'Comment imagines-tu cette danse aérienne et burlesque avec le monde ?'],
+  },
+  presentation: 'Charlie Chaplin tourne ce film en 1939 et 1940, au début de la Seconde Guerre mondiale. Il joue deux rôles : Hynkel, un dictateur, et un barbier juif qui lui ressemble. Hynkel imite Adolf Hitler, le chef de l’Allemagne nazie. Chaplin se moque de lui pour montrer qu’il est dangereux.',
+  observe: [
+    'L’image est une affiche. Elle donne envie d’aller voir le film.',
+    'Une énorme tête jaune prend presque toute la place. C’est le dictateur.',
+    'Il n’a ni yeux ni bouche : seulement une mèche noire et une moustache carrée.',
+    'Un petit barbier en blouse blanche est debout sur son épaule.',
+    'Il tient un peigne et des ciseaux.',
+    'Le fond est rouge. Le titre est écrit en grosses lettres noires.',
+  ],
+  idee: 'Dans Le Dictateur, en 1940, Charlie Chaplin se moque d’Hitler pour dénoncer le danger des dictateurs.',
+  mots: [
+    ['un dictateur', 'un chef qui a tous les pouvoirs et qui ne laisse personne le critiquer'],
+    ['un réalisateur', 'une personne qui dirige la fabrication d’un film'],
+    ['un film parlant', 'un film où l’on entend les acteurs parler'],
+    ['une satire', 'une œuvre qui se moque pour critiquer'],
+    ['le burlesque', 'un comique de gestes, de chutes et de situations folles'],
+    ['un nazi', 'une personne du parti d’Hitler, qui gouvernait l’Allemagne de 1933 à 1945'],
+    ['un ghetto', 'un quartier où l’on obligeait les Juifs à vivre'],
+  ],
+  savoir: [
+    'Hitler et les nazis détestaient les Juifs. Ils leur ont pris leurs droits, puis ils en ont assassiné environ six millions, dont beaucoup d’enfants.',
+    'Quand Chaplin tourne son film, le pire n’est pas encore arrivé.',
+    'C’est le premier film parlant de Chaplin. Avant, il faisait surtout des films muets.',
+    'À la fin de la scène du globe, le ballon éclate. Le rêve du dictateur éclate aussi.',
+    'À la fin du film, on prend le barbier pour le dictateur. Il fait alors un discours pour la paix et la liberté.',
+    'En France, le film sort en 1945 : pendant l’Occupation, on ne pouvait pas le voir.',
+  ],
+  pieges: [
+    'Chaplin n’<b>admire pas</b> le dictateur. Il l’imite pour <b>se moquer</b> de lui.',
+    'Le barbier et le dictateur sont joués par le <b>même acteur</b>.',
+    'Hynkel est un personnage <b>inventé</b>. Hitler, lui, a <b>vraiment existé</b>.',
+  ],
+  details: { tete: { x: 95, y: 110, w: 250, h: 400, nom: 'la tête du dictateur' }, barbier: { x: 325, y: 50, w: 195, h: 375, nom: 'le barbier' }, ciseaux: { x: 265, y: 15, w: 130, h: 125, nom: 'les ciseaux' }, titre: { x: 20, y: 535, w: 565, h: 165, nom: 'le titre' } },
+  methode: [
+    ['Je regarde l’ensemble', 'Je compare les <b>tailles</b> : une tête géante, un homme tout petit.', ['tete', 'barbier']],
+    ['Je m’approche des détails', 'La tête n’a pas d’<b>yeux</b>. Je me demande pourquoi.', ['tete']],
+    ['Je lis les mots', 'Je cherche le <b>titre</b>, le nom du <b>réalisateur</b> et celui des <b>acteurs</b>.', ['titre']],
+    ['Je dis ce que je ressens', 'J’explique <b>pourquoi</b> : « Je trouve cela drôle, car le barbier est tout petit. »', null],
+  ],
+  banque: {
+    communs: ['un dictateur', 'un film', 'un ballon', 'le monde', 'une moustache', 'un barbier', 'une affiche', 'la guerre', 'la paix', 'la liberté', 'un acteur'],
+    propres: ['Chaplin', 'Hynkel', 'Hitler', 'la Terre'],
+    verbes: ['danser', 'imiter', 'se moquer', 'jouer', 'éclater', 'dominer', 'rire', 'dénoncer'],
+    adjectifs: ['drôle', 'dangereux', 'ridicule', 'cruel', 'fou', 'courageux', 'fragile', 'célèbre', 'méchant'],
+    invariables: ['contre', 'pendant', 'au-dessus', 'soudain', 'jamais', 'ensemble'],
+  },
+  ecrire: [
+    { id: 'presente', titre: 'Je présente', q: 'Présente le film : son titre, son réalisateur, sa date, et ce qu’il raconte.', rappel: 'Je lis le cartel et je fais des phrases complètes.',
+      debuts: ['Ce film s’appelle…', 'Il a été réalisé par…', 'Charlie Chaplin joue…', 'Il se moque de…'], aide: ['un film', 'Charlie Chaplin', '1940', 'un dictateur', 'un barbier'],
+      paras: ['Ce film s’appelle Le Dictateur. Il a été réalisé par Charlie Chaplin.', 'Il date de 1940. C’est le premier film parlant de Chaplin. Il est en noir et blanc.', 'Chaplin joue deux rôles : un dictateur et un barbier juif. Il se moque d’Hitler pour montrer qu’il est dangereux.'] },
+    { id: 'decris', titre: 'Je décris', q: 'Décris l’affiche : les personnages, leurs tailles, les couleurs.', rappel: 'Je commence par ce qui est le plus grand. J’ajoute des adjectifs.',
+      debuts: ['Sur l’affiche, on voit…', 'La tête…', 'Sur son épaule,…', 'Le fond est…'], aide: ['une affiche', 'une moustache', 'un barbier', 'au-dessus', 'un peigne'],
+      paras: ['Sur l’affiche, on voit une énorme tête jaune. Le fond est rouge.', 'La tête n’a pas d’yeux. Elle a une mèche noire et une petite moustache carrée.', 'Sur son épaule, un tout petit barbier en blouse blanche lui coupe les cheveux. Il tient un peigne et des ciseaux. Le titre est écrit en grosses lettres noires.'] },
+    { id: 'ressens', titre: 'Je ressens', avis: true, q: 'Peut-on rire d’un dictateur ? Dis ce que tu en penses et explique pourquoi.', rappel: 'Je donne mon avis avec « je », puis j’explique avec « parce que » ou « car ».',
+      debuts: ['Je pense que…', 'Le rire permet de…', 'Chaplin est…', 'La scène du ballon me…'], aide: ['se moquer', 'courageux', 'dangereux', 'parce que', 'la liberté'],
+      paras: ['Je pense que l’on peut rire d’un dictateur.', 'Le rire aide à ne plus avoir peur, parce qu’un dictateur ridicule semble moins fort.', 'Je trouve Chaplin courageux, car il a fait ce film pendant la guerre. La scène du ballon me fait rire, mais elle me fait aussi réfléchir.'] },
+  ],
+  videos: [{ titre: 'La scène du globe', source: 'Chaîne officielle de Charlie Chaplin, YouTube, 4 min, en anglais', url: 'https://www.youtube.com/watch?v=-jj-PaqFrBc' }],
+  qcm: Q20, exercices: X20,
+};

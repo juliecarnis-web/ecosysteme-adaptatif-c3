@@ -1,0 +1,23 @@
+// QCM de la semaine 12. Forme : voir q23.js. Rédigées par Claude, validé par Julie.
+export const Q12 = [
+  ['Quel roi a voulu le château de Chambord ?', 'François Ier', ['Louis XIV', 'Charlemagne', 'Napoléon Ier'], 'C’est le château de <b>François Ier</b>.'],
+  ['En quelle année commencent les travaux ?', 'En 1519', ['En 1211', 'En 1789', 'En 1889'], 'Le chantier commence en <b>1519</b>.'],
+  ['À quelle époque appartient Chambord ?', 'À la Renaissance', ['À la Préhistoire', 'À l’Antiquité', 'Au temps des usines'], 'C’est un château de la <b>Renaissance</b>.'],
+  ['Près de quel fleuve se trouve la région de Chambord ?', 'La Loire', ['La Seine', 'Le Rhône', 'Le Nil'], 'Chambord fait partie des châteaux de la <b>Loire</b>.'],
+  ['Qu’a de spécial le grand escalier ?', 'Il est double.', ['Il est en or.', 'Il descend dans l’eau.', 'Il n’a qu’une marche.'], 'Deux personnes montent sans <b>se croiser</b>.'],
+  ['Connaît-on l’architecte de Chambord ?', 'Non, pas avec certitude.', ['Oui, c’est Gustave Eiffel.', 'Oui, c’est François Ier.', 'Oui, c’est Le Nôtre.'], 'L’architecte est <b>inconnu</b>.'],
+  ['Quel artiste a peut-être inspiré l’escalier ?', 'Léonard de Vinci', ['Claude Monet', 'René Magritte', 'Vassily Kandinsky'], '<b>Léonard de Vinci</b> était l’invité du roi.'],
+  ['Quel animal est l’emblème de François Ier ?', 'La salamandre', ['Le lion', 'Le cheval', 'Le hibou'], 'On voit des <b>salamandres</b> partout dans le château.'],
+  ['Pourquoi le roi venait-il à Chambord ?', 'Pour chasser', ['Pour pêcher en mer', 'Pour faire la guerre', 'Pour aller à l’école'], 'La forêt est pleine de gibier : le roi <b>chasse</b>.'],
+  ['Combien Chambord a-t-il de cheminées ?', '282', ['2', '28', '2 820'], 'Il y a <b>282</b> cheminées.'],
+  ['Une lucarne, c’est…', 'une petite fenêtre dans un toit', ['une grande porte en bois', 'un petit lac dans un jardin', 'une lampe posée sur une table'], 'Le toit de Chambord a beaucoup de <b>lucarnes</b>.'],
+  ['L’ardoise sert à…', 'couvrir les toits', ['chauffer les chambres', 'peindre les murs', 'nourrir les chevaux'], 'L’<b>ardoise</b> est une pierre grise et plate.'],
+  ['À quoi les grosses tours font-elles penser ?', 'À un château fort', ['À une cathédrale', 'À une gare', 'À une pyramide'], 'Mais ici, elles ne servent plus à la <b>guerre</b>.'],
+  ['Qu’est-ce qui montre que l’on ne craint plus l’ennemi ?', 'Les grandes fenêtres', ['Les murs épais', 'Les canons', 'Les meurtrières'], 'Un château fort a peu d’<b>ouvertures</b>.'],
+  ['François Ier a-t-il vécu longtemps à Chambord ?', 'Non, quelques semaines.', ['Oui, toute sa vie.', 'Oui, trente ans.', 'Non, il n’y est jamais allé.'], 'Il y est venu <b>quelques semaines</b> en tout.'],
+  ['Un monument symétrique a…', 'deux côtés qui se ressemblent', ['un seul étage très haut', 'des murs de toutes les couleurs', 'une tour plus haute que les autres'], 'La façade est presque <b>symétrique</b>.'],
+  ['Combien Chambord a-t-il de pièces ?', '426', ['26', '42', '4 260'], 'Il y a <b>426</b> pièces.'],
+  ['Que voit-on sur le toit ?', 'Des cheminées et des tourelles', ['Des arbres et des fleurs', 'Des statues de lions', 'Une grande horloge'], 'Le <b>toit</b> est très décoré.', true],
+  ['De quelle couleur sont les murs ?', 'Blancs', ['Rouges', 'Noirs', 'Verts'], 'La pierre de Chambord est <b>blanche</b>.', true],
+  ['Où le château se reflète-t-il ?', 'Dans l’eau', ['Dans un miroir', 'Dans une vitre', 'Dans la neige'], 'On voit son <b>reflet</b> en bas de l’image.', true],
+];

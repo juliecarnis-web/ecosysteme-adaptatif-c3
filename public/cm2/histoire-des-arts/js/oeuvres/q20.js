@@ -1,0 +1,23 @@
+// QCM de la semaine 20. Forme : voir q23.js. Rédigées par Claude, validé par Julie.
+export const Q20 = [
+  ['Qui a réalisé Le Dictateur ?', 'Charlie Chaplin', ['Claude Monet', 'George Gershwin', 'Gustave Eiffel'], '<b>Chaplin</b> a écrit, réalisé et joué le film.'],
+  ['En quelle année le film sort-il ?', '1940', ['1840', '1740', '2010'], 'Il sort à New York en <b>1940</b>.'],
+  ['Un dictateur, c’est…', 'un chef qui a tous les pouvoirs', ['un maître qui fait la dictée', 'un acteur de films muets', 'un voyageur qui fait le tour du monde'], 'Il ne laisse personne le <b>critiquer</b>.'],
+  ['De qui Chaplin se moque-t-il ?', 'D’Adolf Hitler', ['De Louis XIV', 'De Jules César', 'De Charlemagne'], 'Le personnage de Hynkel imite <b>Hitler</b>.'],
+  ['Combien de rôles Chaplin joue-t-il ?', 'Deux', ['Un', 'Cinq', 'Dix'], 'Il joue le dictateur et le <b>barbier</b>.'],
+  ['Quel est le métier de l’autre personnage ?', 'Barbier', ['Boulanger', 'Pompier', 'Menuisier'], 'Le <b>barbier</b> ressemble beaucoup au dictateur.'],
+  ['Comment s’appelle le dictateur du film ?', 'Hynkel', ['Siegfried', 'Lancelot', 'Porgy'], '<b>Hynkel</b> est un personnage inventé.'],
+  ['Avec quoi Hynkel danse-t-il ?', 'Un globe gonflable', ['Une épée', 'Un parapluie', 'Une chaise'], 'Le <b>globe</b> représente la Terre.'],
+  ['Qu’arrive-t-il au ballon à la fin de la scène ?', 'Il éclate.', ['Il s’envole par la fenêtre.', 'Il change de couleur.', 'Il devient géant.'], 'Le rêve du dictateur <b>éclate</b> aussi.'],
+  ['Pourquoi Hynkel joue-t-il avec le globe ?', 'Il rêve d’être le maître du monde.', ['Il prépare une leçon de géographie.', 'Il veut offrir un cadeau au barbier.', 'Il s’entraîne pour un match de ballon.'], 'La scène montre la <b>folie</b> du pouvoir.'],
+  ['Une satire, c’est une œuvre…', 'qui se moque pour critiquer', ['qui raconte la vie des animaux', 'que l’on chante à l’opéra', 'que l’on imprime sur du bois'], 'Chaplin utilise le <b>rire</b> pour dénoncer.'],
+  ['Pour Chaplin, ce film est son premier…', 'film parlant', ['film en couleurs', 'dessin animé', 'film muet'], 'Avant, il faisait surtout des films <b>muets</b>.'],
+  ['Quelle guerre a lieu quand Chaplin tourne ce film ?', 'La Seconde Guerre mondiale', ['La guerre de Cent Ans', 'La Première Guerre mondiale', 'La guerre de Troie'], 'Elle dure de <b>1939 à 1945</b>.'],
+  ['Qui les nazis ont-ils persécuté et assassiné ?', 'Les Juifs', ['Les acteurs de cinéma', 'Les rois de France', 'Les pharaons'], 'Environ <b>six millions</b> de Juifs ont été assassinés.'],
+  ['Pourquoi les Français n’ont-ils vu ce film qu’en 1945 ?', 'À cause de l’Occupation', ['À cause d’une tempête', 'Parce qu’il n’était pas fini', 'Parce qu’il était trop long'], 'L’Allemagne nazie <b>occupait</b> la France.'],
+  ['De quoi parle le barbier dans son discours, à la fin ?', 'De paix et de liberté', ['De coiffure et de peignes', 'De ballons et de jeux', 'De rois et de châteaux'], 'C’est un message d’<b>espoir</b>.'],
+  ['À quelle grande période appartient ce film ?', 'L’Époque contemporaine', ['Les Temps modernes', 'Le Moyen Âge', 'L’Antiquité'], '1940 est après 1789 : c’est l’<b>Époque contemporaine</b>.'],
+  ['Sur l’affiche, que tient le barbier ?', 'Un peigne et des ciseaux', ['Un drapeau et une épée', 'Un ballon et une carte', 'Un micro et une trompette'], 'Ce sont les outils du <b>barbier</b>.', true],
+  ['Sur l’affiche, que manque-t-il à la grande tête ?', 'Les yeux', ['Les cheveux', 'La moustache', 'Le cou'], 'On ne voit pas ses <b>yeux</b>.', true],
+  ['Quelle est la couleur du fond de l’affiche ?', 'Rouge', ['Bleu', 'Vert', 'Blanc'], 'Le <b>rouge</b> attire le regard.', true],
+];

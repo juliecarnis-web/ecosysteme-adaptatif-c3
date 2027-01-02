@@ -1,0 +1,23 @@
+// QCM de la semaine 19. Forme : voir q23.js. Rédigées par Claude, validé par Julie.
+export const Q19 = [
+  ['Dans quel pays est la pyramide de Khéops ?', 'En Égypte', ['En Grèce', 'En Italie', 'Au Mexique'], 'Elle est à Gizeh, en <b>Égypte</b>.'],
+  ['À quoi servait-elle ?', 'De tombeau', ['De maison', 'De marché', 'De phare'], 'C’est le <b>tombeau</b> d’un pharaon.'],
+  ['Qui était Khéops ?', 'Un pharaon', ['Un empereur romain', 'Un architecte grec', 'Un dieu du soleil'], '<b>Khéops</b> était un roi d’Égypte.'],
+  ['Il y a combien de temps a-t-elle été construite ?', 'Plus de 4 500 ans', ['Environ 450 ans', 'Environ 1 000 ans', 'Plus de 45 000 ans'], 'Elle a plus de <b>4 500 ans</b>.'],
+  ['En quoi est-elle faite ?', 'En blocs de pierre', ['En briques de verre', 'En sable collé', 'En plaques de fer'], 'Il y a plus de deux millions de <b>blocs</b>.'],
+  ['Quelle forme a la base de la pyramide ?', 'Un carré', ['Un triangle', 'Un cercle', 'Une étoile'], 'Sa base est un <b>carré</b>.'],
+  ['Qui l’a construite ?', 'Des ouvriers égyptiens', ['Des géants du désert', 'Des soldats romains', 'Des marins grecs'], 'On a retrouvé les maisons des <b>ouvriers</b>.'],
+  ['Qu’a-t-on trouvé dans le sarcophage ?', 'Rien : il était vide.', ['Une momie en or', 'Un trésor de pièces', 'Des livres anciens'], 'Le sarcophage est <b>vide</b>.'],
+  ['Un sarcophage, c’est…', 'un grand cercueil de pierre', ['une robe de pharaon', 'un bateau sur le Nil', 'une lampe à huile'], 'On y plaçait le corps du <b>mort</b>.'],
+  ['Un pharaon, c’est…', 'un roi de l’Égypte antique', ['un marchand de tissus', 'un animal du désert', 'un ouvrier des carrières'], 'Le <b>pharaon</b> gouvernait l’Égypte.'],
+  ['Combien mesurait-elle à l’origine ?', '146 mètres', ['14 mètres', '46 mètres', '1 460 mètres'], 'Elle mesurait <b>146 mètres</b>. Il en reste 137.'],
+  ['Comment était-elle à l’origine ?', 'Lisse et blanche', ['Rouge et rayée', 'Couverte de plantes', 'Peinte en bleu'], 'Un beau <b>calcaire</b> blanc la recouvrait.'],
+  ['De quelle liste célèbre fait-elle partie ?', 'Les Sept Merveilles du monde antique', ['Les Trois Glorieuses de Paris', 'Les Douze Travaux d’Hercule', 'Les Quatre Saisons de Vivaldi'], 'C’est la seule des <b>Sept Merveilles</b> encore debout.'],
+  ['Sait-on comment les blocs ont été montés ?', 'Pas exactement.', ['Oui, avec des grues.', 'Oui, avec des avions.', 'Oui, par magie.'], 'Les savants ont des <b>hypothèses</b>, comme les rampes.'],
+  ['Quel monument est encore plus ancien ?', 'Les menhirs de Carnac', ['Les arènes de Nîmes', 'La cathédrale de Reims', 'La tour Eiffel'], 'Les <b>menhirs</b> datent de la Préhistoire.'],
+  ['À quelle grande période appartient-elle ?', 'L’Antiquité', ['La Préhistoire', 'Le Moyen Âge', 'Les Temps modernes'], 'Les Égyptiens avaient l’écriture : c’est l’<b>Antiquité</b>.'],
+  ['Qu’ont découvert des savants en 2017 ?', 'Un grand espace vide', ['Une piscine', 'Une forêt', 'Un deuxième pharaon vivant'], 'Il est caché <b>à l’intérieur</b>.'],
+  ['Quelle forme ont les faces ?', 'Des triangles', ['Des carrés', 'Des cercles', 'Des croix'], 'Les faces sont des <b>triangles</b>.', true],
+  ['Que voit-on au pied de la pyramide ?', 'Des visiteurs', ['Des palmiers', 'Une rivière', 'Des voitures de course'], 'Ils paraissent <b>minuscules</b>.', true],
+  ['Quel temps fait-il sur la photo ?', 'Il fait beau.', ['Il pleut.', 'Il neige.', 'Il y a de l’orage.'], 'Le ciel est <b>bleu</b>, sans nuages.', true],
+];

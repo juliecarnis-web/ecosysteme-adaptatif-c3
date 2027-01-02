@@ -1,0 +1,23 @@
+// QCM de la semaine 17. Forme : voir q23.js. Rédigées par Claude, validé par Julie.
+export const Q17 = [
+  ['La Dame à la licorne, c’est…', 'une tapisserie', ['une peinture', 'une sculpture', 'une photo'], 'L’image est tissée avec des fils : c’est une <b>tapisserie</b>.'],
+  ['Avec quoi est-elle faite ?', 'De la laine et de la soie', ['Du papier et de la colle', 'Du bois et du fer', 'Du sable et de l’eau'], 'Les fils sont en <b>laine</b> et en <b>soie</b>.'],
+  ['Combien y a-t-il de tapisseries dans la suite ?', 'Six', ['Une', 'Trois', 'Douze'], 'Il y en a <b>six</b>.'],
+  ['Que montrent les cinq premières ?', 'Les cinq sens', ['Les cinq continents', 'Les cinq doigts', 'Les cinq rois de France'], 'La vue, l’ouïe, l’odorat, le goût et le toucher : les <b>cinq sens</b>.'],
+  ['Que lit-on sur la tente ?', '« À mon seul désir »', ['« Bienvenue au château »', '« Défense d’entrer »', '« Vive le roi »'], 'Ces mots restent un <b>mystère</b>.'],
+  ['Vers quelle date a-t-elle été tissée ?', 'Vers 1500', ['Vers 500', 'Vers 1800', 'Vers 2000'], 'Elle date de <b>1500</b> environ.'],
+  ['Dans quel musée est-elle ?', 'Au musée de Cluny', ['Au Centre Pompidou', 'À la galerie des Offices', 'Au musée Condé'], 'Elle est au <b>musée de Cluny</b>, à Paris.'],
+  ['Une licorne, c’est…', 'un animal imaginaire', ['un oiseau rare', 'un cheval de course', 'un petit chien'], 'La <b>licorne</b> n’a jamais existé.'],
+  ['Qu’a la licorne sur le front ?', 'Une corne', ['Une couronne', 'Une étoile', 'Une plume'], 'Dans « li<b>corne</b> », on entend « corne ».'],
+  ['Les armoiries représentent…', 'une famille noble', ['un métier', 'une saison', 'un pays lointain'], 'Les trois lunes sont les <b>armoiries</b> des Le Viste.'],
+  ['Tisser, c’est…', 'croiser des fils', ['mélanger des couleurs', 'tailler une pierre', 'fondre du métal'], 'On <b>tisse</b> pour faire un tissu.'],
+  ['Connaît-on l’artiste ?', 'Non, il est inconnu.', ['Oui, c’est Botticelli.', 'Oui, c’est Delacroix.', 'Oui, c’est Hokusai.'], 'L’artiste est <b>inconnu</b>.'],
+  ['Où étaient les tapisseries avant le musée ?', 'Dans un château', ['Dans une grotte', 'Dans un bateau', 'Dans une école'], 'Elles étaient au <b>château</b> de Boussac.'],
+  ['Quel écrivain les a remarquées en 1841 ?', 'Prosper Mérimée', ['Victor Hugo', 'Jean de La Fontaine', 'Jules Verne'], '<b>Mérimée</b> protégeait les monuments anciens.'],
+  ['Pourquoi s’abîmaient-elles au château ?', 'À cause de l’humidité', ['À cause des licornes', 'À cause d’un volcan', 'À cause des avions'], 'La laine craint l’<b>humidité</b>.'],
+  ['Lequel n’est pas un des cinq sens ?', 'La mémoire', ['La vue', 'Le goût', 'Le toucher'], 'La <b>mémoire</b> n’est pas un sens.'],
+  ['De quelle couleur est le fond ?', 'Rouge', ['Blanc', 'Jaune', 'Noir'], 'Le fond est <b>rouge</b>, couvert de fleurs.', true],
+  ['Quel animal est à gauche de la dame ?', 'Un lion', ['Un ours', 'Un éléphant', 'Un cheval'], 'Sur l’image, le <b>lion</b> est à gauche.', true],
+  ['Que présente la servante ?', 'Un coffret', ['Un gâteau', 'Un livre', 'Un bouquet'], 'C’est un <b>coffret</b> à bijoux.', true],
+  ['Que voit-on derrière la dame ?', 'Une tente bleue', ['Une montagne', 'Un château fort', 'Une rivière'], 'La <b>tente</b> est bleue, avec des gouttes dorées.', true],
+];

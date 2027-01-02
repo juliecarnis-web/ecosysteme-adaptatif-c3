@@ -1,0 +1,23 @@
+// QCM de la semaine 10. Forme : voir q23.js. Rédigées par Claude, validé par Julie.
+export const Q10 = [
+  ['Qui a peint Jaune-rouge-bleu ?', 'Vassily Kandinsky', ['René Magritte', 'Claude Monet', 'Eugène Delacroix'], 'Ce tableau est de <b>Vassily Kandinsky</b>.'],
+  ['En quelle année a-t-il peint ce tableau ?', 'En 1925', ['En 1503', 'En 1725', 'En 2015'], 'Il le peint en <b>1925</b>.'],
+  ['Dans quel musée est ce tableau ?', 'Au Centre Pompidou', ['Au musée du Louvre', 'À la galerie des Offices', 'Au château de Versailles'], 'Il est au <b>Centre Pompidou</b>, à Paris.'],
+  ['Un tableau abstrait, c’est un tableau…', 'où l’on ne reconnaît pas d’objet', ['qui montre le portrait d’un roi', 'qui raconte une grande bataille', 'où l’on voit toujours la mer'], 'L’art <b>abstrait</b> utilise des formes et des couleurs.'],
+  ['Le contraire d’« abstrait », c’est…', 'figuratif', ['géométrique', 'coloré', 'silencieux'], 'Dans un tableau <b>figuratif</b>, on reconnaît des choses.'],
+  ['Dans quel pays Kandinsky est-il né ?', 'En Russie', ['En Italie', 'En Espagne', 'En France'], 'Il est né en <b>Russie</b>, en 1866.'],
+  ['Quel était le métier de Kandinsky quand il a peint ce tableau ?', 'Professeur d’art', ['Roi de Russie', 'Chef d’orchestre', 'Architecte de la tour Eiffel'], 'Il <b>enseignait</b> dans une école d’art.'],
+  ['Comment s’appelle cette école d’art allemande ?', 'Le Bauhaus', ['Le Colisée', 'Le Louvre', 'La Pietà'], 'Le <b>Bauhaus</b> est une école très célèbre.'],
+  ['Quelles sont les couleurs primaires en peinture ?', 'Jaune, rouge, bleu', ['Noir, blanc, gris', 'Vert, orange, violet', 'Rose, marron, beige'], 'On ne peut pas les faire en mélangeant : elles sont <b>primaires</b>.'],
+  ['Que donne le mélange du jaune et du bleu ?', 'Du vert', ['Du rouge', 'Du noir', 'Du rose'], 'Jaune et bleu donnent du <b>vert</b>.'],
+  ['Que nous dit le titre ?', 'L’ordre des couleurs', ['Le nom d’un drapeau', 'Le nom de trois amis', 'Le prix du tableau'], 'De gauche à droite : <b>jaune, rouge, bleu</b>.'],
+  ['Une ligne courbe, c’est une ligne…', 'arrondie', ['toute droite', 'invisible', 'en morceaux'], 'La ligne noire ondule : elle est <b>courbe</b>.'],
+  ['La composition d’un tableau, c’est…', 'la façon de placer les choses', ['le prix payé par le musée', 'le nom du marchand de toiles', 'la liste des visiteurs'], 'Le peintre a choisi chaque <b>place</b>.'],
+  ['Ce tableau a-t-il été peint au hasard ?', 'Non, tout est choisi.', ['Oui, les yeux fermés.', 'Oui, par des enfants.', 'Non, c’est une photo.'], 'Le peintre a réfléchi à sa <b>composition</b>.'],
+  ['Avec quoi ce tableau est-il fait ?', 'De la peinture à l’huile', ['Du papier découpé', 'De la laine tissée', 'Des morceaux de verre'], 'C’est une <b>huile sur toile</b>.'],
+  ['À quelle grande période appartient ce tableau ?', 'L’Époque contemporaine', ['Les Temps modernes', 'Le Moyen Âge', 'L’Antiquité'], '1925 est après 1789 : c’est l’<b>Époque contemporaine</b>.'],
+  ['Qui a donné ce tableau au musée ?', 'Nina, la femme du peintre', ['Mona Lisa, son modèle', 'Le roi François Ier', 'Un voleur inconnu'], '<b>Nina Kandinsky</b> l’a donné en 1976.'],
+  ['Quelle forme est bleue, à droite ?', 'Un grand cercle', ['Un petit carré', 'Une étoile', 'Une maison'], 'C’est un grand <b>cercle</b> bleu.', true],
+  ['Quelle forme est jaune, à gauche ?', 'Un rectangle', ['Un triangle', 'Un cercle', 'Un cœur'], 'C’est un <b>rectangle</b> jaune.', true],
+  ['Comment est la grosse ligne noire, à droite ?', 'Elle ondule.', ['Elle est droite.', 'Elle est en pointillé.', 'Elle est carrée.'], 'Elle <b>ondule</b> comme un serpent.', true],
+];

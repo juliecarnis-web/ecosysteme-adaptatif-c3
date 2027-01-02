@@ -1,0 +1,75 @@
+// Semaine 4 : la grotte de Lascaux. Sources : README.md. Dictée dessinée : texte de Julie (avec son accord : « erme » corrigé en « Ferme », « charbon de bois » en « manganèse, une roche noire »). Le reste est rédigé par Claude, validé par Julie.
+import { Q04 } from './q04.js';
+import { X04 } from './x04.js';
+export const S04 = {
+  id: '04', pret: true,
+  noms: { auteur: 'Auteurs' },
+  image: { l: 1500, h: 998, alt: 'Paroi peinte : un grand cheval rouge et brun à la crinière noire, des petits chevaux sombres en dessous, et à droite un aurochs tacheté.', legende: 'Chevaux et aurochs, dans la copie de la grotte (Lascaux II)', credit: 'Photo : Jack Versloot, CC BY 2.0 (Wikimedia Commons)' },
+  dictee: {
+    texte: [
+      'Ferme les yeux. Imagine que tu tiennes une torche enflammée et que tu descendes doucement dans les profondeurs de la Terre, là où le noir est absolu et le silence total. Sur les parois rocheuses, bosselées et dorées par la lueur de ta flamme, un incroyable défilé s’anime sous tes yeux.',
+      'Des artistes de la Préhistoire, il y a près de vingt mille ans, ont recouvert cette roche de dizaines d’animaux sauvages. Tu aperçois des taureaux monumentaux aux cornes immenses, des chevaux qui semblent galoper le long des parois et des cerfs qui traversent la pierre.',
+      'Leurs silhouettes sont tracées avec des lignes sombres de manganèse, une roche noire, et leurs corps sont remplis de couleurs chaudes de la Terre, faites de pigments ocre, jaune et rouge.',
+    ],
+    consigne: ['Sur ta feuille, trace au crayon le contour sinueux d’une roche de caverne.', 'À l’intérieur, dessine à ton tour ces animaux sauvages et majestueux — des chevaux, des taureaux ou des cerfs — qui courent et se croisent sur les parois rocheuses.', 'Comment imagines-tu cette galerie d’art cachée sous la Terre ?'],
+  },
+  presentation: 'La grotte de Lascaux est en Dordogne. Il y a environ 20 000 ans, des femmes et des hommes de la Préhistoire ont peint et gravé des animaux sur ses parois. Quatre adolescents l’ont découverte en 1940. Aujourd’hui, la grotte est fermée pour protéger les peintures. On visite une copie.',
+  observe: [
+    'Un grand cheval occupe le milieu. Son corps est rouge et brun.',
+    'Sa crinière est noire. Ses pattes sont courtes et fines.',
+    'Dessous, des petits chevaux sombres se suivent.',
+    'À droite, un aurochs a le corps clair, couvert de taches. C’est une sorte de grand taureau.',
+    'Les animaux se chevauchent : ils sont peints les uns sur les autres.',
+    'Il n’y a ni herbe, ni arbre, ni ciel. On voit seulement la roche.',
+  ],
+  idee: 'Les peintures de Lascaux ont environ 20 000 ans. Des artistes de la Préhistoire y ont peint surtout des animaux.',
+  mots: [
+    ['une paroi', 'le mur d’une grotte'],
+    ['l’art pariétal', 'l’art fait sur les parois des grottes'],
+    ['un pigment', 'une poudre de couleur, faite avec de la terre ou de la roche'],
+    ['l’ocre', 'une terre jaune ou rouge, utilisée pour peindre'],
+    ['un aurochs', 'un grand bœuf sauvage, qui a disparu'],
+    ['graver', 'creuser un dessin dans une matière dure'],
+    ['un fac-similé', 'une copie exacte'],
+    ['un préhistorien', 'un savant qui étudie la Préhistoire'],
+  ],
+  savoir: [
+    'Le 12 septembre 1940, Marcel Ravidat, 18 ans, entre dans la grotte avec trois amis.',
+    'Il y a environ 680 figures peintes et près de 1 500 gravures.',
+    'Des milliers de visiteurs sont venus. Leur respiration et la lumière abîmaient les peintures. La grotte a été fermée en 1963.',
+    'Lascaux II, une copie, a ouvert en 1983, tout près de la vraie grotte.',
+    'Personne ne sait pourquoi ces animaux ont été peints. Les savants ont des hypothèses.',
+  ],
+  pieges: [
+    'Les artistes de Lascaux n’ont <b>jamais vu de dinosaures</b> ! Ils avaient disparu depuis très longtemps.',
+    'La photo montre la <b>copie</b>, Lascaux II, pas la vraie grotte.',
+    'Ce ne sont pas des gribouillages : ces artistes étaient <b>très habiles</b>.',
+  ],
+  details: { cheval: { x: 225, y: 185, w: 920, h: 500, nom: 'le grand cheval' }, petit: { x: 420, y: 530, w: 480, h: 340, nom: 'un petit cheval' }, aurochs: { x: 965, y: 30, w: 530, h: 590, nom: 'l’aurochs tacheté' } },
+  methode: [
+    ['Je regarde l’ensemble', 'Je cherche les <b>animaux</b>. Je commence par le plus grand, puis je cherche ceux qui se cachent.', null],
+    ['Je m’approche des détails', 'Je regarde le <b>contour</b>, puis la <b>couleur</b> à l’intérieur.', ['cheval']],
+    ['Je compare les animaux', 'Je compare leur <b>taille</b>, leur <b>couleur</b> et leur <b>sens</b> : vers où marchent-ils ?', ['petit']],
+    ['Je dis ce que je ressens', 'J’explique <b>pourquoi</b> : « Je suis ému, car quelqu’un a peint cela il y a 20 000 ans. »', null],
+  ],
+  banque: {
+    communs: ['une grotte', 'une paroi', 'un cheval', 'un aurochs', 'une corne', 'une crinière', 'un pigment', 'une torche', 'une roche', 'un troupeau', 'une ombre'],
+    propres: ['Lascaux', 'la Dordogne', 'la Préhistoire', 'Marcel Ravidat'],
+    verbes: ['peindre', 'graver', 'galoper', 'éclairer', 'découvrir', 'se cacher', 'souffler', 'protéger'],
+    adjectifs: ['préhistorique', 'sauvage', 'rouge', 'noir', 'sombre', 'tacheté', 'mystérieux', 'ancien', 'rugueux'],
+    invariables: ['sous', 'dessous', 'derrière', 'à droite', 'longtemps', 'peut-être'],
+  },
+  ecrire: [
+    { id: 'presente', titre: 'Je présente', q: 'Présente la grotte : son nom, le lieu, l’époque, et qui l’a découverte.', rappel: 'Je lis le cartel et je fais des phrases complètes.',
+      debuts: ['Cette grotte s’appelle…', 'Elle se trouve…', 'Les peintures datent de…', 'Elle a été découverte…'], aide: ['la grotte de Lascaux', 'la Dordogne', 'la Préhistoire', 'une paroi', 'un adolescent'],
+      paras: ['Cette grotte s’appelle Lascaux. Elle se trouve en Dordogne.', 'Ses peintures ont environ 20 000 ans. Elles ont été faites par des artistes de la Préhistoire.', 'Quatre adolescents l’ont découverte en 1940. Elle est fermée depuis 1963, pour la protéger. On peut visiter une copie.'] },
+    { id: 'decris', titre: 'Je décris', q: 'Décris la paroi : les animaux, leurs couleurs, et comment ils sont placés.', rappel: 'Je commence par l’animal le plus grand. J’ajoute des adjectifs.',
+      debuts: ['Au milieu, on voit…', 'Son corps est…', 'Dessous,…', 'À droite,…'], aide: ['un cheval', 'une crinière', 'un aurochs', 'tacheté', 'dessous', 'à droite'],
+      paras: ['Au milieu, on voit un grand cheval. Son corps est rouge et brun.', 'Sa crinière est noire. Dessous, il y a des petits chevaux sombres qui se suivent.', 'À droite, un grand aurochs a le corps couvert de taches. Les animaux sont peints directement sur la roche. Il n’y a pas de paysage.'] },
+    { id: 'ressens', titre: 'Je ressens', avis: true, q: 'Imagine que tu découvres la grotte avec une lampe. Que ressens-tu ?', rappel: 'Je donne mon avis avec « je », puis j’explique avec « parce que » ou « car ».',
+      debuts: ['Dans la grotte, je ressens…', 'J’ai l’impression que…', 'Je me demande…', 'Peut-être que…'], aide: ['mystérieux', 'sombre', 'une torche', 'parce que', 'peut-être'],
+      paras: ['J’ai un peu peur, mais je suis émerveillé.', 'Je suis émerveillé parce que les animaux ont l’air de bouger à la lumière.', 'Je me demande qui les a peints. Peut-être que c’était un endroit secret. J’ai envie de poser ma main sur la roche, mais je sais qu’il faut la protéger.'] },
+  ],
+  videos: [{ titre: 'Lascaux : les chefs-d’œuvre de la préhistoire', source: 'Le Monde de Jamy, YouTube, 12 min', url: 'https://www.youtube.com/watch?v=twHUzN99H4c' }, { son: true, titre: 'La découverte de la grotte de Lascaux', source: 'Les Odyssées, France Inter, histoire à écouter, 17 min', url: 'https://www.youtube.com/watch?v=M_AEQqCP--0' }],
+  qcm: Q04, exercices: X04,
+};

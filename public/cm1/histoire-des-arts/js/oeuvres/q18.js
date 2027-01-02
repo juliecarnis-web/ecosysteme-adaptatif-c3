@@ -1,0 +1,23 @@
+// QCM de la semaine 18. Forme : voir q23.js. Rédigées par Claude, validé par Julie.
+export const Q18 = [
+  ['Qui a peint ce tableau ?', 'Eugène Delacroix', ['Claude Monet', 'René Magritte', 'Sandro Botticelli'], 'C’est un tableau d’<b>Eugène Delacroix</b>.'],
+  ['Quelle révolution montre ce tableau ?', 'Celle de juillet 1830', ['Celle de 1789', 'Celle de 1914', 'Celle de 1515'], 'Il raconte les trois jours de <b>juillet 1830</b>.'],
+  ['Qui est la femme au drapeau ?', 'Une allégorie de la liberté', ['La reine de France', 'La sœur du peintre', 'La femme de Charles X'], 'Elle <b>représente</b> la liberté.'],
+  ['Une allégorie, c’est un personnage qui…', 'représente une idée', ['raconte des blagues', 'joue de la musique', 'dirige une armée'], 'Une <b>allégorie</b> donne un visage à une idée.'],
+  ['Contre quel roi les Parisiens se révoltent-ils ?', 'Charles X', ['Louis XIV', 'François Ier', 'Clovis'], '<b>Charles X</b> voulait réduire les libertés.'],
+  ['Que se passe-t-il au bout de trois jours ?', 'Le roi s’en va.', ['Le roi gagne.', 'La ville est détruite.', 'La pluie arrête tout.'], 'Charles X <b>quitte</b> le pouvoir.'],
+  ['Comment appelle-t-on ces trois jours ?', 'Les Trois Glorieuses', ['Les Trois Mousquetaires', 'Les Trois Grâces', 'Les Trois Saisons'], 'Ce sont les 27, 28 et 29 juillet 1830 : les <b>Trois Glorieuses</b>.'],
+  ['Dans quelle ville se passe la scène ?', 'À Paris', ['À Lyon', 'À Reims', 'À Versailles'], 'On reconnaît <b>Notre-Dame</b> de Paris.'],
+  ['Une barricade, c’est…', 'un mur pour bloquer une rue', ['un bateau de guerre', 'un grand repas de fête', 'une danse de village'], 'On la fait avec des <b>pavés</b> et des meubles.'],
+  ['Le bonnet phrygien est un symbole de…', 'la liberté', ['la richesse', 'l’hiver', 'la musique'], 'Ce bonnet rouge veut dire <b>liberté</b>.'],
+  ['Dans quel musée est ce tableau ?', 'Au musée du Louvre', ['Au musée de Cluny', 'Au Centre Pompidou', 'Au musée d’Orsay'], 'Il est au <b>Louvre</b>, à Paris.'],
+  ['Delacroix a-t-il combattu en juillet 1830 ?', 'Non, mais il était à Paris.', ['Oui, avec les deux pistolets.', 'Non, il habitait en Italie.', 'Oui, du côté du roi.'], 'Il a été <b>témoin</b> de ces journées.'],
+  ['Qu’a-t-on enlevé du tableau en 2024 ?', 'Un vieux vernis jauni', ['Un personnage de trop', 'Le drapeau', 'La signature'], 'Le nettoyage a rendu les <b>couleurs</b> plus vives.'],
+  ['Le tableau mesure environ…', '2,60 m sur 3,25 m', ['26 cm sur 32 cm', '26 m sur 32 m', '6 cm sur 5 cm'], 'C’est un <b>très grand</b> tableau.'],
+  ['« Tricolore » veut dire…', 'à trois couleurs', ['très en colère', 'à trois étages', 'sans couleur'], '« <b>Tri</b> » veut dire trois.'],
+  ['À quelle grande période appartient ce tableau ?', 'L’Époque contemporaine', ['Le Moyen Âge', 'Les Temps modernes', 'L’Antiquité'], '1830 est après 1789 : c’est l’<b>Époque contemporaine</b>.'],
+  ['Que tient la femme dans sa main levée ?', 'Un drapeau', ['Une torche', 'Une épée', 'Une couronne'], 'C’est le <b>drapeau</b> bleu, blanc, rouge.', true],
+  ['Que tient le garçon ?', 'Deux pistolets', ['Un tambour', 'Un pain', 'Un livre'], 'Il a un <b>pistolet</b> dans chaque main.', true],
+  ['Que voit-on au sol ?', 'Des morts et des pavés', ['Des fleurs et de l’herbe', 'Des pièces d’or', 'Des jouets'], 'Le combat a été <b>violent</b>.', true],
+  ['Quelle forme dessinent les personnages ?', 'Un triangle', ['Un cercle', 'Un carré', 'Une étoile'], 'Le drapeau est au sommet du <b>triangle</b>.', true],
+];

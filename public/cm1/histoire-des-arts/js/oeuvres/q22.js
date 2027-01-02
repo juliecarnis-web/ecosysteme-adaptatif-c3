@@ -1,0 +1,23 @@
+// QCM de la semaine 22. Forme : voir q23.js. Rédigées par Claude, validé par Julie.
+export const Q22 = [
+  ['Quel roi est le héros de cette légende ?', 'Le roi Arthur', ['Le roi Louis XIV', 'Le roi François Ier', 'Le roi Charles X'], 'C’est la légende du <b>roi Arthur</b>.'],
+  ['Autour de quoi les chevaliers se réunissent-ils ?', 'La Table ronde', ['Un grand feu de camp', 'Une fontaine', 'Un arbre magique'], 'Ce sont les chevaliers de la <b>Table ronde</b>.'],
+  ['Pourquoi la table est-elle ronde ?', 'Pour que tous soient égaux', ['Pour pouvoir la faire rouler', 'Pour économiser du bois', 'Pour danser au milieu'], 'Il n’y a <b>pas de première place</b>.'],
+  ['Que cherchent les chevaliers ?', 'Le Graal', ['Un dragon', 'Une licorne', 'Une carte au trésor'], 'Ils partent à la <b>quête du Graal</b>.'],
+  ['Une quête, c’est…', 'une longue recherche', ['une question difficile', 'un repas de fête', 'une épée magique'], 'La <b>quête</b> du Graal est pleine d’aventures.'],
+  ['Une légende, c’est…', 'une histoire merveilleuse très ancienne', ['un article paru dans le journal d’hier', 'une règle de grammaire à apprendre', 'une liste de rois qui ont existé'], 'On ne peut pas <b>prouver</b> qu’elle est vraie.'],
+  ['Qui raconte les aventures de ces chevaliers au XIIe siècle ?', 'Chrétien de Troyes', ['Victor Hugo', 'Jean de La Fontaine', 'Jules Verne'], '<b>Chrétien de Troyes</b> est un écrivain du Moyen Âge.'],
+  ['Le roi Arthur a-t-il existé ?', 'On n’en a aucune preuve.', ['Oui, il est mort en 1789.', 'Oui, on a sa photo.', 'Oui, il a vécu à Versailles.'], 'C’est un personnage de <b>légende</b>.'],
+  ['Cette image vient…', 'd’un livre', ['d’un mur d’église', 'd’une tapisserie', 'd’un vitrail'], 'C’est une page de <b>manuscrit</b>.'],
+  ['Vers quelle date cette page a-t-elle été peinte ?', 'Vers 1470', ['Vers 470', 'Vers 1870', 'Vers 1970'], 'Elle date de la fin du <b>Moyen Âge</b>.'],
+  ['Que fait un copiste ?', 'Il recopie des livres à la main.', ['Il triche pendant la dictée.', 'Il répare les armures.', 'Il construit des tables.'], 'Avant l’imprimerie, on <b>copiait</b> les livres.'],
+  ['Qui est Merlin ?', 'Un enchanteur', ['Un forgeron', 'Un pharaon', 'Un cuisinier'], '<b>Merlin</b> est le magicien de la légende.'],
+  ['Où ce manuscrit est-il gardé ?', 'À la Bibliothèque nationale de France', ['Au château de Chambord, près de la Loire', 'À la galerie des Offices, à Florence', 'Dans la grotte de Lascaux, en Dordogne'], 'Il est à la <b>Bibliothèque nationale</b>, à Paris.'],
+  ['Lequel est un chevalier de la Table ronde ?', 'Lancelot', ['Persée', 'Siegfried', 'Khéops'], '<b>Lancelot</b> est l’un des plus célèbres.'],
+  ['Qui est Guenièvre ?', 'La reine', ['Une licorne', 'Une épée', 'Une forêt'], '<b>Guenièvre</b> est la femme du roi Arthur.'],
+  ['Une enluminure décore…', 'un livre', ['une armure', 'un gâteau', 'un bateau'], 'L’<b>enluminure</b> est peinte sur la page.'],
+  ['Que voit-on au centre de la table ?', 'Le Graal qui brille', ['Un gros gâteau', 'Un chat qui dort', 'Une carte'], 'Le <b>Graal</b> apparaît dans la lumière.', true],
+  ['Que portent beaucoup de personnages ?', 'Une couronne', ['Un casque de fer', 'Un chapeau de paille', 'Une capuche noire'], 'On voit des <b>couronnes</b> dorées.', true],
+  ['De quoi la bordure est-elle faite ?', 'De fleurs et de feuilles', ['De chiffres', 'D’étoiles de mer', 'De briques'], 'La <b>bordure</b> est fleurie.', true],
+  ['De quelle couleur est la nappe ?', 'Blanche', ['Verte', 'Noire', 'Rayée'], 'La <b>nappe</b> est blanche.', true],
+];

@@ -60,7 +60,7 @@ export const propres = (s, jour, c) => [...new Set(jetons(s, jour, c).filter((j)
 
 // ───── Plein écran du tableau : tout tient sans défiler, la taille s'ajuste ─────
 export function ecranTni(ctx, { titre, dessiner, touches = {}, quitter, nettoyer }) {
-  if (!dansPont()) document.documentElement.requestFullscreen?.().catch(() => {}); // dans « Dans ma classe ! », le plein écran appartient au portail
+  if (!dansPont() && params().get('de') !== 'prof') document.documentElement.requestFullscreen?.().catch(() => {}); // dans « Dans ma classe ! », le plein écran appartient au portail
   let veille = null;
   navigator.wakeLock?.request('screen').then((w) => { veille = w; }).catch(() => {});
   function ajuster() {

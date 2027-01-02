@@ -1,0 +1,23 @@
+// QCM de la semaine 3. Forme : voir q23.js. Rédigées par Claude, validé par Julie.
+export const Q03 = [
+  ['Une cathédrale, c’est…', 'une grande église', ['un château fort', 'un palais de roi', 'un grand marché'], 'La <b>cathédrale</b> est l’église de l’évêque.'],
+  ['À quelle période a-t-on commencé la cathédrale de Reims ?', 'Au Moyen Âge', ['Pendant l’Antiquité', 'À la Préhistoire', 'À l’Époque contemporaine'], '1211, c’est le <b>Moyen Âge</b>.'],
+  ['En quelle année commence le chantier ?', 'En 1211', ['En 1889', 'En 476', 'En 1914'], 'La première pierre est posée en <b>1211</b>.'],
+  ['Pourquoi a-t-on construit cette cathédrale ?', 'L’ancienne avait brûlé.', ['Le roi voulait un château.', 'L’ancienne avait été volée.', 'La ville était trop grande.'], 'Un <b>incendie</b> avait détruit l’ancienne cathédrale.'],
+  ['Quel grand événement avait lieu à Reims ?', 'Le sacre des rois', ['Le combat des gladiateurs', 'Le départ des croisades', 'L’Exposition universelle'], 'Les rois de France y étaient <b>sacrés</b>.'],
+  ['Une rosace, c’est…', 'une grande fenêtre ronde', ['une petite porte cachée', 'un jardin plein de roses', 'un toit très pointu'], 'La <b>rosace</b> ressemble à une fleur.'],
+  ['Comment s’appelle cet art du Moyen Âge ?', 'L’art gothique', ['L’art abstrait', 'L’art romain', 'L’art moderne'], 'La cathédrale de Reims est <b>gothique</b>.'],
+  ['Une ogive, c’est un arc…', 'pointu', ['plat', 'carré', 'à l’envers'], 'L’<b>ogive</b> est pointue en haut.'],
+  ['Comment s’appelle la statue la plus célèbre de Reims ?', 'L’Ange au sourire', ['La Dame à la licorne', 'Le Penseur triste', 'La Vénus de Milo'], 'L’<b>Ange au sourire</b> est près du portail de gauche.'],
+  ['Combien la cathédrale a-t-elle de statues ?', 'Plus de 2 300', ['Environ 20', 'Environ 200', 'Plus de 2 millions'], 'Il y a plus de <b>2 300</b> statues.'],
+  ['Un vitrail, c’est…', 'une fenêtre en verre de couleur', ['une statue taillée dans le bois', 'un tapis posé devant l’autel', 'un escalier qui tourne en rond'], 'Le soleil fait briller les <b>vitraux</b>.'],
+  ['Qu’est-il arrivé à la cathédrale en 1914 ?', 'Elle a été bombardée.', ['Elle a été vendue.', 'Elle a été déplacée.', 'Elle a été inventée.'], 'C’était pendant la <b>Première Guerre mondiale</b>.'],
+  ['Qui est Jean d’Orbais ?', 'Un architecte', ['Un roi', 'Un chanteur', 'Un soldat'], 'C’est l’un des <b>architectes</b> de la cathédrale.'],
+  ['Combien de portails y a-t-il sur la façade ?', 'Trois', ['Un', 'Sept', 'Douze'], 'Il y a <b>trois</b> portails.'],
+  ['Le dernier roi sacré à Reims est…', 'Charles X, en 1825', ['Clovis, en 1211', 'Louis XIV, en 1914', 'François Ier, en 1991'], 'Le dernier sacre est celui de <b>Charles X</b>.'],
+  ['Que manque-t-il en haut des tours ?', 'Les flèches', ['Les pierres', 'Les fenêtres', 'Les statues'], 'Les <b>flèches</b> n’ont jamais été terminées.'],
+  ['Être sacré roi, c’est…', 'devenir roi à l’église', ['perdre une bataille', 'changer de pays', 'construire un château'], 'Le <b>sacre</b> est une cérémonie.'],
+  ['Que voit-on au-dessus du portail du milieu ?', 'Une grande rosace', ['Une horloge', 'Un balcon en fer', 'Un drapeau'], 'La <b>rosace</b> est au centre.', true],
+  ['Comment sont les deux tours ?', 'Presque pareilles', ['Très différentes', 'Rondes comme des tonneaux', 'Peintes en rouge'], 'Ce sont des <b>tours jumelles</b>.', true],
+  ['Quelle est la forme des portails ?', 'Pointue en haut', ['Plate en haut', 'Ronde comme un cercle', 'En forme de croix'], 'C’est la forme de l’<b>ogive</b>.', true],
+];

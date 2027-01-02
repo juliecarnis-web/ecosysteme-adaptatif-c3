@@ -1,0 +1,23 @@
+// QCM de la semaine 15. Forme : voir q23.js. Rédigées par Claude, validé par Julie.
+export const Q15 = [
+  ['Le Lac des cygnes, c’est…', 'un ballet', ['un tableau', 'un château', 'un film'], 'C’est un <b>ballet</b> : une histoire dansée.'],
+  ['Qui a écrit la musique ?', 'Tchaïkovski', ['Vivaldi', 'Gershwin', 'Degas'], 'La musique est de <b>Tchaïkovski</b>.'],
+  ['De quel pays est Tchaïkovski ?', 'De Russie', ['D’Italie', 'De France', 'Du Japon'], 'C’est un compositeur <b>russe</b>.'],
+  ['Dans quelle ville le ballet est-il créé en 1877 ?', 'À Moscou', ['À Paris', 'À Venise', 'À Londres'], 'Il est dansé pour la première fois à <b>Moscou</b>.'],
+  ['En quel animal Odette est-elle changée ?', 'En cygne', ['En chat', 'En biche', 'En poisson'], 'Un sorcier l’a changée en <b>cygne</b>.'],
+  ['Qui a jeté un sort à Odette ?', 'Le sorcier Rothbart', ['Le prince Siegfried', 'La reine mère', 'Le chef d’orchestre'], '<b>Rothbart</b> est le méchant de l’histoire.'],
+  ['Comment s’appelle le prince ?', 'Siegfried', ['Arthur', 'Persée', 'François'], 'Le prince <b>Siegfried</b> aime Odette.'],
+  ['Qui est Odile ?', 'La fille du sorcier', ['La sœur du prince', 'La mère d’Odette', 'Une spectatrice'], '<b>Odile</b> est le cygne noir.'],
+  ['Comment raconte-t-on l’histoire dans un ballet ?', 'En dansant', ['En parlant fort', 'En dessinant au tableau', 'En lisant un livre'], 'On <b>danse</b>, sans parler.'],
+  ['Un chorégraphe invente…', 'les pas de danse', ['les décors peints', 'les instruments', 'les billets d’entrée'], 'Le <b>chorégraphe</b> crée la danse.'],
+  ['Un hautbois, c’est…', 'un instrument à vent', ['un arbre très haut', 'un instrument à cordes', 'un tambour'], 'On souffle dans le <b>hautbois</b>.'],
+  ['Comment est la musique de la scène du lac, au début ?', 'Lente et douce', ['Rapide et joyeuse', 'Forte comme un orage', 'Drôle et sautillante'], 'Elle est <b>mélancolique</b>.'],
+  ['Que portent les danseuses ?', 'Un tutu', ['Une armure', 'Un manteau de fourrure', 'Une combinaison de ski'], 'Le <b>tutu</b> est une jupe légère.'],
+  ['Le ballet a-t-il eu un grand succès en 1877 ?', 'Non, pas vraiment.', ['Oui, dans le monde entier.', 'Non, il a été interdit.', 'Oui, il a gagné un prix.'], 'Le succès vient surtout avec la version de <b>1895</b>.'],
+  ['Combien d’actes a ce ballet ?', 'Quatre', ['Un', 'Dix', 'Vingt'], 'Un <b>acte</b> est une grande partie du spectacle.'],
+  ['La fin du ballet est-elle toujours la même ?', 'Non, elle change.', ['Oui, toujours triste.', 'Oui, toujours drôle.', 'Non, il n’y a pas de fin.'], 'La <b>fin</b> dépend du spectacle.'],
+  ['Qui a peint les danseuses que l’on voit sur l’image ?', 'Edgar Degas', ['Claude Monet', 'René Magritte', 'Léonard de Vinci'], '<b>Degas</b> a peint beaucoup de danseuses.'],
+  ['Que font les danseuses du tableau ?', 'Elles répètent.', ['Elles saluent le public.', 'Elles dorment au lit.', 'Elles nagent.'], 'C’est une <b>répétition</b> : on s’entraîne.', true],
+  ['Quelles couleurs dominent sur le tableau ?', 'Le brun et le blanc', ['Le bleu et le vert', 'Le rouge et le jaune', 'Le rose et le violet'], 'Le tableau est presque d’une <b>seule couleur</b>.', true],
+  ['Où se passe la scène du tableau ?', 'Dans un théâtre', ['Au bord d’un lac', 'Dans une école', 'Sur une plage'], 'On voit la <b>scène</b> et les décors.', true],
+];

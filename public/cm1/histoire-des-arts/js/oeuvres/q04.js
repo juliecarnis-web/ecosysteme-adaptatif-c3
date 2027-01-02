@@ -1,0 +1,23 @@
+// QCM de la semaine 4. Forme : voir q23.js. Rédigées par Claude, validé par Julie.
+export const Q04 = [
+  ['Où se trouve la grotte de Lascaux ?', 'En Dordogne', ['En Bretagne', 'En Égypte', 'En Alsace'], 'Elle est à Montignac-Lascaux, en <b>Dordogne</b>.'],
+  ['À quelle période ces peintures ont-elles été faites ?', 'À la Préhistoire', ['Au Moyen Âge', 'Pendant l’Antiquité', 'À la Renaissance'], 'Elles datent de la <b>Préhistoire</b>.'],
+  ['Quel âge ont ces peintures ?', 'Environ 20 000 ans', ['Environ 200 ans', 'Environ 2 000 ans', 'Environ 2 millions d’années'], 'Elles ont environ <b>20 000 ans</b>.'],
+  ['Que voit-on surtout sur les parois ?', 'Des animaux', ['Des maisons', 'Des bateaux', 'Des lettres'], 'On voit surtout des <b>animaux</b>.'],
+  ['Qui a découvert la grotte en 1940 ?', 'Quatre adolescents', ['Un roi et sa cour', 'Une équipe de savants', 'Un groupe de touristes'], '<b>Marcel Ravidat</b> et trois amis l’ont découverte.'],
+  ['Pourquoi la grotte est-elle fermée ?', 'Pour protéger les peintures', ['Parce qu’elle s’est écroulée', 'Parce qu’un ours y habite', 'Pour la repeindre en blanc'], 'Les visites <b>abîmaient</b> les peintures.'],
+  ['En quelle année a-t-on fermé la grotte ?', 'En 1963', ['En 1940', 'En 1889', 'En 2020'], 'Elle est fermée depuis <b>1963</b>.'],
+  ['Qu’est-ce que Lascaux II ?', 'Une copie de la grotte', ['Une deuxième vraie grotte', 'Un film de dinosaures', 'Un musée à Paris'], 'C’est une <b>copie</b> très fidèle.'],
+  ['Une paroi, c’est…', 'le mur d’une grotte', ['le sol d’une forêt', 'un outil de pierre', 'un animal sauvage'], 'Les animaux sont peints sur les <b>parois</b>.'],
+  ['Un pigment, c’est…', 'une poudre de couleur', ['un petit cochon sauvage', 'un pinceau en poils', 'une lampe de pierre'], 'On fait la peinture avec des <b>pigments</b>.'],
+  ['L’ocre est…', 'une terre jaune ou rouge', ['une fleur bleue', 'un grand os blanc', 'une eau très claire'], 'L’<b>ocre</b> donne des couleurs chaudes.'],
+  ['Un aurochs, c’est…', 'un grand bœuf sauvage', ['un oiseau de nuit', 'un petit lapin gris', 'un poisson des rivières'], 'L’<b>aurochs</b> a disparu.'],
+  ['Graver, c’est…', 'creuser un dessin dans la roche', ['souffler de la peinture au pochoir', 'effacer un dessin avec de l’eau', 'coller des feuilles sur un mur'], 'Il y a près de 1 500 <b>gravures</b> à Lascaux.'],
+  ['Sait-on pourquoi ces animaux ont été peints ?', 'Non, pas avec certitude.', ['Oui, c’était une publicité.', 'Oui, c’était écrit dessous.', 'Oui, un roi l’avait demandé.'], 'Les savants ont des <b>hypothèses</b>.'],
+  ['L’art fait sur les parois des grottes s’appelle…', 'l’art pariétal', ['l’art gothique', 'l’art musical', 'l’art postal'], 'Dans « <b>pariétal</b> », on entend « paroi ».'],
+  ['Comment étudie-t-on la Préhistoire ?', 'En cherchant des traces dans le sol', ['En lisant le journal de l’époque', 'En regardant des photos anciennes', 'En écoutant la radio des chasseurs'], 'À la <b>Préhistoire</b>, personne n’écrivait.'],
+  ['Quel animal occupe le milieu de l’image ?', 'Un cheval', ['Un lion', 'Un mammouth', 'Un loup'], 'C’est un grand <b>cheval</b>.', true],
+  ['De quelle couleur est la crinière du grand cheval ?', 'Noire', ['Verte', 'Blanche', 'Bleue'], 'Sa <b>crinière</b> est noire.', true],
+  ['Que voit-on sous le grand cheval ?', 'Des petits chevaux', ['Une rivière', 'Des chasseurs', 'Des arbres'], 'Des petits <b>chevaux</b> sombres se suivent.', true],
+  ['Quel paysage est peint autour des animaux ?', 'Aucun', ['Une forêt', 'Une montagne', 'La mer'], 'On ne voit que la <b>roche</b>.', true],
+];
